@@ -1,0 +1,1432 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelDarkCastle01a": 2,
+    "LevelDarkCastle01b": 1,
+    "LevelDarkCastle01c": 53,
+    "LevelDarkCastle01d": 16,
+    "LevelDarkCastle01e": 30,
+    "LevelDarkCastle02": 23,
+    "LevelDarkCastle03a": 0,
+    "LevelDarkCastle03b": 0,
+    "LevelDarkCastle04": 4,
+    "LevelDarkCastle04b": 1,
+    "LevelDarkCastle04c": 16,
+    "LevelDarkCastle05": 1,
+    "LevelDarkCastle06": 37,
+    "LevelDarkCastle07": 12,
+    "LevelDarkCastleCaptureMission01": 20,
+    "LevelDarkCastleCaptureMission02": 10,
+    "LevelDarkCastleCaptureMission03": 16,
+    "LevelDarkCastleCaptureMission04": 8
+  },
+  "dialogue_counts": {
+    "RXX_DarkCastleDungeons_gain": 2,
+    "RXX_Indulf_horse": 2
+  },
+  "commands": {
+    "LevelDarkCastle01a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle01b",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01b.on-exit": [
+      {
+        "command": "goto LevelDarkCastle01c",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01c.on-select-1": [
+      {
+        "command": "goto LevelDarkCastle01e",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01c.on-select-2": [
+      {
+        "command": "unlock-level LevelDarkCastle01d",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01d.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle01e",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01d.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01e.on-exit": [
+      {
+        "command": "upgrade-unit [+Hero]Indulf blackknight",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BlackStallionAchievement",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDarkCastle02",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-day": [
+      {
+        "command": "play-conversation RXX_Indulf_horse",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-2": [
+      {
+        "command": "goto LevelDarkCastle03a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-3": [
+      {
+        "command": "goto LevelDarkCastle06",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-4": [
+      {
+        "command": "goto LevelDarkCastle03b",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-10": [
+      {
+        "command": "goto LevelDarkCastleCaptureMission01",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-12": [
+      {
+        "command": "select-unit-manual Insectoids */on-function-12",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-function-12": [
+      {
+        "command": "remove-units-but-heroes ${selected-unit-id} true",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto LevelDarkCastleCaptureMission02",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-13": [
+      {
+        "command": "select-unit-manual Trolls */on-function-13",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-function-13": [
+      {
+        "command": "remove-units-but-heroes ${selected-unit-id} true",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto LevelDarkCastleCaptureMission03",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-14": [
+      {
+        "command": "select-unit-manual Hydras */on-function-14",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-function-14": [
+      {
+        "command": "remove-units-but-heroes ${selected-unit-id} true",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto LevelDarkCastleCaptureMission04",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-21": [
+      {
+        "command": "goto LevelDarkCastleForestThinning01a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-22": [
+      {
+        "command": "goto LevelDarkCastleClothesTrader01a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-23": [
+      {
+        "command": "goto LevelDarkCastleKingsRansom01a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-24": [
+      {
+        "command": "goto LevelDarkCastleDwarfPoison01a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-25": [
+      {
+        "command": "goto LevelDarkCastleGoldmineTakeover01a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-26": [
+      {
+        "command": "goto LevelDarkCastleSpecialDelivery01a",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-30": [
+      {
+        "command": "goto LevelDarkCastle04",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-31": [
+      {
+        "command": "goto LevelDarkCastle05",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-32": [
+      {
+        "command": "goto LevelDarkCastle07",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle02.on-select-40": [
+      {
+        "command": "give-unit insectoid",
+        "condition": null
+      },
+      {
+        "command": "give-unit troll",
+        "condition": null
+      },
+      {
+        "command": "give-unit hydra",
+        "condition": null
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle03a.on-exit": [
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle03b.on-exit": [
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle04.on-select-1": [
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle04.on-select-2": [
+      {
+        "command": "goto LevelDarkCastle04c",
+        "condition": "(${ratmen-campaign-darkcastle-capture-state}=='9')AND(${ratmen-campaign-darkcastle-vampirehydra-seen}!='yes')"
+      },
+      {
+        "command": "goto LevelDarkCastle04b",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle04b.on-exit": [
+      {
+        "command": "goto LevelDarkCastle04",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle04c.on-exit": [
+      {
+        "command": "set-val ratmen-campaign-darkcastle-vampirehydra-seen yes",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle04",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle05.on-init": [
+      {
+        "command": "play-conversation RXX_DarkCastleDungeons_gain",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct RubyItem",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle05.on-exit": [
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle06.on-exit": [
+      {
+        "command": "set-val ratmencampaign-darkcastle-recruitment-unlocked yes",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDarkCastleLexaHoneymoon01a",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle07.on-exit": [
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleCaptureMission01.on-exit": [
+      {
+        "command": "set-val ratmen-campaign-darkcastle-capture-state 1",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleCaptureMission02.on-exit": [
+      {
+        "command": "give-items-direct SilverBarItem SilverBarItem",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmen-campaign-darkcastle-capture-state 2",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleCaptureMission03.on-exit": [
+      {
+        "command": "give-items-direct GoldBarItem GoldBarItem",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmen-campaign-darkcastle-capture-state 3",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleCaptureMission04.on-exit": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmen-campaign-darkcastle-capture-state 9",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmen-campaign-darkcastle-missions-counter (parseInt(${ratmen-campaign-darkcastle-missions-counter})||0)+1",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelDarkCastle01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Yes, I will join you.",
+      "description": "Join Vladamir the Vampire Lord!",
+      "icon-menu": "recruit.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle01e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01c.on-select-2": {
+      "type": "on-select-2",
+      "text": "Let me think about it...",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "unlock-level LevelDarkCastle01d",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01d.on-select-1": {
+      "type": "on-select-1",
+      "text": "Yes, I will join you.",
+      "description": "Join Vladamir the Vampire Lord!",
+      "icon-menu": "recruit.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle01e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01d.on-select-2": {
+      "type": "on-select-2",
+      "text": "Let me think about it.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01e.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "upgrade-unit [+Hero]Indulf blackknight",
+          "condition": null
+        },
+        {
+          "command": "unlock-achievement BlackStallionAchievement",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastle02",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-day": {
+      "type": "on-day",
+      "executions-limit": "1",
+      "condition": "${hero-Indulf-type}=='blackknight'",
+      "commands": [
+        {
+          "command": "play-conversation RXX_Indulf_horse",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's be on our way.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Trade with Lady Willsama.",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Recruit castle help.",
+      "executions-limit": "1",
+      "description": "Recruit help.",
+      "condition": "(${ratmencampaign-darkcastle-recruitment-unlocked}!='yes')AND(${ratmen-campaign-darkcastle-missions-counter}GREATER_THAN_2)",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Recruit Necromancers.",
+      "description": "Recruit Necromancers.",
+      "condition": "${ratmencampaign-darkcastle-recruitment-unlocked}=='yes'",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "undead.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-10": {
+      "type": "on-select-10",
+      "text": "Ask about pit-fights.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_1",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCaptureMission01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-12": {
+      "type": "on-select-12",
+      "text": "Bring Insectoid for a pit-fight.",
+      "condition": "(${ratmen-campaign-darkcastle-capture-state}=='1')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "select-unit-manual Insectoids */on-function-12",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-function-12": {
+      "type": "on-function-12",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes ${selected-unit-id} true",
+          "condition": "${selected-unit-id}!=''"
+        },
+        {
+          "command": "goto LevelDarkCastleCaptureMission02",
+          "condition": "${selected-unit-id}!=''"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-13": {
+      "type": "on-select-13",
+      "text": "Bring Troll for a pit-fight.",
+      "condition": "(${ratmen-campaign-darkcastle-capture-state}=='2')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "select-unit-manual Trolls */on-function-13",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-function-13": {
+      "type": "on-function-13",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes ${selected-unit-id} true",
+          "condition": "${selected-unit-id}!=''"
+        },
+        {
+          "command": "goto LevelDarkCastleCaptureMission03",
+          "condition": "${selected-unit-id}!=''"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-14": {
+      "type": "on-select-14",
+      "text": "Bring Hydra for a pit-fight.",
+      "condition": "(${ratmen-campaign-darkcastle-capture-state}=='3')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "select-unit-manual Hydras */on-function-14",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-function-14": {
+      "type": "on-function-14",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes ${selected-unit-id} true",
+          "condition": "${selected-unit-id}!=''"
+        },
+        {
+          "command": "goto LevelDarkCastleCaptureMission04",
+          "condition": "${selected-unit-id}!=''"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-21": {
+      "type": "on-select-21",
+      "text": "Ask about nearby forest.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleForestThinning01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-22": {
+      "type": "on-select-22",
+      "text": "Ask about trader.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleClothesTrader01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-23": {
+      "type": "on-select-23",
+      "text": "Ask about King's ransom plan.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleKingsRansom01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-24": {
+      "type": "on-select-24",
+      "text": "Ask about Dwarven fortress.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleDwarfPoison01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-25": {
+      "type": "on-select-25",
+      "text": "Ask about goldmine.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_2",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleGoldmineTakeover01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-26": {
+      "type": "on-select-26",
+      "text": "Ask about special delivery.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_3",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleSpecialDelivery01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-30": {
+      "type": "on-select-30",
+      "text": "Walk along the castle walls.",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-31": {
+      "type": "on-select-31",
+      "executions-limit": "1",
+      "text": "Investigate the castle dungeons.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-32": {
+      "type": "on-select-32",
+      "executions-limit": "1",
+      "text": "Visit the castle crypt.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-40": {
+      "type": "on-select-40",
+      "text": "Debug: Give units.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-unit insectoid",
+          "condition": null
+        },
+        {
+          "command": "give-unit troll",
+          "condition": null
+        },
+        {
+          "command": "give-unit hydra",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle03a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle03b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go to the garden.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle04c",
+          "condition": "(${ratmen-campaign-darkcastle-capture-state}=='9')AND(${ratmen-campaign-darkcastle-vampirehydra-seen}!='yes')"
+        },
+        {
+          "command": "goto LevelDarkCastle04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle04b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle04c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "set-val ratmen-campaign-darkcastle-vampirehydra-seen yes",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle05.on-init": {
+      "type": "on-init",
+      "executions-limit": "1",
+      "commands": [
+        {
+          "command": "play-conversation RXX_DarkCastleDungeons_gain",
+          "condition": null
+        },
+        {
+          "command": "give-items-direct RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle06.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-darkcastle-recruitment-unlocked yes",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastleLexaHoneymoon01a",
+          "condition": null
+        },
+        {
+          "command": "ask-for-review",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle07.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCaptureMission01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "set-val ratmen-campaign-darkcastle-capture-state 1",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCaptureMission02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-items-direct SilverBarItem SilverBarItem",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-darkcastle-capture-state 2",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCaptureMission03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem GoldBarItem",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-darkcastle-capture-state 3",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCaptureMission04.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-darkcastle-capture-state 9",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-darkcastle-missions-counter (parseInt(${ratmen-campaign-darkcastle-missions-counter})||0)+1",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelDarkCastle01c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Yes, I will join you.",
+      "description": "Join Vladamir the Vampire Lord!",
+      "icon-menu": "recruit.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle01e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01c.on-select-2": {
+      "type": "on-select-2",
+      "text": "Let me think about it...",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "unlock-level LevelDarkCastle01d",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01d.on-select-1": {
+      "type": "on-select-1",
+      "text": "Yes, I will join you.",
+      "description": "Join Vladamir the Vampire Lord!",
+      "icon-menu": "recruit.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle01e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01d.on-select-2": {
+      "type": "on-select-2",
+      "text": "Let me think about it.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's be on our way.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Trade with Lady Willsama.",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Recruit castle help.",
+      "executions-limit": "1",
+      "description": "Recruit help.",
+      "condition": "(${ratmencampaign-darkcastle-recruitment-unlocked}!='yes')AND(${ratmen-campaign-darkcastle-missions-counter}GREATER_THAN_2)",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Recruit Necromancers.",
+      "description": "Recruit Necromancers.",
+      "condition": "${ratmencampaign-darkcastle-recruitment-unlocked}=='yes'",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "undead.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-10": {
+      "type": "on-select-10",
+      "text": "Ask about pit-fights.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_1",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCaptureMission01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-12": {
+      "type": "on-select-12",
+      "text": "Bring Insectoid for a pit-fight.",
+      "condition": "(${ratmen-campaign-darkcastle-capture-state}=='1')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "select-unit-manual Insectoids */on-function-12",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-13": {
+      "type": "on-select-13",
+      "text": "Bring Troll for a pit-fight.",
+      "condition": "(${ratmen-campaign-darkcastle-capture-state}=='2')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "select-unit-manual Trolls */on-function-13",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-14": {
+      "type": "on-select-14",
+      "text": "Bring Hydra for a pit-fight.",
+      "condition": "(${ratmen-campaign-darkcastle-capture-state}=='3')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "enslavespell.png",
+      "commands": [
+        {
+          "command": "select-unit-manual Hydras */on-function-14",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-21": {
+      "type": "on-select-21",
+      "text": "Ask about nearby forest.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleForestThinning01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-22": {
+      "type": "on-select-22",
+      "text": "Ask about trader.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleClothesTrader01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-23": {
+      "type": "on-select-23",
+      "text": "Ask about King's ransom plan.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleKingsRansom01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-24": {
+      "type": "on-select-24",
+      "text": "Ask about Dwarven fortress.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleDwarfPoison01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-25": {
+      "type": "on-select-25",
+      "text": "Ask about goldmine.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_2",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleGoldmineTakeover01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-26": {
+      "type": "on-select-26",
+      "text": "Ask about special delivery.",
+      "executions-limit": "1",
+      "condition": "${ratmen-campaign-darkcastle-missions-counter}GREATER_EQUAL_3",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleSpecialDelivery01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-30": {
+      "type": "on-select-30",
+      "text": "Walk along the castle walls.",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-31": {
+      "type": "on-select-31",
+      "executions-limit": "1",
+      "text": "Investigate the castle dungeons.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-32": {
+      "type": "on-select-32",
+      "executions-limit": "1",
+      "text": "Visit the castle crypt.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle02.on-select-40": {
+      "type": "on-select-40",
+      "text": "Debug: Give units.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-unit insectoid",
+          "condition": null
+        },
+        {
+          "command": "give-unit troll",
+          "condition": null
+        },
+        {
+          "command": "give-unit hydra",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go to the garden.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastle04c",
+          "condition": "(${ratmen-campaign-darkcastle-capture-state}=='9')AND(${ratmen-campaign-darkcastle-vampirehydra-seen}!='yes')"
+        },
+        {
+          "command": "goto LevelDarkCastle04b",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {},
+  "capture_callbacks": {
+    "Insectoids": [
+      {
+        "command": "remove-units-but-heroes ${selected-unit-id} true",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto LevelDarkCastleCaptureMission02",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "Trolls": [
+      {
+        "command": "remove-units-but-heroes ${selected-unit-id} true",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto LevelDarkCastleCaptureMission03",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "Hydras": [
+      {
+        "command": "remove-units-but-heroes ${selected-unit-id} true",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto LevelDarkCastleCaptureMission04",
+        "condition": "${selected-unit-id}!=''"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ]
+  },
+  "excluded_internal_fields": {},
+  "images": [
+    "LevelDarkCastle01d.conversations.4",
+    "RXX_Indulf_horse.conversations.0"
+  ],
+  "flags": [],
+  "board_dialogue_name_occurrences": {},
+  "explicit_dialogue_references": {
+    "RXX_Indulf_horse": [
+      "LevelDarkCastle02.on-day"
+    ],
+    "RXX_DarkCastleDungeons_gain": [
+      "LevelDarkCastle05.on-init"
+    ]
+  },
+  "follow_up_destinations": {
+    "LevelDarkCastleForestThinning01a": [
+      "LevelDarkCastle02.on-select-21"
+    ],
+    "LevelDarkCastleClothesTrader01a": [
+      "LevelDarkCastle02.on-select-22"
+    ],
+    "LevelDarkCastleKingsRansom01a": [
+      "LevelDarkCastle02.on-select-23"
+    ],
+    "LevelDarkCastleDwarfPoison01a": [
+      "LevelDarkCastle02.on-select-24"
+    ],
+    "LevelDarkCastleGoldmineTakeover01a": [
+      "LevelDarkCastle02.on-select-25"
+    ],
+    "LevelDarkCastleSpecialDelivery01a": [
+      "LevelDarkCastle02.on-select-26"
+    ],
+    "LevelDarkCastleLexaHoneymoon01a": [
+      "LevelDarkCastle06.on-exit"
+    ]
+  },
+  "predecessor_unlock": "LevelDarkCastle01",
+  "new_content_entries": 254,
+  "translated_main_campaign_entries": 1868,
+  "source_main_campaign_entries": 3710,
+  "separate_expansion_level_entries": 616,
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "Seven separate follow-up mission destinations are validated as nodes, not included as translated story.",
+    "Capture hand-ins select one unit by race; empty selections return to the current hub without progressing.",
+    "Narrative plurals do not change the single-unit selection commands.",
+    "Recruit Necromancers menu leads to a shop offering four unit types; original menu scope is preserved.",
+    "ask-for-review is unchanged; dynamic review-dialogue resolution is not established here.",
+    "Static commands do not establish runtime unit upgrades, capture, rewards or layout."
+  ]
+}

@@ -1,0 +1,3495 @@
+{
+  "source_sha256": {
+    "chaoscampaign-en.properties": "f8d3c4e33f7576dab0cd82b455397de3b78890267f5880e27d776952ad8dede6",
+    "chaoscampaign-conversations-en.properties": "57cee9ccaa290671b2503435562f3d3db3cde748d34bae11127f9e0fd020b7cc"
+  },
+  "level_content_entries": 487,
+  "dialogue_content_entries": 402,
+  "total_content_entries": 889,
+  "level_group_counts": {
+    "LevelArena01": 8,
+    "LevelArena02": 1,
+    "LevelArena03": 16,
+    "LevelArena04": 6,
+    "LevelTower01": 1,
+    "LevelTower02": 10,
+    "LevelTunnels01": 1,
+    "LevelTunnels02": 6,
+    "LevelTunnels03": 1,
+    "LevelPortal02": 6,
+    "LevelPortal03": 1,
+    "LevelHumanRealm01": 2,
+    "LevelHumanRealm02": 1,
+    "LevelHumanRealm03": 0,
+    "LevelKnightPercival01": 2,
+    "LevelKnightPercival02a": 0,
+    "LevelKnightPercival02b": 14,
+    "LevelKnightPercival03": 1,
+    "LevelKnightPercival04": 1,
+    "LevelKnightPercival05": 0,
+    "LevelFortWolfholt01": 2,
+    "LevelFortWolfholt02a": 0,
+    "LevelFortWolfholt02b": 14,
+    "LevelFortWolfholt03": 1,
+    "LevelFortWolfholt04": 0,
+    "LevelFortWolfholt05": 2,
+    "LevelFortWolfholt06": 0,
+    "LevelAncientCrypt01": 2,
+    "LevelAncientCrypt02": 1,
+    "LevelAncientCrypt02b": 0,
+    "LevelAncientCrypt03": 17,
+    "LevelAncientCrypt04": 6,
+    "LevelAncientCrypt05": 14,
+    "LevelAncientCrypt06": 6,
+    "LevelAncientCrypt07": 1,
+    "LevelAncientCrypt08": 0,
+    "LevelFriendsFromHell01": 2,
+    "LevelFriendsFromHell02a": 0,
+    "LevelFriendsFromHell02b": 12,
+    "LevelFriendsFromHell03": 1,
+    "LevelFriendsFromHell04": 0,
+    "LevelVillage01": 2,
+    "LevelVillage02a": 1,
+    "LevelVillage02b": 0,
+    "LevelVillage03": 18,
+    "LevelVillage04": 11,
+    "LevelVillage05": 0,
+    "LevelChimerasAttack01": 2,
+    "LevelChimerasAttack02a": 0,
+    "LevelChimerasAttack02b": 16,
+    "LevelChimerasAttack03": 1,
+    "LevelNitriko01": 2,
+    "LevelNitriko02": 20,
+    "LevelAlchemistLab01": 8,
+    "LevelAlchemistLab02": 9,
+    "LevelAlchemistLab02b": 7,
+    "LevelAlchemistLab03": 1,
+    "LevelSwamps01": 2,
+    "LevelSwamps02": 0,
+    "LevelSwamps03": 1,
+    "LevelSwamps03b": 1,
+    "LevelSwamps04": 10,
+    "LevelSwamps05": 1,
+    "LevelSwamps06": 0,
+    "LevelSwamps07": 2,
+    "LevelSwamps08a": 0,
+    "LevelSwamps08b": 18,
+    "LevelSwamps08c": 14,
+    "LevelSwamps09": 2,
+    "LevelSwamps09b": 0,
+    "LevelSwamps10": 9,
+    "LevelSwamps11": 1,
+    "LevelSwamps12": 2,
+    "LevelSwamps13": 0,
+    "LevelRedcastle01": 2,
+    "LevelRedcastle01b": 38,
+    "LevelRedcastle02": 1,
+    "LevelRedcastle03a": 0,
+    "LevelRedcastle03b": 13,
+    "LevelRedcastle04": 1,
+    "LevelRedcastle05": 2,
+    "LevelRedcastle06": 0,
+    "LevelUndeadValley01": 1,
+    "LevelUndeadValley02": 1,
+    "LevelUndeadValley03": 16,
+    "LevelUndeadValley04": 1,
+    "LevelTheEnd01": 9,
+    "LevelTheEnd02": 1,
+    "LevelTheEnd03": 12,
+    "LevelTheEnd04": 6,
+    "LevelTheEnd05": 1,
+    "LevelQueenOfHell01": 1,
+    "LevelQueenOfHell02": 0,
+    "LevelQueenOfHell03": 1,
+    "LevelQueenOfHell04": 11,
+    "LevelQueenOfHell05": 1,
+    "LevelQueenOfHell06": 13,
+    "LevelQueenOfHell07": 1,
+    "LevelTheEnd06": 3,
+    "LevelTheEnd06b": 2,
+    "LevelTheEnd07": 22,
+    "LevelTheEnd07b": 2,
+    "LevelSecretOutbreak01": 1,
+    "LevelSecretOutbreak02": 0,
+    "LevelSecretOutbreak03": 1,
+    "LevelSecretFortWolfholt02": 0,
+    "LevelSecretDulcoSwamps01": 0,
+    "LevelDefeat": 1
+  },
+  "dialogue_group_counts": {
+    "C01_Yagon_damaged": 6,
+    "C01_Yagon_death": 4,
+    "C02_Slime_damage": 4,
+    "C03_Berserker_damage": 2,
+    "C03_Demonologist_damage": 4,
+    "C04_Knight_damage": 8,
+    "C04_Orc_death": 4,
+    "C05_Necromancer_death": 10,
+    "C06_Abomination_death": 10,
+    "C06_Skeleton_damage": 8,
+    "C06_Wight_death": 6,
+    "C06_Yagon_death": 14,
+    "C07_Ballista_death": 10,
+    "C07_GoblinAssassin_damage": 4,
+    "C07_GoblinAssassin_death": 4,
+    "C07_Orc_damage": 8,
+    "C07_Warlock_death": 8,
+    "C08_Chimera_damage": 8,
+    "C08_Chimera_death": 6,
+    "C09_Golem_death": 4,
+    "C09_Zellan_death": 6,
+    "C10_Zellan_activation": 6,
+    "C11_Goblin_death": 6,
+    "C11_Orc_damage": 4,
+    "C11_Troll_damage": 4,
+    "C12_BelKara_turn": 6,
+    "C12_Chieftain_death": 6,
+    "C12_Ogre_death": 4,
+    "C12_Warlock_damage": 14,
+    "C12_WillOWisp_activation": 6,
+    "C13_Hydra_damage": 8,
+    "C13_Warlock_death": 8,
+    "C14_Imp_death": 10,
+    "C14_Yagon_damage": 6,
+    "C14_Yagon_death": 10,
+    "C15_BoneDragon_death": 18,
+    "C16_Kara_damage": 10,
+    "C16_Percival_damage": 8,
+    "C19_Fiend_death": 6,
+    "C19_Hellblazer_damage": 6,
+    "C19_Hellblazer_death": 2,
+    "CXX_Base_unlocked": 16,
+    "CXX_BelKara_impatient": 8,
+    "CXX_BelKara_rose": 10,
+    "CXX_DemonCity_enter": 14,
+    "CXX_EvilEyes_gain": 2,
+    "CXX_GoblinSapper_detonate": 2,
+    "CXX_Mancubus_gain": 20,
+    "CXX_Percival_cleansed": 12,
+    "CXX_Percival_damage": 6,
+    "CXX_Percival_transformed": 10,
+    "CXX_Please_review_us": 14,
+    "CXX_SacrificialPit_gain": 2
+  },
+  "text_free_levels": {
+    "LevelHumanRealm03": "shop",
+    "LevelKnightPercival02a": "shop",
+    "LevelKnightPercival05": "shop",
+    "LevelFortWolfholt02a": "shop",
+    "LevelFortWolfholt04": "shop",
+    "LevelFortWolfholt06": "shop",
+    "LevelAncientCrypt02b": "shop",
+    "LevelAncientCrypt08": "shop",
+    "LevelFriendsFromHell02a": "shop",
+    "LevelFriendsFromHell04": "shop",
+    "LevelVillage02b": "shop",
+    "LevelVillage05": "shop",
+    "LevelChimerasAttack02a": "shop",
+    "LevelSwamps02": "shop",
+    "LevelSwamps06": "shop",
+    "LevelSwamps08a": "shop",
+    "LevelSwamps09b": "shop",
+    "LevelSwamps13": "shop",
+    "LevelRedcastle03a": "shop",
+    "LevelRedcastle06": "shop",
+    "LevelQueenOfHell02": "shop",
+    "LevelSecretOutbreak02": "battle",
+    "LevelSecretFortWolfholt02": "battle",
+    "LevelSecretDulcoSwamps01": "battle"
+  },
+  "excluded_internal_xml_fields": [
+    "LevelAlchemistLab02.text",
+    "LevelAlchemistLab02b.text",
+    "LevelAncientCrypt03.text",
+    "LevelAncientCrypt05.text",
+    "LevelArena03.text",
+    "LevelChimerasAttack02b.text",
+    "LevelFortWolfholt02b.text",
+    "LevelFriendsFromHell02b.text",
+    "LevelKnightPercival02b.text",
+    "LevelNitriko02.text",
+    "LevelPortal02.text",
+    "LevelQueenOfHell04.text",
+    "LevelQueenOfHell06.text",
+    "LevelRedcastle03b.text",
+    "LevelSecretDulcoSwamps01.text",
+    "LevelSecretFortWolfholt02.text",
+    "LevelSecretOutbreak02.text",
+    "LevelSwamps04.text",
+    "LevelSwamps08b.text",
+    "LevelSwamps10.text",
+    "LevelTheEnd03.text",
+    "LevelTower02.text",
+    "LevelTunnels02.text",
+    "LevelUndeadValley03.text",
+    "LevelVillage03.text"
+  ],
+  "source_only_keys": [],
+  "source_xml_differences": {
+    "LevelQueenOfHell06.triggers.on-battle-task-1.text": {
+      "properties": "Conclave Amulet: Win battle before turn six",
+      "xml": "Hellish Candle: Win battle before turn six"
+    }
+  },
+  "image_only_indices": [
+    "LevelTheEnd06.conversations.0",
+    "LevelTheEnd06b.conversations.0",
+    "LevelTheEnd07.conversations.5",
+    "LevelTheEnd07b.conversations.0",
+    "C04_Knight_damage.conversations.0",
+    "C06_Yagon_death.conversations.6",
+    "CXX_Base_unlocked.conversations.0",
+    "CXX_Base_unlocked.conversations.8",
+    "CXX_GoblinSapper_detonate.conversations.0",
+    "CXX_SacrificialPit_gain.conversations.0"
+  ],
+  "dialogue_flags": [
+    "LevelSwamps08b.conversations.5.ignore-focus",
+    "C12_BelKara_turn.conversations.0.ignore-focus",
+    "C12_WillOWisp_activation.conversations.0.ignore-focus",
+    "CXX_GoblinSapper_detonate.conversations.1.ignore-dead"
+  ],
+  "serialized_board_references": {
+    "C01_Hellish_Arena.brd": {
+      "C01_Yagon_damaged": 1,
+      "C01_Yagon_death": 1
+    },
+    "C03_Portal_II.brd": {},
+    "C02_Underworld_Tunnels.brd": {
+      "C02_Slime_damage": 2
+    },
+    "C03_Portal_I.brd": {
+      "C03_Demonologist_damage": 1
+    },
+    "C04_Knight_in_Distress.brd": {
+      "C04_Knight_damage": 1,
+      "C04_Orc_death": 2
+    },
+    "C05_Dead_Night.brd": {
+      "C05_Necromancer_death": 1
+    },
+    "C06_Ancient_Crypt_I.brd": {
+      "C06_Abomination_death": 1
+    },
+    "C06_Ancient_Crypt_II.brd": {
+      "C06_Skeleton_damage": 2,
+      "C06_Wight_death": 1
+    },
+    "C06_Friends_From_Hell.brd": {
+      "C06_Yagon_death": 1
+    },
+    "C07_Sword_And_Fire.brd": {
+      "C07_Ballista_death": 1,
+      "C07_GoblinAssassin_damage": 3,
+      "C07_GoblinAssassin_death": 3,
+      "C07_Orc_damage": 4,
+      "C07_Warlock_death": 1
+    },
+    "C08_Chimeras_Attack.brd": {
+      "C08_Chimera_damage": 3,
+      "C08_Chimera_death": 3
+    },
+    "C09_Unwelcome_Visitors.brd": {
+      "C09_Golem_death": 3,
+      "C09_Zellan_death": 1
+    },
+    "C10_Zellans_Dungeon_I.brd": {},
+    "C10_Zellans_Dungeon_II.brd": {
+      "C10_Zellan_activation": 1
+    },
+    "C11_Greenskins_Fight.brd": {
+      "C11_Goblin_death": 2,
+      "C11_Orc_damage": 3,
+      "C11_Troll_damage": 1,
+      "CXX_GoblinSapper_detonate": 3
+    },
+    "C12_Last_Stand.brd": {
+      "C12_Chieftain_death": 1,
+      "C12_Ogre_death": 2,
+      "C12_Warlock_damage": 1,
+      "C12_WillOWisp_activation": 1,
+      "CXX_GoblinSapper_detonate": 3
+    },
+    "C13_Swamp_Beasts.brd": {
+      "C13_Hydra_damage": 5,
+      "C13_Warlock_death": 1
+    },
+    "C14_Executors.brd": {
+      "C14_Imp_death": 6,
+      "C14_Yagon_damage": 1,
+      "C14_Yagon_death": 1
+    },
+    "C15_Undead_Nemesis.brd": {
+      "C15_BoneDragon_death": 1
+    },
+    "C16_True_Gentleman.brd": {
+      "C16_Percival_damage": 1
+    },
+    "C19_Queen_of_Hell_I.brd": {},
+    "C19_Queen_of_Hell_II.brd": {
+      "C19_Hellblazer_damage": 1,
+      "C19_Hellblazer_death": 1
+    },
+    "C17S_Outbreak.brd": {},
+    "C18S_Dulco_Swamps.brd": {}
+  },
+  "explicit_dialogue_references": {
+    "C03_Berserker_damage": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_Percival_damage": [
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_EvilEyes_gain": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_BelKara_impatient": [
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml",
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_Percival_transformed": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_Base_unlocked": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "C12_BelKara_turn": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_Mancubus_gain": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_Percival_cleansed": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "C16_Kara_damage": [
+      "com/aof/resource/campaign/chaoscampaign.xml"
+    ],
+    "CXX_SacrificialPit_gain": [
+      "com/aof/resource/campaign/level/shared/chaos-base.xml"
+    ],
+    "CXX_DemonCity_enter": [
+      "aof-data.zip/com/aof/resource/campaign/level/shared/shared-demoncity.xml"
+    ]
+  },
+  "groups_without_verified_explicit_reference": [
+    "C19_Fiend_death",
+    "CXX_Please_review_us"
+  ],
+  "shared_campaign_calls": {
+    "com/aof/resource/campaign/level/shared/chaos-base.xml": [
+      "play-conversation CXX_SacrificialPit_gain true"
+    ]
+  },
+  "shared_demon_city_calls": [
+    {
+      "command": "play-conversation CXX_DemonCity_enter",
+      "condition": "(${campaign-name}=='chaoscampaign')"
+    }
+  ],
+  "core_class_references": {
+    "com/aof/component/swing/dialog/SwingItemsCacheDialog$ItemsCachePanel$7.class": [
+      "CXX_BelKara_rose"
+    ],
+    "com/aof/domain/campaign/factory/ConversationsObjectFactory.class": [
+      "CXX_BelKara_rose"
+    ]
+  },
+  "choices": {
+    "LevelArena01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit succubus Bel'Kara true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara SeductionSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara Unbreakable",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara FireStarter",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara DisableCapture",
+          "condition": null
+        },
+        {
+          "command": "give-veteran berserker Carato true",
+          "condition": null
+        },
+        {
+          "command": "remove-unit-attribute Carato Berserker",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Carato CampaignBonusMaxHitPoints,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Carato ChaosCorrupted",
+          "condition": null
+        },
+        {
+          "command": "give-veteran berserker Turwick true",
+          "condition": null
+        },
+        {
+          "command": "remove-unit-attribute Turwick Berserker",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Turwick CampaignBonusMaxHitPoints,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Turwick ChaosChosen",
+          "condition": null
+        },
+        {
+          "command": "goto LevelArena02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit succubus Bel'Kara true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara SeductionSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara Unbreakable",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara FireStarter",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 357",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelHumanRealm01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Access underground tunnels",
+      "description": "Fight Underground tunnel battles.",
+      "icon-attribute": "volcanoglobal.png",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes *",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara NestingDollItem",
+          "condition": null
+        },
+        {
+          "command": "give-regular chaosspawngreater",
+          "condition": null
+        },
+        {
+          "command": "give-regular berserker",
+          "condition": null
+        },
+        {
+          "command": "give-regular berserker",
+          "condition": null
+        },
+        {
+          "command": "give-regular chaosspawngreater",
+          "condition": null
+        },
+        {
+          "command": "give-regular chaosspawngreater",
+          "condition": null
+        },
+        {
+          "command": "give-veteran imp",
+          "condition": null
+        },
+        {
+          "command": "give-veteran imp",
+          "condition": null
+        },
+        {
+          "command": "goto LevelTunnels01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Sneak into Tower of the Void",
+      "description": "Fight Tower battle.",
+      "icon-attribute": "magiccrystalitem.png",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes *",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute BelKara NestingDollItem",
+          "condition": null
+        },
+        {
+          "command": "give-regular berserker",
+          "condition": null
+        },
+        {
+          "command": "give-regular chaosspawngreater",
+          "condition": null
+        },
+        {
+          "command": "give-regular berserker",
+          "condition": null
+        },
+        {
+          "command": "give-regular chaosspawngreater",
+          "condition": null
+        },
+        {
+          "command": "give-regular chaosspawngreater",
+          "condition": null
+        },
+        {
+          "command": "give-veteran imp",
+          "condition": null
+        },
+        {
+          "command": "give-veteran imp",
+          "condition": null
+        },
+        {
+          "command": "goto LevelTower01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open tomb",
+      "description": "Fight Tomb battle.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelAncientCrypt05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Leave crypt",
+      "description": "Skip Tomb battle.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelAncientCrypt07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt06.on-select-1": {
+      "type": "on-select-1",
+      "text": "Take sword",
+      "description": "Sir Percival becomes Black Knight.",
+      "icon-attribute": "cursedsworditem.png",
+      "commands": [
+        {
+          "command": "upgrade-unit [+Hero]Sir_Percival blackknight",
+          "condition": null
+        },
+        {
+          "command": "set-val percival-conversation-portrait chaoscampaign-percival-blackknight.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Sir_Percival CursedSwordItem",
+          "condition": null
+        },
+        {
+          "command": "play-conversation CXX_Percival_transformed",
+          "condition": null
+        },
+        {
+          "command": "goto LevelAncientCrypt07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt06.on-select-2": {
+      "type": "on-select-2",
+      "text": "Leave crypt",
+      "description": "Continue travel.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelAncientCrypt07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Summon a Chaos Hydra",
+      "description": "Chaos Hydra will join you.",
+      "icon-attribute": "summoned.png",
+      "commands": [
+        {
+          "command": "give-veteran chaoshydra",
+          "condition": null
+        },
+        {
+          "command": "goto LevelAlchemistLab02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Activate all golems",
+      "description": "Golems will join you.",
+      "icon-attribute": "summonclaygolemsspell.png",
+      "commands": [
+        {
+          "command": "give-regular stonegolem",
+          "condition": null
+        },
+        {
+          "command": "give-regular stonegolem",
+          "condition": null
+        },
+        {
+          "command": "give-regular stonegolem",
+          "condition": null
+        },
+        {
+          "command": "give-regular stonegolem",
+          "condition": null
+        },
+        {
+          "command": "give-unit-known-type magmagolem",
+          "condition": null
+        },
+        {
+          "command": "give-unit-known-type icegolem",
+          "condition": null
+        },
+        {
+          "command": "give-unit-known-type irongolem",
+          "condition": null
+        },
+        {
+          "command": "unlock-achievement GolemsMasterAchievement",
+          "condition": null
+        },
+        {
+          "command": "goto LevelAlchemistLab02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab01.on-select-3": {
+      "type": "on-select-3",
+      "text": "Assassinate alchemist",
+      "description": "Kill sleeping alchemist.",
+      "icon-attribute": "backstabdamage.png",
+      "commands": [
+        {
+          "command": "goto LevelAlchemistLab02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTheEnd01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's explore more.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTheEnd01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Seduce King William!",
+      "description": "Begin the final chapter.",
+      "icon-attribute": "desertionseduction.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelTheEnd02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTheEnd04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Reject proposal",
+      "description": "CONTINUE: Finish exorcism!",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelQueenOfHell01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTheEnd04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Accept proposal",
+      "description": "END GAME: Stay in Human Realm",
+      "icon-attribute": "charm.png",
+      "commands": [
+        {
+          "command": "goto LevelTheEnd05",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "LevelKnightPercival02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ring of Protection: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfProtectionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightPercival02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Potion of Heroism: Eliminate all Goblins before turn six",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct HeroismPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFortWolfholt02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magic Torc: Eliminate the Necromancer before turn six",
+      "condition": "(${battle-enemy-type-necromancer-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicTorcItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFortWolfholt02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "100 gp: Eliminate the Abomination",
+      "condition": "(${battle-enemy-type-abomination-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 100",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Healing Brew: Kill all Skeletons before turn four",
+      "condition": "(${battle-enemy-race-Skeletons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt03.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "100 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 100",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt05.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Scythe: Eliminate The Wight before turn six",
+      "condition": "(${battle-enemy-type-wight-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ScytheItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAncientCrypt05.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Magic Potion: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicPotionItem MagicPotionItem MagicPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFriendsFromHell02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Vial of Blood: Eliminate Xar Yagon",
+      "condition": "(${battle-enemy-type-fiend-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct VialOfBloodPotionItem VialOfBloodPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFriendsFromHell02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Belt of Giant's Strength: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct BeltOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillage03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Mana Restorative: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicPotionItem MagicPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillage03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Gold Bar: Eliminate Shaman before turn six",
+      "condition": "(${battle-enemy-type-shaman-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct StrengthPotionItem GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelChimerasAttack02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Bone Candle: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct BoneCandleItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelChimerasAttack02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Chimera's Blood: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct ChimeraBloodItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Fire Stone: Eliminate Constructs before turn six",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab02.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "Thorn Bracelet: Eliminate Zellan before turn six",
+      "condition": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ThornBraceletItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "300 gp: Win battle before turn eleven",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_11)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Fire Stone: Eliminate Constructs before turn nine",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-items-direct FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemistLab02b.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "Thorn Bracelet: Eliminate Zellan before turn six",
+      "condition": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ThornBraceletItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Vial Of Blood: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct VialOfBloodPotionItem VialOfBloodPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Magic Crystal: Don't lose any unit",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct MagicCrystalItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps08b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Scroll of Tutor: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-items-direct SpellScrollItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps08b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Diamond: Kill all Ogres before turn ten",
+      "condition": "(${battle-enemy-race-Ogres-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps10.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Warhorn: Win battle before turn fourteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_14)",
+      "commands": [
+        {
+          "command": "give-items-direct WarhornItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps10.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Kill all Shamans before turn ten",
+      "condition": "(${battle-enemy-race-Shamans-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamps10.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "Archmage Hood: Kill all Hydras before turn ten",
+      "condition": "(${battle-enemy-race-Hydras-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct ArchmageHoodItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelRedcastle03b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill all Hydras before turn six",
+      "condition": "(${battle-enemy-race-Hydras-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelRedcastle03b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Amulet of Chaos: Eliminate all Summoners before turn twelve",
+      "condition": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct AmuletOfChaosItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelRedcastle03b.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "Magical Compass: Kill Xar'Yagon before turn eight",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicalCompassItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadValley03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill the Bone Dragon before turn ten",
+      "condition": "(${battle-enemy-race-Dragons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadValley03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Agility: Destroy the Bone Catapult before turn twelve",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfAgilityItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelQueenOfHell04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Time Substance: Destroy all Hellblazers before turn eight",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct TimePotionItem TimePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelQueenOfHell06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Hellish Candle: Win battle before turn six",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct HellishCandleItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "inclusive_deadline_keys": [
+    "LevelKnightPercival02b.on-battle-task-1",
+    "LevelKnightPercival02b.on-battle-task-2",
+    "LevelFortWolfholt02b.on-battle-task-1",
+    "LevelFortWolfholt02b.on-battle-task-2",
+    "LevelAncientCrypt03.on-battle-task-2",
+    "LevelAncientCrypt05.on-battle-task-1",
+    "LevelAncientCrypt05.on-battle-task-2",
+    "LevelFriendsFromHell02b.on-battle-task-2",
+    "LevelVillage03.on-battle-task-1",
+    "LevelVillage03.on-battle-task-2",
+    "LevelChimerasAttack02b.on-battle-task-1",
+    "LevelAlchemistLab02.on-battle-task-1",
+    "LevelAlchemistLab02.on-battle-task-2",
+    "LevelAlchemistLab02.on-battle-task-3",
+    "LevelAlchemistLab02b.on-battle-task-1",
+    "LevelAlchemistLab02b.on-battle-task-2",
+    "LevelAlchemistLab02b.on-battle-task-3",
+    "LevelSwamps04.on-battle-task-1",
+    "LevelSwamps08b.on-battle-task-1",
+    "LevelSwamps08b.on-battle-task-2",
+    "LevelSwamps10.on-battle-task-1",
+    "LevelSwamps10.on-battle-task-2",
+    "LevelSwamps10.on-battle-task-3",
+    "LevelRedcastle03b.on-battle-task-1",
+    "LevelRedcastle03b.on-battle-task-2",
+    "LevelRedcastle03b.on-battle-task-3",
+    "LevelUndeadValley03.on-battle-task-1",
+    "LevelUndeadValley03.on-battle-task-2",
+    "LevelQueenOfHell04.on-battle-task-1",
+    "LevelQueenOfHell06.on-battle-task-1"
+  ],
+  "commands": {
+    "LevelArena01.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit succubus Bel'Kara true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara SeductionSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara Unbreakable",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara FireStarter",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-veteran berserker Carato true",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute Carato Berserker",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Carato CampaignBonusMaxHitPoints,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Carato ChaosCorrupted",
+        "condition": null
+      },
+      {
+        "command": "give-veteran berserker Turwick true",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute Turwick Berserker",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Turwick CampaignBonusMaxHitPoints,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Turwick ChaosChosen",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena02",
+        "condition": null
+      }
+    ],
+    "LevelArena01.on-select-2": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit succubus Bel'Kara true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara SeductionSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara Unbreakable",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara FireStarter",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 357",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelHumanRealm01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-exit": [
+      {
+        "command": "goto LevelArena03",
+        "condition": null
+      }
+    ],
+    "LevelArena03.on-win": [
+      {
+        "command": "remove-units [+New]Xar'Yagon false",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena04",
+        "condition": null
+      }
+    ],
+    "LevelArena03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-select-1": [
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara NestingDollItem",
+        "condition": null
+      },
+      {
+        "command": "give-regular chaosspawngreater",
+        "condition": null
+      },
+      {
+        "command": "give-regular berserker",
+        "condition": null
+      },
+      {
+        "command": "give-regular berserker",
+        "condition": null
+      },
+      {
+        "command": "give-regular chaosspawngreater",
+        "condition": null
+      },
+      {
+        "command": "give-regular chaosspawngreater",
+        "condition": null
+      },
+      {
+        "command": "give-veteran imp",
+        "condition": null
+      },
+      {
+        "command": "give-veteran imp",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTunnels01",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-select-2": [
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara NestingDollItem",
+        "condition": null
+      },
+      {
+        "command": "give-regular berserker",
+        "condition": null
+      },
+      {
+        "command": "give-regular chaosspawngreater",
+        "condition": null
+      },
+      {
+        "command": "give-regular berserker",
+        "condition": null
+      },
+      {
+        "command": "give-regular chaosspawngreater",
+        "condition": null
+      },
+      {
+        "command": "give-regular chaosspawngreater",
+        "condition": null
+      },
+      {
+        "command": "give-veteran imp",
+        "condition": null
+      },
+      {
+        "command": "give-veteran imp",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTower01",
+        "condition": null
+      }
+    ],
+    "LevelTower01.on-exit": [
+      {
+        "command": "goto LevelTower02",
+        "condition": null
+      }
+    ],
+    "LevelTower02.on-win": [
+      {
+        "command": "give-unit-attribute BelKara RingOfMagicItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPortal03",
+        "condition": null
+      }
+    ],
+    "LevelTower02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTunnels01.on-exit": [
+      {
+        "command": "goto LevelTunnels02",
+        "condition": null
+      }
+    ],
+    "LevelTunnels02.on-win": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTunnels03",
+        "condition": null
+      }
+    ],
+    "LevelTunnels02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTunnels03.on-exit": [
+      {
+        "command": "goto LevelPortal02",
+        "condition": null
+      }
+    ],
+    "LevelPortal02.on-init": [
+      {
+        "command": "give-unit-attribute Berserker ConversationOnDamage,C03_Berserker_damage",
+        "condition": null
+      }
+    ],
+    "LevelPortal02.on-win": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPortal03",
+        "condition": null
+      }
+    ],
+    "LevelPortal02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelPortal03.on-exit": [
+      {
+        "command": "unlock-achievement FromHellWithLoveAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelHumanRealm01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHumanRealm01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1500 true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHumanRealm02",
+        "condition": null
+      }
+    ],
+    "LevelHumanRealm02.on-exit": [
+      {
+        "command": "give-unit-attribute BelKara TribalNecklaceItem true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelKnightPercival01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHumanRealm03.on-exit": [
+      {
+        "command": "goto LevelKnightPercival01",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelKnightPercival02a",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival02a.on-exit": [
+      {
+        "command": "goto LevelKnightPercival02b",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival02b.on-win": [
+      {
+        "command": "remove-units [+New]Sir_Percival false",
+        "condition": null
+      },
+      {
+        "command": "give-gold 750",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "goto LevelKnightPercival03",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival02b.on-battle-task-1": [
+      {
+        "command": "give-items-direct RingOfProtectionItem",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival02b.on-battle-task-2": [
+      {
+        "command": "give-items-direct HeroismPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival03.on-exit": [
+      {
+        "command": "goto LevelKnightPercival04",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival04.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit knight Sir_Percival",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Seduced",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Intelligent",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Defender",
+        "condition": null
+      },
+      {
+        "command": "set-val percival-conversation-portrait chaoscampaign-percival.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival QualitySwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Sir_Percival 265",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelFortWolfholt01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelKnightPercival05.on-exit": [
+      {
+        "command": "goto LevelFortWolfholt01",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFortWolfholt02a",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt02a.on-exit": [
+      {
+        "command": "goto LevelFortWolfholt02b",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt02b.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt02b.on-win": [
+      {
+        "command": "give-unit-experience * 140",
+        "condition": null
+      },
+      {
+        "command": "give-gold 750",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFortWolfholt03",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt02b.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicTorcItem",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt02b.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt03.on-exit": [
+      {
+        "command": "unlock-level LevelFortWolfholt05",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt04.on-exit": [
+      {
+        "command": "goto LevelFortWolfholt05",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt05.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFortWolfholt06",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt06.on-init": [
+      {
+        "command": "play-conversation CXX_EvilEyes_gain",
+        "condition": null
+      }
+    ],
+    "LevelFortWolfholt06.on-exit": [
+      {
+        "command": "unlock-level LevelFriendsFromHell01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelAncientCrypt01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelVillage01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAncientCrypt02",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt02.on-exit": [
+      {
+        "command": "goto LevelAncientCrypt02b",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt02b.on-exit": [
+      {
+        "command": "goto LevelAncientCrypt03",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt03.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,12",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt03.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAncientCrypt04",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt03.on-battle-task-1": [
+      {
+        "command": "give-gold 100",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt03.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt03.on-battle-task-3": [
+      {
+        "command": "give-gold 100",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt04.on-select-1": [
+      {
+        "command": "goto LevelAncientCrypt05",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt04.on-select-2": [
+      {
+        "command": "goto LevelAncientCrypt07",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt05.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,12",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt05.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAncientCrypt06",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt05.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt05.on-battle-task-1": [
+      {
+        "command": "give-items-direct ScytheItem",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt05.on-battle-task-2": [
+      {
+        "command": "give-items-direct MagicPotionItem MagicPotionItem MagicPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt06.on-select-1": [
+      {
+        "command": "upgrade-unit [+Hero]Sir_Percival blackknight",
+        "condition": null
+      },
+      {
+        "command": "set-val percival-conversation-portrait chaoscampaign-percival-blackknight.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival CursedSwordItem",
+        "condition": null
+      },
+      {
+        "command": "play-conversation CXX_Percival_transformed",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAncientCrypt07",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt06.on-select-2": [
+      {
+        "command": "goto LevelAncientCrypt07",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt07.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelAncientCrypt08.on-exit": [
+      {
+        "command": "goto LevelVillage01",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFriendsFromHell02a",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell02a.on-exit": [
+      {
+        "command": "goto LevelFriendsFromHell02b",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell02b.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,18",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell02b.on-win": [
+      {
+        "command": "give-unit-experience * 75",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFriendsFromHell03",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell02b.on-battle-task-1": [
+      {
+        "command": "give-items-direct VialOfBloodPotionItem VialOfBloodPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell02b.on-battle-task-2": [
+      {
+        "command": "give-items-direct BeltOfStrengthItem",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell03.on-exit": [
+      {
+        "command": "give-unit succubus * false",
+        "condition": null
+      },
+      {
+        "command": "give-unit succubus * false",
+        "condition": null
+      },
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelChaosPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation CXX_Base_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelFriendsFromHell04.on-exit": [
+      {
+        "command": "goto LevelVillage01",
+        "condition": null
+      }
+    ],
+    "LevelVillage01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVillage02a",
+        "condition": null
+      }
+    ],
+    "LevelVillage02a.on-exit": [
+      {
+        "command": "goto LevelVillage02b",
+        "condition": null
+      }
+    ],
+    "LevelVillage02b.on-exit": [
+      {
+        "command": "goto LevelVillage03",
+        "condition": null
+      }
+    ],
+    "LevelVillage03.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelVillage03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 750",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVillage04",
+        "condition": null
+      }
+    ],
+    "LevelVillage03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelVillage03.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicPotionItem MagicPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelVillage03.on-battle-task-2": [
+      {
+        "command": "give-items-direct StrengthPotionItem GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelVillage04.on-exit": [
+      {
+        "command": "unlock-level LevelChimerasAttack01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelNitriko01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVillage05.on-exit": [
+      {
+        "command": "goto LevelNitriko01",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelChimerasAttack02a",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack02a.on-exit": [
+      {
+        "command": "goto LevelChimerasAttack02b",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack02b.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack02b.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 750",
+        "condition": null
+      },
+      {
+        "command": "goto LevelChimerasAttack03",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack02b.on-battle-task-1": [
+      {
+        "command": "give-items-direct BoneCandleItem",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack02b.on-battle-task-2": [
+      {
+        "command": "give-items-direct ChimeraBloodItem",
+        "condition": null
+      }
+    ],
+    "LevelChimerasAttack03.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelNitriko01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelNitriko02",
+        "condition": null
+      }
+    ],
+    "LevelNitriko02.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      }
+    ],
+    "LevelNitriko02.on-win": [
+      {
+        "command": "remove-units [+New]Zellan false",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Gilrock false",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache EXTRA",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes [-New]* false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 250",
+        "condition": null
+      },
+      {
+        "command": "upgrade-unit [+Hero]Bel'Kara demonmistress",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara EarringsOfViperItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival DwarvenSwordItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival DwarvenShieldItem",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSwamps01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelNitriko02.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "unequip-items *",
+        "condition": null
+      },
+      {
+        "command": "upgrade-unit [+Hero]Bel'Kara demonmistress",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara SuppressingChainItem",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAlchemistLab01",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab01.on-select-1": [
+      {
+        "command": "give-veteran chaoshydra",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAlchemistLab02",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab01.on-select-2": [
+      {
+        "command": "give-regular stonegolem",
+        "condition": null
+      },
+      {
+        "command": "give-regular stonegolem",
+        "condition": null
+      },
+      {
+        "command": "give-regular stonegolem",
+        "condition": null
+      },
+      {
+        "command": "give-regular stonegolem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-known-type magmagolem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-known-type icegolem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-known-type irongolem",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement GolemsMasterAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAlchemistLab02",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab01.on-select-3": [
+      {
+        "command": "goto LevelAlchemistLab02b",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,20",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02.on-win": [
+      {
+        "command": "remove-units [+New]Zellan false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAlchemistLab03",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02.on-battle-task-2": [
+      {
+        "command": "give-items-direct FireStoneItem",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02.on-battle-task-3": [
+      {
+        "command": "give-items-direct ThornBraceletItem",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02b.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,20",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02b.on-win": [
+      {
+        "command": "remove-units [+New]Zellan false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelAlchemistLab03",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02b.on-battle-task-1": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02b.on-battle-task-2": [
+      {
+        "command": "give-items-direct FireStoneItem",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab02b.on-battle-task-3": [
+      {
+        "command": "give-items-direct ThornBraceletItem",
+        "condition": null
+      }
+    ],
+    "LevelAlchemistLab03.on-exit": [
+      {
+        "command": "remove-unit-attribute BelKara SuppressingChainItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival AmuletOfLifeItem",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSwamps01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwamps01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamps02",
+        "condition": null
+      }
+    ],
+    "LevelSwamps02.on-exit": [
+      {
+        "command": "goto LevelSwamps03",
+        "condition": null
+      }
+    ],
+    "LevelSwamps03.on-exit": [
+      {
+        "command": "goto LevelSwamps03b",
+        "condition": null
+      }
+    ],
+    "LevelSwamps03b.on-exit": [
+      {
+        "command": "goto LevelSwamps04",
+        "condition": null
+      }
+    ],
+    "LevelSwamps04.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,24",
+        "condition": null
+      }
+    ],
+    "LevelSwamps04.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamps05",
+        "condition": null
+      }
+    ],
+    "LevelSwamps04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSwamps04.on-battle-task-1": [
+      {
+        "command": "give-items-direct VialOfBloodPotionItem VialOfBloodPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamps04.on-battle-task-2": [
+      {
+        "command": "give-items-direct MagicCrystalItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamps05.on-exit": [
+      {
+        "command": "unlock-level LevelSwamps07",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwamps06.on-exit": [
+      {
+        "command": "goto LevelSwamps07",
+        "condition": null
+      }
+    ],
+    "LevelSwamps07.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamps08a",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08a.on-exit": [
+      {
+        "command": "goto LevelSwamps08b",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08b.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,C12_BelKara_turn,2",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08b.on-win": [
+      {
+        "command": "give-unit-experience * 175",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSwamps09",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamps09",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08b.on-battle-task-1": [
+      {
+        "command": "give-items-direct SpellScrollItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08b.on-battle-task-2": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamps08c.on-exit": [
+      {
+        "command": "unlock-level LevelSwamps09",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwamps09.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "play-conversation CXX_Mancubus_gain",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamps09b",
+        "condition": null
+      }
+    ],
+    "LevelSwamps09b.on-exit": [
+      {
+        "command": "goto LevelSwamps10",
+        "condition": null
+      }
+    ],
+    "LevelSwamps10.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,24",
+        "condition": null
+      }
+    ],
+    "LevelSwamps10.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamps11",
+        "condition": null
+      }
+    ],
+    "LevelSwamps10.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSwamps10.on-battle-task-1": [
+      {
+        "command": "give-items-direct WarhornItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamps10.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelSwamps10.on-battle-task-3": [
+      {
+        "command": "give-items-direct ArchmageHoodItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamps11.on-exit": [
+      {
+        "command": "unlock-level LevelSwamps12",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwamps12.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelRedcastle01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwamps13.on-exit": [
+      {
+        "command": "goto LevelRedcastle01",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelAncientCrypt01",
+        "condition": null
+      },
+      {
+        "command": "goto LevelRedcastle01b",
+        "condition": "${hero-Sir_Percival-type}=='blackknight'"
+      },
+      {
+        "command": "goto LevelRedcastle02",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle01b.on-exit": [
+      {
+        "command": "remove-items CursedSwordItem 999",
+        "condition": null
+      },
+      {
+        "command": "set-val percival-conversation-portrait chaoscampaign-percival.png",
+        "condition": null
+      },
+      {
+        "command": "upgrade-unit [+Hero]Sir_Percival knight",
+        "condition": null
+      },
+      {
+        "command": "play-conversation CXX_Percival_cleansed",
+        "condition": null
+      },
+      {
+        "command": "goto LevelRedcastle02",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle02.on-exit": [
+      {
+        "command": "goto LevelRedcastle03a",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03a.on-exit": [
+      {
+        "command": "goto LevelRedcastle03b",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03b.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,28",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03b.on-win": [
+      {
+        "command": "remove-units [+New]Xar'Yagon false",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelFriendsFromHell01",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara DemonHeartItem",
+        "condition": "${item-DemonHeartItem-count}=='0'"
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelRedcastle04",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03b.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03b.on-battle-task-2": [
+      {
+        "command": "give-items-direct AmuletOfChaosItem",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle03b.on-battle-task-3": [
+      {
+        "command": "give-items-direct MagicalCompassItem",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle04.on-exit": [
+      {
+        "command": "unlock-level LevelRedcastle05",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle05.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival ExecutionerBladeItem",
+        "condition": null
+      },
+      {
+        "command": "goto LevelRedcastle06",
+        "condition": null
+      }
+    ],
+    "LevelRedcastle06.on-exit": [
+      {
+        "command": "goto LevelUndeadValley01",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley01.on-exit": [
+      {
+        "command": "give-elite paladin Sir_Edward",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward Hero,98,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward NoItemExchange",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward Slayer,Ogres",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ChampionGlobal,Knights:Soldiers",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward SaintWarhammerItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward HolyPendantItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward WolfShieldItem true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadValley02",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley02.on-exit": [
+      {
+        "command": "goto LevelUndeadValley03",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley03.on-init": [
+      {
+        "command": "give-unit-attribute Sir_Percival ConversationOnDamage,CXX_Percival_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara ConversationOnTurn,CXX_BelKara_impatient,30",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley03.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadValley04",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley03.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley03.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfAgilityItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadValley04.on-exit": [
+      {
+        "command": "remove-units Sir_Edward false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Sir_Thomas false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Sir_Cornish false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Sir_Lucan false",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelTheEnd01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd01.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd02",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd02.on-exit": [
+      {
+        "command": "upgrade-unit [+Hero]Sir_Percival paladin",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute Sir_Percival Seduced",
+        "condition": null
+      },
+      {
+        "command": "set-val demon-city-available no",
+        "condition": null
+      },
+      {
+        "command": "set-val percival-conversation-portrait chaoscampaign-percival.png",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache C Sir_Percival false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Sir_Percival false",
+        "condition": null
+      },
+      {
+        "command": "unequip-items *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache B * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd03",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd03.on-init": [
+      {
+        "command": "give-unit-attribute BelKara ConversationOnDamage,C16_Kara_damage",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd03.on-win": [
+      {
+        "command": "remove-units [+New]Sir_Percival false",
+        "condition": null
+      },
+      {
+        "command": "remove-units *",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Den",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Tom",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Les",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretDulcoSwamps01",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd03.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Sir_Percival false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd04",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd04.on-select-1": [
+      {
+        "command": "goto LevelQueenOfHell01",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd04.on-select-2": [
+      {
+        "command": "goto LevelTheEnd05",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd05.on-exit": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd06",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell01.on-exit": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-permanent-wounds *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelQueenOfHell02",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell02.on-exit": [
+      {
+        "command": "goto LevelQueenOfHell03",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell03.on-exit": [
+      {
+        "command": "goto LevelQueenOfHell04",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell04.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "goto LevelQueenOfHell05",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell04.on-battle-task-1": [
+      {
+        "command": "give-items-direct TimePotionItem TimePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell05.on-exit": [
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "goto LevelQueenOfHell06",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell06.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "goto LevelQueenOfHell07",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell06.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell06.on-battle-task-1": [
+      {
+        "command": "give-items-direct HellishCandleItem",
+        "condition": null
+      }
+    ],
+    "LevelQueenOfHell07.on-exit": [
+      {
+        "command": "give-unit-attribute BelKara CollarOfCommandItem",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd06",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd06.on-exit": [
+      {
+        "command": "unlock-achievement TheTamingOfTheShrewAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd07",
+        "condition": "${item-CollarOfCommandItem-count}!='0'"
+      },
+      {
+        "command": "goto LevelTheEnd06b",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd06b.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd07.on-exit": [
+      {
+        "command": "goto LevelTheEnd07b",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd07b.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretOutbreak01.on-exit": [
+      {
+        "command": "remove-units *",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Dan",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Tom",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Les",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement ZWorldWarAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretOutbreak02",
+        "condition": null
+      }
+    ],
+    "LevelSecretOutbreak02.on-win": [
+      {
+        "command": "goto LevelSecretOutbreak03",
+        "condition": null
+      }
+    ],
+    "LevelSecretOutbreak02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSecretOutbreak03.on-exit": [
+      {
+        "command": "give-unit knight Sir_Percival true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Seduced",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Intelligent",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Percival Defender",
+        "condition": null
+      },
+      {
+        "command": "set-val percival-conversation-portrait chaoscampaign-percival.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 45",
+        "condition": null
+      },
+      {
+        "command": "give-unit succubus Bel'Kara true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute BelKara Unbreakable",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 162",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretFortWolfholt02",
+        "condition": null
+      }
+    ],
+    "LevelSecretFortWolfholt02.on-win": [
+      {
+        "command": "give-unit-experience * 75",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFortWolfholt03",
+        "condition": null
+      }
+    ],
+    "LevelSecretFortWolfholt02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSecretDulcoSwamps01.on-win": [
+      {
+        "command": "goto LevelTheEnd04",
+        "condition": null
+      }
+    ],
+    "LevelSecretDulcoSwamps01.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd04",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "trigger_conditions": {
+    "LevelKnightPercival02b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelKnightPercival02b.on-battle-task-2": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelFortWolfholt02b.on-battle-task-1": "(${battle-enemy-type-necromancer-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelFortWolfholt02b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelAncientCrypt03.on-battle-task-1": "(${battle-enemy-type-abomination-count}=='0')",
+    "LevelAncientCrypt03.on-battle-task-2": "(${battle-enemy-race-Skeletons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelAncientCrypt03.on-battle-task-3": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelAncientCrypt05.on-battle-task-1": "(${battle-enemy-type-wight-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelAncientCrypt05.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelFriendsFromHell02b.on-battle-task-1": "(${battle-enemy-type-fiend-count}=='0')",
+    "LevelFriendsFromHell02b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelVillage03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelVillage03.on-battle-task-2": "(${battle-enemy-type-shaman-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelChimerasAttack02b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelChimerasAttack02b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelAlchemistLab02.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelAlchemistLab02.on-battle-task-2": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelAlchemistLab02.on-battle-task-3": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelAlchemistLab02b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_11)",
+    "LevelAlchemistLab02b.on-battle-task-2": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelAlchemistLab02b.on-battle-task-3": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelSwamps04.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelSwamps04.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelSwamps08b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "LevelSwamps08b.on-battle-task-2": "(${battle-enemy-race-Ogres-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelSwamps10.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_14)",
+    "LevelSwamps10.on-battle-task-2": "(${battle-enemy-race-Shamans-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelSwamps10.on-battle-task-3": "(${battle-enemy-race-Hydras-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelRedcastle03b.on-battle-task-1": "(${battle-enemy-race-Hydras-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelRedcastle03b.on-battle-task-2": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelRedcastle03b.on-battle-task-3": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelUndeadValley03.on-battle-task-1": "(${battle-enemy-race-Dragons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelUndeadValley03.on-battle-task-2": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelQueenOfHell04.on-battle-task-1": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelQueenOfHell06.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)"
+  },
+  "limits": [
+    "Source entry coverage excludes script-generated English and does not establish resource loading precedence.",
+    "Serialized names and XML commands do not prove runtime triggering.",
+    "Original invented incantations and creature speech are retained; resource entries are not words."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

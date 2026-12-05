@@ -1,0 +1,191 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 47,
+  "new_level_entries": 31,
+  "new_dialogue_entries": 16,
+  "existing_entries_in_checked_groups": 18,
+  "existing_prelude_entries_checked": 20,
+  "external_route_commands": {
+    "LevelBrassShieldInn01b.on-select-4": [
+      {
+        "command": "play-conversation VXX_Tavern_ForestTreasure_info",
+        "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='3')"
+      },
+      {
+        "command": "unlock-level LevelForestTreasure01",
+        "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='3')"
+      }
+    ],
+    "LevelChurchReturn06.on-exit": [
+      {
+        "command": "lock-level LevelForestTreasure01",
+        "condition": null
+      }
+    ]
+  },
+  "level_counts": {
+    "LevelForestTreasure01": 29,
+    "LevelForestTreasure02": 2
+  },
+  "dialogue_counts": {
+    "V07_Ent_damage": 8,
+    "V07_Ent_death": 8,
+    "VXX_Angela_damage": 4,
+    "VXX_Angela_impatient": 6,
+    "VXX_Franky_damage": 4,
+    "VXX_Nazell_damage": 4,
+    "VXX_Tavern_ForestTreasure_info": 20
+  },
+  "text_free_levels": [],
+  "triggers": {
+    "LevelForestTreasure01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelForestTreasure02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForestTreasure02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForestTreasure02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForestTreasure02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForestTreasure02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Maul of Strength: Eliminate all Ents before turn ten",
+      "condition": "(${battle-enemy-type-ent-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item MaulOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForestTreasure02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Ruby: Win battle before turn fourteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_14)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem RubyItem RubyItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {},
+  "battle_tasks": {
+    "LevelForestTreasure02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Maul of Strength: Eliminate all Ents before turn ten",
+      "condition": "(${battle-enemy-type-ent-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item MaulOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForestTreasure02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Ruby: Win battle before turn fourteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_14)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem RubyItem RubyItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {},
+  "board_dialogue_name_occurrences": {
+    "V07_Forest_Treasure.brd": {
+      "V07_Ent_damage": 16,
+      "V07_Ent_death": 2
+    }
+  },
+  "explicit_dialogue_references": {
+    "VXX_Angela_damage": [
+      "LevelForestTreasure02.on-init"
+    ],
+    "VXX_Nazell_damage": [
+      "LevelForestTreasure02.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelForestTreasure02.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelForestTreasure02.on-init"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {},
+  "dynamic_exits": {
+    "LevelForestTreasure02.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "images": [],
+  "flags": [
+    "V07_Ent_damage.conversations.2.ignore-dead"
+  ],
+  "excluded_internal_fields": [
+    "LevelForestTreasure02.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "The already translated tavern prelude remains outside new-entry counts.",
+    "Victory returns directly to the world map; no separate outcome story is present in this route.",
+    "The later ChurchReturn06 lock command is checked as an external reference; that story remains outside this batch.",
+    "Static checks do not establish chest contents, task timing, dynamic defeat routing or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

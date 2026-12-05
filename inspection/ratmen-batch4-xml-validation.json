@@ -1,0 +1,520 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelSorodonRatmenDairyRaid01a": 30,
+    "LevelSorodonRatmenDairyRaid01b": 1,
+    "LevelSorodonRatmenDairyRaid01c": 13,
+    "LevelSorodonRatmenDairyRaid01d": 11,
+    "LevelSorodonRatmenSewerDefense01a": 21,
+    "LevelSorodonRatmenSewerDefense01b": 33,
+    "LevelSorodonRatmenSewerDefense01c": 2,
+    "LevelSorodonRatmenSewerDefense01d": 15
+  },
+  "dialogue_counts": {
+    "R10_Bull_activation": 6,
+    "R10_TreasureChest_damage": 2,
+    "R11_DwarvenLord_death": 4,
+    "RXX_Indulf_damage": 6,
+    "RXX_Indulf_impatient": 10,
+    "RXX_Indulf_story": 14,
+    "RXX_Lexa_damage": 10
+  },
+  "existing_dialogue_groups_rechecked": [
+    "RXX_Indulf_damage",
+    "RXX_Indulf_impatient",
+    "RXX_Indulf_story",
+    "RXX_Lexa_damage"
+  ],
+  "commands": {
+    "LevelSorodonRatmenDairyRaid01a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmenDairyRaid01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenDairyRaid01b.on-exit": [
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmenDairyRaid01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenDairyRaid01c.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,20",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenDairyRaid01c.on-win": [
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmenDairyRaid01d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenDairyRaid01c.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenDairyRaid01c.on-battle-task-1": [
+      {
+        "command": "set-val battle-team-Cheese-unit-count",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct CheeseItem CheeseItem CheeseItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenDairyRaid01d.on-exit": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_Indulf_story",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmenSewerDefense01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01b.on-exit": [
+      {
+        "command": "goto LevelSorodonRatmenSewerDefense01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01c.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01c.on-win": [
+      {
+        "command": "goto LevelSorodonRatmenSewerDefense01d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01c.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01c.on-battle-task-1": [
+      {
+        "command": "give-items-direct RingOfMagicItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01c.on-battle-task-2": [
+      {
+        "command": "give-items-direct SpeedPotionItem SpeedPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenSewerDefense01d.on-exit": [
+      {
+        "command": "unlock-level LevelRatmenPlayerBase01",
+        "condition": "(${player-base-level}=='1')"
+      },
+      {
+        "command": "unlock-level LevelRatmenPlayerBase02",
+        "condition": "(${player-base-level}=='2')"
+      },
+      {
+        "command": "unlock-level LevelRatmenPlayerBase03",
+        "condition": "(${player-base-level}=='3')"
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelSorodonRatmenDairyRaid01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmenDairyRaid01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenDairyRaid01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmenDairyRaid01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenDairyRaid01c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,20",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenDairyRaid01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmenDairyRaid01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenDairyRaid01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenDairyRaid01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Open all Cheese chests!",
+      "task-mandatory": "true",
+      "condition": "(${battle-team-Cheese-unit-count}==0)",
+      "commands": [
+        {
+          "command": "set-val battle-team-Cheese-unit-count",
+          "condition": null
+        },
+        {
+          "command": "give-items-direct CheeseItem CheeseItem CheeseItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenDairyRaid01d.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_Indulf_story",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmenSewerDefense01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmenSewerDefense01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,16",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmenSewerDefense01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magic Ring: Kill Gaddar before turn eight",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Elixir of Swiftness: Eliminate Gunners before turn six",
+      "condition": "(${battle-enemy-type-dwarfgunner-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct SpeedPotionItem SpeedPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01d.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelRatmenPlayerBase01",
+          "condition": "(${player-base-level}=='1')"
+        },
+        {
+          "command": "unlock-level LevelRatmenPlayerBase02",
+          "condition": "(${player-base-level}=='2')"
+        },
+        {
+          "command": "unlock-level LevelRatmenPlayerBase03",
+          "condition": "(${player-base-level}=='3')"
+        },
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelSorodonRatmenDairyRaid01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Open all Cheese chests!",
+      "task-mandatory": "true",
+      "condition": "(${battle-team-Cheese-unit-count}==0)",
+      "commands": [
+        {
+          "command": "set-val battle-team-Cheese-unit-count",
+          "condition": null
+        },
+        {
+          "command": "give-items-direct CheeseItem CheeseItem CheeseItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magic Ring: Kill Gaddar before turn eight",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenSewerDefense01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Elixir of Swiftness: Eliminate Gunners before turn six",
+      "condition": "(${battle-enemy-type-dwarfgunner-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct SpeedPotionItem SpeedPotionItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "excluded_internal_fields": {
+    "LevelSorodonRatmenDairyRaid01c.text": "Indulf + Lexa VS Cows / Bulls",
+    "LevelSorodonRatmenSewerDefense01c.text": "Indulf + Lexa VS Dwarf army in sewer"
+  },
+  "images": [
+    "LevelSorodonRatmenDairyRaid01c.conversations.0"
+  ],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "R10_Cow_Farm.brd": {
+      "R10_TreasureChest_damage": 2,
+      "R10_Bull_activation": 4
+    },
+    "R11_Unwelcome_Dwarves.brd": {
+      "R11_DwarvenLord_death": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "RXX_Indulf_damage": [
+      "LevelSorodonRatmenDairyRaid01c.on-init",
+      "LevelSorodonRatmenSewerDefense01c.on-init"
+    ],
+    "RXX_Lexa_damage": [
+      "LevelSorodonRatmenDairyRaid01c.on-init",
+      "LevelSorodonRatmenSewerDefense01c.on-init"
+    ],
+    "RXX_Indulf_impatient": [
+      "LevelSorodonRatmenDairyRaid01c.on-init",
+      "LevelSorodonRatmenSewerDefense01c.on-init"
+    ],
+    "RXX_Indulf_story": [
+      "LevelSorodonRatmenDairyRaid01d.on-exit"
+    ]
+  },
+  "shared_base_destinations": {
+    "LevelRatmenPlayerBase01": [
+      "LevelSorodonRatmenSewerDefense01d.on-exit"
+    ],
+    "LevelRatmenPlayerBase02": [
+      "LevelSorodonRatmenSewerDefense01d.on-exit"
+    ],
+    "LevelRatmenPlayerBase03": [
+      "LevelSorodonRatmenSewerDefense01d.on-exit"
+    ]
+  },
+  "dynamic_failure_exits": {
+    "LevelSorodonRatmenDairyRaid01c.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelSorodonRatmenSewerDefense01c.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "predecessor_unlocks": {
+    "LevelSorodonRatmenWaterSupply01d": "LevelSorodonRatmenSewerDefense01a",
+    "LevelSorodonRatmenRestaurantRaid01d": "LevelSorodonRatmenDairyRaid01a"
+  },
+  "new_content_entries": 138,
+  "translated_main_campaign_entries": 1288,
+  "source_main_campaign_entries": 3710,
+  "separate_expansion_level_entries": 616,
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "Mandatory cheese task checks the Cheese team count, not a hardcoded chest quantity.",
+    "Gaddar task checks all remaining enemy heroes; no runtime kill/reward behavior established.",
+    "Base reopening depends on player-base-level; this does not prove other state values or layout.",
+    "Original story wording and scene order are preserved; static validation is not in-game testing."
+  ]
+}

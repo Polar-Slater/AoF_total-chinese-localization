@@ -1,0 +1,193 @@
+{
+  "level_content_entries": {
+    "Level22": 2,
+    "Level23": 14,
+    "LevelSecret01": 1,
+    "LevelSecret02": 16,
+    "LevelSecret03": 1,
+    "Level22b": 0
+  },
+  "dialogue_content_entries": {
+    "U07_Chieftain_damage": 8,
+    "U07_OgreOrShaman_death": 6,
+    "U07_Ogre_damage": 4,
+    "UXX_Vision_2": 8
+  },
+  "total_added_content_entries": 60,
+  "image_only_indices_preserved": [
+    "UXX_Vision_2.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level23.text: internal battle summary absent from English properties",
+    "LevelSecret02.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_references_checked": {
+    "U07_Greenskins_Dispute.brd": [
+      "U07_OgreOrShaman_death",
+      "U07_Ogre_damage"
+    ],
+    "U15S_Battle_Royale.brd": []
+  },
+  "unlinked_dialogue_groups": {
+    "U07_Chieftain_damage": "XML and English exist; no literal reference in Undead archive XML or decompressed boards"
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Krill_impatient",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death",
+    "UXX_Vision_2"
+  ],
+  "reviewed_commands": {
+    "Level22.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 500",
+        null
+      ],
+      [
+        "goto Level22b",
+        null
+      ]
+    ],
+    "Level23.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,22",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level23.on-win": [
+      [
+        "give-unit-experience * 100",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_2",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level23.on-lose": [
+      [
+        "goto LevelSecret01",
+        null
+      ]
+    ],
+    "Level23.on-battle-task-1": [
+      [
+        "give-item BoneArmorItem",
+        null
+      ]
+    ],
+    "Level23.on-battle-task-2": [
+      [
+        "give-item BoneHelmetItem",
+        null
+      ]
+    ],
+    "LevelSecret01.on-exit": [
+      [
+        "add-units-cache A * true",
+        null
+      ],
+      [
+        "remove-units-but-heroes *",
+        null
+      ],
+      [
+        "goto LevelSecret02",
+        null
+      ]
+    ],
+    "LevelSecret02.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,28",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "LevelSecret02.on-win": [
+      [
+        "clear-units-cache EXTRA",
+        null
+      ],
+      [
+        "remove-units-but-heroes [-New]* false",
+        null
+      ],
+      [
+        "retrieve-units-cache A",
+        null
+      ],
+      [
+        "clear-units-cache A",
+        null
+      ],
+      [
+        "give-unit-experience * 175",
+        null
+      ],
+      [
+        "goto LevelSecret03",
+        null
+      ]
+    ],
+    "LevelSecret02.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "LevelSecret03.on-exit": [
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level22b.on-exit": [
+      [
+        "goto Level23",
+        null
+      ]
+    ]
+  },
+  "runtime_trigger_behavior": "Not tested; dynamic defeat target preserved."
+}

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "batch": "minigame-scripts-1",
+  "translated_script_labels": 34,
+  "changed_display_assignments": 44,
+  "added_display_lookup_commands": 30,
+  "original_resource_denominators_unchanged": true,
+  "runtime_properties_files": 50,
+  "runtime_entries_including_metadata": 24705,
+  "runtime_files_by_locale": {
+    "zh": 49,
+    "en": 1
+  },
+  "runtime_entries_by_locale": {
+    "zh": 24669,
+    "en": 36
+  },
+  "generated_xml_files": 3,
+  "previous_editable_properties": 116,
+  "previous_editable_properties_unchanged": 115,
+  "previous_runtime_properties": 48,
+  "previous_runtime_properties_unchanged": 47,
+  "only_previous_content_key_changed": "SXX_GameCups_fail_select.conversations.0.selection-text",
+  "script_engine_cases": 2709,
+  "all_four_card_hands": 2401,
+  "script_engine_locales": [
+    "zh",
+    "en",
+    "de (English fallback)"
+  ],
+  "script_engine_result": "Passed; all localized results expected and English/fallback match original expressions",
+  "font_styles": [
+    "plain",
+    "bold",
+    "italic",
+    "bold-italic"
+  ],
+  "java_properties_and_font_check": "Passed; shared and minigame references have zero missing keys",
+  "inventory_layout": "Passed: three fixtures, required height 497/500, item panel 590x467",
+  "description_bytes": 3501,
+  "description_changed": false,
+  "source_xml_and_generated_overrides_tracked": false,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": "Deferred",
+  "limits": [
+    "Probe uses in-memory localization caches; Workshop discovery and precedence untested",
+    "Mid-minigame saves can retain previous display values until reassigned",
+    "Other mods overriding the same levels can conflict",
+    "No claim of exhaustive script/engine/image text coverage"
+  ]
+}

@@ -1,0 +1,1363 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 555,
+  "new_level_entries": 204,
+  "new_dialogue_entries": 351,
+  "existing_entries_in_checked_groups": 28,
+  "existing_prelude_entries_checked": 16,
+  "shared_game_dependencies": {
+    "SXX_GameCards_init_select": {
+      "content_entries": 1,
+      "trigger_references": [
+        {
+          "type": "on-select-1",
+          "level": "LevelGameCards"
+        },
+        {
+          "type": "on-select-2",
+          "level": "LevelGameCards"
+        },
+        {
+          "type": "on-select-50",
+          "level": "LevelGameCards"
+        }
+      ]
+    },
+    "SXX_GameCups_init_select": {
+      "content_entries": 1,
+      "trigger_references": [
+        {
+          "type": "on-select-1",
+          "level": "LevelGameCups"
+        },
+        {
+          "type": "on-select-2",
+          "level": "LevelGameCups"
+        },
+        {
+          "type": "on-select-50",
+          "level": "LevelGameCups"
+        }
+      ]
+    },
+    "SXX_GameDice_init_select": {
+      "content_entries": 1,
+      "trigger_references": [
+        {
+          "type": "on-select-1",
+          "level": "LevelGameDice"
+        },
+        {
+          "type": "on-select-2",
+          "level": "LevelGameDice"
+        },
+        {
+          "type": "on-select-50",
+          "level": "LevelGameDice"
+        }
+      ]
+    }
+  },
+  "level_counts": {
+    "LevelDarkCastleCasino01": 7,
+    "LevelDarkCastleCasino01a": 1,
+    "LevelDarkCastleCasino02": 10,
+    "LevelDarkCastleCasino03": 10,
+    "LevelDarkCastleCasino02b": 3,
+    "LevelDarkCastleCasino04": 11,
+    "LevelDarkCastleCasino05": 41,
+    "LevelDarkCastleCasino06": 28,
+    "LevelDarkCastleCasino06b": 0,
+    "LevelDarkCastleCasinoIndulf01": 16,
+    "LevelDarkCastleCasinoIndulf02": 1,
+    "LevelDarkCastleCasinoIndulf03": 15,
+    "LevelDarkCastleCasinoIndulf04": 9,
+    "LevelDarkCastleCasinoIndulf05": 51,
+    "LevelDefeatIndulf": 1
+  },
+  "dialogue_counts": {
+    "V18_Angela_damage": 4,
+    "V18_Berserker_damage": 4,
+    "V18_DwarvenEngineer_damage": 14,
+    "V18_DwarvenRogue_damage": 4,
+    "V19_Angela_damage": 4,
+    "V19_Mage_damage": 4,
+    "V19_Nazell_damage": 6,
+    "V19_Ogre_damage": 8,
+    "V20_Indulf_damage": 10,
+    "V20_IronGolem_death": 6,
+    "VXX_Angela_damage2": 6,
+    "VXX_Angela_impatient": 6,
+    "VXX_Clue_gain": 2,
+    "VXX_DarkCastleCasino_Dilbo_info": 40,
+    "VXX_DarkCastleCasino_Drunks_lose": 4,
+    "VXX_DarkCastleCasino_Drunks_won": 8,
+    "VXX_DarkCastleCasino_FifthCrimeLord_info": 32,
+    "VXX_DarkCastleCasino_Indulf_exit": 24,
+    "VXX_DarkCastleCasino_Indulf_game": 64,
+    "VXX_DarkCastleCasino_Indulf_info": 14,
+    "VXX_DarkCastleCasino_Indulf_info_2": 2,
+    "VXX_DarkCastleCasino_Indulf_select": 3,
+    "VXX_DarkCastleCasino_Indulf_story": 50,
+    "VXX_DarkCastleCasino_IronKiller_info": 22,
+    "VXX_DarkCastleCasino_Mordin_info": 16,
+    "VXX_DarkCastleCasino_enter": 8,
+    "VXX_Franky_damage": 4,
+    "VXX_Nazell_damage2": 4,
+    "VXX_Nazell_damage3": 6,
+    "VXX_Tavern_Indulf_info": 16
+  },
+  "text_free_levels": [
+    "LevelDarkCastleCasino06b"
+  ],
+  "triggers": {
+    "LevelDarkCastleCasino01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's go back.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Enter the gates.",
+      "description": "Enter the Dark Castle.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelDarkCastleCasino02",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_enter",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-init": {
+      "type": "on-init",
+      "executions-limit": "1",
+      "condition": "(${vampirehunter-campaign-quest-indulf-state}=='1')AND(${vampirehunter-campaign-quest-yazgut-state}=='9')AND(${vampirehunter-campaign-quest-grogan-state}=='9')AND(${vampirehunter-campaign-quest-balbus-state}=='9')",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 2",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Play a game of dice.",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino03",
+          "condition": "(${random-per-hour}%4=='1')AND(${casino-brawl-available}!='no')"
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Play a game of cups.",
+      "description": "Do you fancy a little game of cups?",
+      "icon-menu": "gamblecups.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino03",
+          "condition": "(${random-per-hour}%4=='1')AND(${casino-brawl-available}!='no')"
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Ask about Indulf's whereabouts.",
+      "condition": "${vampirehunter-campaign-quest-indulf-state}=='1'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_info",
+          "condition": "${casino-indulf-asked}!='yes'"
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_info_2 true",
+          "condition": "${casino-indulf-asked}=='yes'"
+        },
+        {
+          "command": "set-val casino-indulf-asked yes",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino03.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V18_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino03.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "set-val casino-brawl-available no",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache EXTRA",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes [-New]* false",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Drunks_won",
+          "condition": null
+        },
+        {
+          "command": "give-item RandomItem,2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino03.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "set-val casino-brawl-available no",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache EXTRA",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes [-New]* false",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Drunks_lose",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Push your way to Black Knight!",
+      "icon-attribute": "strong.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Silently follow Black Knight.",
+      "icon-attribute": "stealthattack.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Wait for an opportunity.",
+      "icon-menu": "wait.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Chat with pipe-smoking noble.",
+      "hidden-when-disabled": "true",
+      "condition": "${vampirehunter-campaign-clue-DilboTalk-counter}!='1'",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Dilbo_info true",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-DilboTalk-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Chat with patrons and buy them drinks (200 gp).",
+      "condition": "${gold}GREATER_EQUAL_200",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -200",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino04.on-select-3": {
+      "type": "on-select-3",
+      "text": "Try to sneak into the basement.",
+      "icon-attribute": "stealthattack.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level LevelDarkCastleCasino02",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastleCasinoIndulf01",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino06.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino06b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino06b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V19_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,V19_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino06b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "lock-level LevelDarkCastleCasino02",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastleCasinoIndulf01",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino06b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatIndulf",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Mordin_info",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-1": {
+      "type": "on-select-1",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Play a game of cards with Indulf.",
+      "description": "Do you fancy a little game of cards?",
+      "icon-menu": "gamblecards.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_game",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCards_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-3": {
+      "type": "on-select-3",
+      "text": "Play a game of dice with Indulf.",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_game",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-4": {
+      "type": "on-select-4",
+      "text": "Play a game of cups with Indulf.",
+      "description": "Do you fancy a little game of cups?",
+      "icon-menu": "gamblecups.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_game",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-5": {
+      "type": "on-select-5",
+      "executions-limit": "1",
+      "text": "Ask about the fifth crime lord's whereabouts.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_FifthCrimeLord_info",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-6": {
+      "type": "on-select-6",
+      "text": "Chat with pipe-smoking noble.",
+      "hidden-when-disabled": "true",
+      "condition": "${vampirehunter-campaign-clue-DilboTalk-counter}!='1'",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Dilbo_info true",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-DilboTalk-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-7": {
+      "type": "on-select-7",
+      "executions-limit": "1",
+      "text": "Ask about Indulf's story.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_story true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-8": {
+      "type": "on-select-8",
+      "executions-limit": "1",
+      "text": "Ask Indulf about the Iron Killer.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_IronKiller_info",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-9": {
+      "type": "on-select-9",
+      "text": "Check into a luxury suite.",
+      "condition": "${vampirehunter-campaign-quest-indulf-state}=='3'",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "sleepv2.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf04.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf04.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf04.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatIndulf",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magical Hourglass: Eliminate all golems before turn six",
+      "condition": "(${battle-team-Iron_Killer-unit-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-item MagicalHourglassItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 9",
+          "condition": null
+        },
+        {
+          "command": "lock-level LevelDarkCastleCasinoIndulf01",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_exit",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelRedCrab01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDefeatIndulf.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-achievement BattleLostAchievement",
+          "condition": null
+        },
+        {
+          "command": "end-game",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelDarkCastleCasino01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's go back.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Enter the gates.",
+      "description": "Enter the Dark Castle.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Play a game of dice.",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino03",
+          "condition": "(${random-per-hour}%4=='1')AND(${casino-brawl-available}!='no')"
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Play a game of cups.",
+      "description": "Do you fancy a little game of cups?",
+      "icon-menu": "gamblecups.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino03",
+          "condition": "(${random-per-hour}%4=='1')AND(${casino-brawl-available}!='no')"
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Ask about Indulf's whereabouts.",
+      "condition": "${vampirehunter-campaign-quest-indulf-state}=='1'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_info",
+          "condition": "${casino-indulf-asked}!='yes'"
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_info_2 true",
+          "condition": "${casino-indulf-asked}=='yes'"
+        },
+        {
+          "command": "set-val casino-indulf-asked yes",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Push your way to Black Knight!",
+      "icon-attribute": "strong.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Silently follow Black Knight.",
+      "icon-attribute": "stealthattack.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino02b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Wait for an opportunity.",
+      "icon-menu": "wait.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Chat with pipe-smoking noble.",
+      "hidden-when-disabled": "true",
+      "condition": "${vampirehunter-campaign-clue-DilboTalk-counter}!='1'",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Dilbo_info true",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-DilboTalk-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Chat with patrons and buy them drinks (200 gp).",
+      "condition": "${gold}GREATER_EQUAL_200",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -200",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleCasino05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasino04.on-select-3": {
+      "type": "on-select-3",
+      "text": "Try to sneak into the basement.",
+      "icon-attribute": "stealthattack.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasino06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-1": {
+      "type": "on-select-1",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Play a game of cards with Indulf.",
+      "description": "Do you fancy a little game of cards?",
+      "icon-menu": "gamblecards.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_game",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCards_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-3": {
+      "type": "on-select-3",
+      "text": "Play a game of dice with Indulf.",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_game",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-4": {
+      "type": "on-select-4",
+      "text": "Play a game of cups with Indulf.",
+      "description": "Do you fancy a little game of cups?",
+      "icon-menu": "gamblecups.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_game",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-5": {
+      "type": "on-select-5",
+      "executions-limit": "1",
+      "text": "Ask about the fifth crime lord's whereabouts.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_FifthCrimeLord_info",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-6": {
+      "type": "on-select-6",
+      "text": "Chat with pipe-smoking noble.",
+      "hidden-when-disabled": "true",
+      "condition": "${vampirehunter-campaign-clue-DilboTalk-counter}!='1'",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Dilbo_info true",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-DilboTalk-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-7": {
+      "type": "on-select-7",
+      "executions-limit": "1",
+      "text": "Ask about Indulf's story.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_Indulf_story true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-8": {
+      "type": "on-select-8",
+      "executions-limit": "1",
+      "text": "Ask Indulf about the Iron Killer.",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_DarkCastleCasino_IronKiller_info",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleCasinoIndulf01.on-select-9": {
+      "type": "on-select-9",
+      "text": "Check into a luxury suite.",
+      "condition": "${vampirehunter-campaign-quest-indulf-state}=='3'",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "sleepv2.png",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleCasinoIndulf02",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelDarkCastleCasinoIndulf04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magical Hourglass: Eliminate all golems before turn six",
+      "condition": "(${battle-team-Iron_Killer-unit-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-item MagicalHourglassItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {
+    "VXX_DarkCastleCasino_Indulf_select.0": {
+      "type": "on-select-1",
+      "level": "LevelDarkCastleCasino02b"
+    },
+    "VXX_DarkCastleCasino_Indulf_select.1": {
+      "type": "on-select-2",
+      "level": "LevelDarkCastleCasino02b"
+    },
+    "VXX_DarkCastleCasino_Indulf_select.2": {
+      "type": "on-select-3",
+      "level": "LevelDarkCastleCasino02b"
+    }
+  },
+  "board_dialogue_name_occurrences": {
+    "V18_Casino_Drunkards.brd": {
+      "V18_DwarvenRogue_damage": 2,
+      "V18_Berserker_damage": 1,
+      "V18_DwarvenEngineer_damage": 2
+    },
+    "V19_Casino_Guards.brd": {
+      "V19_Mage_damage": 1,
+      "V19_Ogre_damage": 2
+    },
+    "V20_Indulf_Rescue.brd": {
+      "V20_Indulf_damage": 1,
+      "V20_IronGolem_death": 3
+    }
+  },
+  "explicit_dialogue_references": {
+    "VXX_DarkCastleCasino_enter": [
+      "LevelDarkCastleCasino01a.on-exit"
+    ],
+    "VXX_DarkCastleCasino_Indulf_select": [
+      "LevelDarkCastleCasino02.on-init"
+    ],
+    "SXX_GameDice_init_select": [
+      "LevelDarkCastleCasino02.on-select-2",
+      "LevelDarkCastleCasinoIndulf01.on-select-3"
+    ],
+    "SXX_GameCups_init_select": [
+      "LevelDarkCastleCasino02.on-select-3",
+      "LevelDarkCastleCasinoIndulf01.on-select-4"
+    ],
+    "VXX_DarkCastleCasino_Indulf_info": [
+      "LevelDarkCastleCasino02.on-select-4"
+    ],
+    "VXX_DarkCastleCasino_Indulf_info_2": [
+      "LevelDarkCastleCasino02.on-select-4"
+    ],
+    "V18_Angela_damage": [
+      "LevelDarkCastleCasino03.on-init"
+    ],
+    "VXX_Nazell_damage2": [
+      "LevelDarkCastleCasino03.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelDarkCastleCasino03.on-init",
+      "LevelDarkCastleCasino06b.on-init",
+      "LevelDarkCastleCasinoIndulf04.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelDarkCastleCasino03.on-init",
+      "LevelDarkCastleCasino06b.on-init",
+      "LevelDarkCastleCasinoIndulf04.on-init"
+    ],
+    "VXX_DarkCastleCasino_Drunks_won": [
+      "LevelDarkCastleCasino03.on-win"
+    ],
+    "VXX_DarkCastleCasino_Drunks_lose": [
+      "LevelDarkCastleCasino03.on-lose"
+    ],
+    "VXX_DarkCastleCasino_Dilbo_info": [
+      "LevelDarkCastleCasino04.on-select-1",
+      "LevelDarkCastleCasinoIndulf01.on-select-6"
+    ],
+    "VXX_Clue_gain": [
+      "LevelDarkCastleCasino04.on-select-1",
+      "LevelDarkCastleCasinoIndulf01.on-select-6"
+    ],
+    "V19_Angela_damage": [
+      "LevelDarkCastleCasino06b.on-init"
+    ],
+    "V19_Nazell_damage": [
+      "LevelDarkCastleCasino06b.on-init"
+    ],
+    "VXX_DarkCastleCasino_Mordin_info": [
+      "LevelDarkCastleCasinoIndulf01.on-init"
+    ],
+    "VXX_DarkCastleCasino_Indulf_game": [
+      "LevelDarkCastleCasinoIndulf01.on-select-2",
+      "LevelDarkCastleCasinoIndulf01.on-select-3",
+      "LevelDarkCastleCasinoIndulf01.on-select-4"
+    ],
+    "SXX_GameCards_init_select": [
+      "LevelDarkCastleCasinoIndulf01.on-select-2"
+    ],
+    "VXX_DarkCastleCasino_FifthCrimeLord_info": [
+      "LevelDarkCastleCasinoIndulf01.on-select-5"
+    ],
+    "VXX_DarkCastleCasino_Indulf_story": [
+      "LevelDarkCastleCasinoIndulf01.on-select-7"
+    ],
+    "VXX_DarkCastleCasino_IronKiller_info": [
+      "LevelDarkCastleCasinoIndulf01.on-select-8"
+    ],
+    "VXX_Angela_damage2": [
+      "LevelDarkCastleCasinoIndulf04.on-init"
+    ],
+    "VXX_Nazell_damage3": [
+      "LevelDarkCastleCasinoIndulf04.on-init"
+    ],
+    "VXX_DarkCastleCasino_Indulf_exit": [
+      "LevelDarkCastleCasinoIndulf05.on-exit"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {
+    "LevelRedCrab01": [
+      "LevelDarkCastleCasinoIndulf05.on-exit"
+    ]
+  },
+  "dynamic_exits": {},
+  "images": [
+    "LevelDarkCastleCasino03.conversations.0",
+    "LevelDarkCastleCasino05.conversations.19",
+    "LevelDarkCastleCasino06.conversations.0",
+    "VXX_DarkCastleCasino_Indulf_game.conversations.0",
+    "VXX_DarkCastleCasino_Indulf_select.conversations.0",
+    "VXX_DarkCastleCasino_Indulf_select.conversations.2"
+  ],
+  "flags": [
+    "V19_Nazell_damage.conversations.1.ignore-dead",
+    "V19_Nazell_damage.conversations.2.ignore-dead",
+    "V20_Indulf_damage.conversations.3.ignore-dead",
+    "V20_IronGolem_death.conversations.1.ignore-dead"
+  ],
+  "excluded_internal_fields": [
+    "LevelDarkCastleCasino03.text",
+    "LevelDarkCastleCasino06b.text",
+    "LevelDarkCastleCasinoIndulf04.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "Red Crab is an unlocked follow-up outside this batch.",
+    "Shared game entry text and trigger targets are checked; script-generated English and game outcomes remain outside campaign totals.",
+    "Casino brawl cache restoration and RandomItem,2 are recorded without inferring runtime item selection.",
+    "Suite access tests state 3, set before the shared game starts; fixed winnings prose does not establish a required victory or room charge.",
+    "The task checks the entire Iron_Killer team count, while the original label says all golems.",
+    "The exit dialogue says three crime lords died despite earlier Balbus escape dialogue (TXT-021); original meaning is preserved.",
+    "Static checks do not establish cache behavior, gambling control flow, recruitment or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

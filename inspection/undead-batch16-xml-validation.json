@@ -1,0 +1,98 @@
+{
+  "level_content_entries": {
+    "LevelAlchemist01": 11,
+    "LevelPirates01": 11
+  },
+  "dialogue_content_entries": {
+    "UXX_ConvertLiving_gain": 2,
+    "UXX_DarkRitual_gain": 2,
+    "UXX_Krill_teddy": 6,
+    "UXX_LampOfBlood_gain": 4,
+    "UXX_Noea_rose": 8,
+    "UXX_please_review_us": 14
+  },
+  "total_added_content_entries": 58,
+  "image_only_indices_preserved": [
+    "UXX_ConvertLiving_gain.conversations.0",
+    "UXX_DarkRitual_gain.conversations.0",
+    "UXX_LampOfBlood_gain.conversations.0"
+  ],
+  "excluded_xml_fields": [],
+  "reviewed_commands": {
+    "LevelAlchemist01.on-select-1": [
+      [
+        "open-page https://store.steampowered.com/app/972300/Age_of_Fear_The_Quest_for_Immortality_Expansion/",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "LevelAlchemist01.on-select-2": [
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "LevelPirates01.on-select-1": [
+      [
+        "open-page https://store.steampowered.com/app/1087340/Age_of_Fear_Pirates_Expansion/",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "LevelPirates01.on-select-2": [
+      [
+        "goto-world-map",
+        null
+      ]
+    ]
+  },
+  "gateway_unlock_conditions": {
+    "LevelAlchemist01": "(${tutorial}=='')&&(${aof-dlc-alchemist-visited}!='yes')&&((${campaign-name}=='humancampaign')||(${campaign-name}=='undeadcampaign'))",
+    "LevelPirates01": "(${tutorial}=='')&&(${aof-dlc-pirates-visited-v2}!='yes')&&((${campaign-name}=='humancampaign')||(${campaign-name}=='undeadcampaign'))"
+  },
+  "shared_base_dialogue_calls": {
+    "LevelUndeadPlayerBase01.on-select-3": [
+      [
+        "play-conversation UXX_LampOfBlood_gain",
+        null
+      ]
+    ],
+    "LevelUndeadPlayerBase02.on-day": [
+      [
+        "play-conversation UXX_DarkRitual_gain true",
+        null
+      ]
+    ],
+    "LevelUndeadPlayerBase03.on-day": [
+      [
+        "play-conversation UXX_DarkRitual_gain true",
+        null
+      ]
+    ],
+    "LevelUndeadPlayerBase03ConvertLiving.on-function-1": [
+      [
+        "play-conversation UXX_ConvertLiving_gain true",
+        "${selected-unit-raise-dead-type}!=''"
+      ]
+    ]
+  },
+  "core_class_name_references": {
+    "com/aof/component/swing/dialog/SwingItemsCacheDialog$ItemsCachePanel$7.class": [
+      "UXX_Krill_teddy",
+      "UXX_Noea_rose"
+    ],
+    "com/aof/domain/campaign/factory/ConversationsObjectFactory.class": [
+      "UXX_Krill_teddy",
+      "UXX_Noea_rose"
+    ]
+  },
+  "undead_source_key_sets_fully_covered": true,
+  "review_dialogue_key_case_preserved": "UXX_please_review_us",
+  "runtime_trigger_behavior": "Not tested. Core class strings are reference evidence only; review loading warning and resource precedence remain unverified. No storefront opened."
+}

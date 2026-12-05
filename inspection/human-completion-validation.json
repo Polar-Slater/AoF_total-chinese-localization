@@ -1,0 +1,70 @@
+{
+  "batch": "Human campaign 4: completion",
+  "date": "2026-11-26",
+  "new_content_entries": 682,
+  "new_level_entries": 374,
+  "new_dialogue_entries": 308,
+  "campaign_progress": {
+    "level_entries": 456,
+    "level_source_entries": 456,
+    "dialogue_entries": 386,
+    "dialogue_source_entries": 386,
+    "total": 842,
+    "source_total": 842,
+    "percentage": 100,
+    "missing_keys": 0
+  },
+  "xml_nodes": 97,
+  "level_groups_with_content": 73,
+  "text_free_shops": 24,
+  "dialogue_groups": 51,
+  "boards": 19,
+  "serialized_group_name_strings": 59,
+  "choices": 10,
+  "tasks": 34,
+  "inclusive_deadline_tasks": 23,
+  "image_only_indices": 7,
+  "dialogue_flags": 46,
+  "runtime_files": 20,
+  "runtime_entries_including_metadata": 11391,
+  "prior_human_content_keys_preserved": 160,
+  "other_editable_properties_byte_preserved": 86,
+  "other_runtime_properties_byte_preserved": 18,
+  "english_fallback_checks": {
+    "human_levels": 0,
+    "human_dialogue": 0,
+    "undead_levels": 0,
+    "undead_dialogue": 0,
+    "vampirehunter_dialogue": 1757,
+    "total": 1757
+  },
+  "checks": [
+    "build_translation.py",
+    "check_human_complete.py",
+    "CheckPilot.java: all four font styles and engine symbols",
+    "CheckInventoryLayout.java: three fixtures 497/500 pixels, 590x467 panel",
+    "prior translation values and other-file SHA-256 preservation",
+    "16 percentage-only campaign cells",
+    "git diff --check"
+  ],
+  "description_utf8_bytes": 3342,
+  "installed": false,
+  "committed": false,
+  "pushed": false,
+  "steam_uploaded": false,
+  "in_game_tested": false,
+  "installed_baseline": {
+    "runtime_files": 18,
+    "runtime_entries_including_metadata": 10545,
+    "description_utf8_bytes": 3340,
+    "human_content_entries": 0
+  },
+  "limits": [
+    "Full source coverage does not include script-generated English or whole-game coverage.",
+    "Source-only Level04 treasure task remains unverified (RES-006).",
+    "Review dialogue exists with uppercase P; ask-for-review calls preserved, explicit group reference unresolved.",
+    "Silverhill differs from Silverhall in original epilogue; Oldriver/Frozen Land spellings retained.",
+    "Blessing script excludes Undead/Demon/Elemental/MagicImmunity despite broad original wording.",
+    "Runtime choices, resource precedence, board triggers and layout not tested."
+  ]
+}

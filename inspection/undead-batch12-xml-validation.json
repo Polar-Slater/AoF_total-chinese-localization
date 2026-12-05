@@ -1,0 +1,120 @@
+{
+  "level_content_entries": {
+    "Level41": 2,
+    "Level42": 13,
+    "Level43": 1,
+    "Level41b": 0
+  },
+  "dialogue_content_entries": {
+    "U11_Mage_death": 4,
+    "U11_Soldier_death": 8
+  },
+  "total_added_content_entries": 28,
+  "image_only_indices_preserved": [],
+  "excluded_xml_fields": [
+    "Level42.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_reference_counts": {
+    "U11_Old_River_Crossing": {
+      "U11_Mage_death": 2,
+      "U11_Soldier_death": 7
+    }
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Krill_impatient",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death"
+  ],
+  "reviewed_commands": {
+    "Level41.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 750",
+        null
+      ],
+      [
+        "goto Level41b",
+        null
+      ]
+    ],
+    "Level42.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,22",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level42.on-win": [
+      [
+        "give-unit-experience * 150",
+        null
+      ],
+      [
+        "goto Level43",
+        null
+      ]
+    ],
+    "Level42.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level42.on-battle-task-1": [
+      [
+        "give-item AmuletOfDestructionItem",
+        null
+      ]
+    ],
+    "Level42.on-battle-task-2": [
+      [
+        "give-item MagicalHourglassItem",
+        null
+      ]
+    ],
+    "Level42.on-battle-task-3": [
+      [
+        "give-gold 1000",
+        null
+      ]
+    ],
+    "Level43.on-exit": [
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level41b.on-exit": [
+      [
+        "goto Level42",
+        null
+      ]
+    ]
+  },
+  "reviewed_task_conditions": {
+    "on-battle-task-1": "(${battle-enemy-race-Knights-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "on-battle-task-2": "(${battle-enemy-race-Soldiers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "on-battle-task-3": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_20)"
+  },
+  "runtime_trigger_behavior": "Not tested; optional map node, three task rewards, dynamic defeat target and world-map return preserved."
+}

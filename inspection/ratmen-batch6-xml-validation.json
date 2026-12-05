@@ -1,0 +1,989 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelSorodonBurglary01a": 13,
+    "LevelSorodonBurglary01b": 18,
+    "LevelSorodonBurglary01c": 39,
+    "LevelSorodonBurglary02a": 35,
+    "LevelSorodonBurglary02aShop": 0,
+    "LevelSorodonBurglary02b": 20,
+    "LevelSorodonBurglary02c": 1,
+    "LevelSorodonBurglary03a": 1,
+    "LevelSorodonBurglary03b": 22,
+    "LevelSorodonBurglary04a": 35,
+    "LevelSorodonBurglary04b": 21,
+    "LevelSorodonBurglary05a": 10,
+    "LevelSorodonBurglary06": 1,
+    "LevelDarkCastle01": 0
+  },
+  "dialogue_counts": {
+    "R12_Ballista_death": 4,
+    "R12_Pikeman_death": 4,
+    "R14_Blademaster_damage": 4,
+    "R14_Duke_death": 4,
+    "R14_Duke_turn": 2,
+    "RXX_DarkCastle_intro": 18,
+    "RXX_Indulf_damage": 6,
+    "RXX_Indulf_impatient": 10,
+    "RXX_Indulf_story": 14,
+    "RXX_Lexa_damage": 10,
+    "RXX_Vladamir_damage": 2,
+    "RXX_Vladamir_turn": 2
+  },
+  "existing_dialogue_groups_rechecked": [
+    "RXX_Indulf_damage",
+    "RXX_Indulf_impatient",
+    "RXX_Indulf_story",
+    "RXX_Lexa_damage"
+  ],
+  "commands": {
+    "LevelSorodonBurglary01a.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01a.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf InvisibilityPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf InvisibilityPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa InvisibilityPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa InvisibilitySpell",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonBurglary01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01b.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01b.on-win": [
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonBurglary01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01b.on-battle-task-1": [
+      {
+        "command": "give-items-direct InvisibilityPotionItem InvisibilityPotionItem InvisibilityPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01b.on-battle-task-2": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary01c.on-exit": [
+      {
+        "command": "goto LevelSorodonBurglary02a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02a.on-exit": [
+      {
+        "command": "give-veteran vampirelord Vladamir true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir Hero,201,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir Ancient",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir AmuletOfHasteItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir BoneArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir ScytheItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir RingOfProtectionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir RingOfStrengthItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir RangedDefencePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir VialOfBloodPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir VampireFogSelfPolymorphSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Vladamir 179",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir NoItemExchange",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonBurglary02aShop",
+        "condition": "${debug}=='true'"
+      },
+      {
+        "command": "goto LevelSorodonBurglary02b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02aShop.on-exit": [
+      {
+        "command": "goto LevelSorodonBurglary02b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02b.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir ConversationOnDamage,RXX_Vladamir_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,12",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Vladamir ConversationOnTurn,RXX_Vladamir_turn,3",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02b.on-win": [
+      {
+        "command": "remove-units Vladamir false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonBurglary02c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02b.on-battle-task-1": [
+      {
+        "command": "give-items-direct SilverBarItem SilverBarItem SilverBarItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02b.on-battle-task-2": [
+      {
+        "command": "give-items-direct MagicianStaffItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary02c.on-exit": [
+      {
+        "command": "goto LevelSorodonBurglary03a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary03a.on-exit": [
+      {
+        "command": "goto LevelSorodonBurglary03b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary03b.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf EnslaveSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,12",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-duke-captured no",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary03b.on-win": [
+      {
+        "command": "goto LevelSorodonBurglary04a",
+        "condition": "${ratmencampaign-duke-captured}=='yes'"
+      },
+      {
+        "command": "goto LevelSorodonBurglary05a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary03b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary04a.on-exit": [
+      {
+        "command": "give-items-direct DiamondItem RubyItem GoldBarItem GoldBarItem",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement DukeFauntleroyAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonBurglary04b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary04b.on-exit": [
+      {
+        "command": "goto LevelSorodonBurglary06",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary05a.on-exit": [
+      {
+        "command": "goto LevelSorodonBurglary06",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBurglary06.on-exit": [
+      {
+        "command": "remove-units [+New]Duke_Fauntleroy false",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDarkCastle01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_Indulf_story",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01.on-day": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_DarkCastle_intro",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ImmortalityBraceletItem",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDarkCastle01a",
+        "condition": null
+      },
+      {
+        "command": "noop-final",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelSorodonBurglary01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's visit the Duke another night.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "We are ready!",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf InvisibilityPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf InvisibilityPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa InvisibilityPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa InvisibilitySpell",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonBurglary01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,16",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonBurglary01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Shadow Oil: Ambush guards!",
+      "condition": "(${battle-ambush}=='true')",
+      "commands": [
+        {
+          "command": "give-items-direct InvisibilityPotionItem InvisibilityPotionItem InvisibilityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Gold Bar: Don't lose any unit",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary02a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-veteran vampirelord Vladamir true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir Hero,201,true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir Ancient",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir AmuletOfHasteItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir BoneArmorItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir ScytheItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir RingOfProtectionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir RingOfStrengthItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir RangedDefencePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir VialOfBloodPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir VampireFogSelfPolymorphSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Vladamir 179",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir NoItemExchange",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonBurglary02aShop",
+          "condition": "${debug}=='true'"
+        },
+        {
+          "command": "goto LevelSorodonBurglary02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02aShop.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir ConversationOnDamage,RXX_Vladamir_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,12",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Vladamir ConversationOnTurn,RXX_Vladamir_turn,3",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "remove-units Vladamir false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonBurglary02c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Silver Bar: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct SilverBarItem SilverBarItem SilverBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Magician Staff: Eliminate the Mage before turn seven",
+      "condition": "(${battle-enemy-type-mage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicianStaffItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary03a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary03b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf EnslaveSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,12",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-duke-captured no",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary03b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary04a",
+          "condition": "${ratmencampaign-duke-captured}=='yes'"
+        },
+        {
+          "command": "goto LevelSorodonBurglary05a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary03b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary04a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem RubyItem GoldBarItem GoldBarItem",
+          "condition": null
+        },
+        {
+          "command": "unlock-achievement DukeFauntleroyAchievement",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonBurglary04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary04b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary05a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBurglary06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary06.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "remove-units [+New]Duke_Fauntleroy false",
+          "condition": null
+        },
+        {
+          "command": "give-gold 500",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastle01",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_Indulf_story",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastle01.on-day": {
+      "type": "on-day",
+      "executions-limit": "1",
+      "condition": "(${random}%7==0)",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_DarkCastle_intro",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ImmortalityBraceletItem",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastle01a",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelSorodonBurglary01b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Shadow Oil: Ambush guards!",
+      "condition": "(${battle-ambush}=='true')",
+      "commands": [
+        {
+          "command": "give-items-direct InvisibilityPotionItem InvisibilityPotionItem InvisibilityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Gold Bar: Don't lose any unit",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Silver Bar: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct SilverBarItem SilverBarItem SilverBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary02b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Magician Staff: Eliminate the Mage before turn seven",
+      "condition": "(${battle-enemy-type-mage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicianStaffItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelSorodonBurglary01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's visit the Duke another night.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBurglary01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "We are ready!",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf InvisibilityPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf InvisibilityPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa InvisibilityPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa InvisibilitySpell",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonBurglary01b",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "excluded_internal_fields": {
+    "LevelSorodonBurglary01b.text": "Indulf + Lexa VS sleeping guards in luxurious courtyard at night",
+    "LevelSorodonBurglary02b.text": "Guards battle near mansion",
+    "LevelSorodonBurglary03b.text": "Indulf + Lexa vs. Knights + Duke Fauntleroy in mansion",
+    "LevelDarkCastle01.location.name": "LevelDarkCastle01"
+  },
+  "images": [
+    "LevelSorodonBurglary01b.conversations.0",
+    "RXX_DarkCastle_intro.conversations.4"
+  ],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "R12_Burglars_Ambush.brd": {
+      "R12_Pikeman_death": 1,
+      "R12_Ballista_death": 1
+    },
+    "R13_Guarded_Gardens.brd": {},
+    "R14_Bedchamber.brd": {
+      "R14_Duke_death": 1,
+      "R14_Duke_turn": 1,
+      "R14_Blademaster_damage": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "RXX_Indulf_damage": [
+      "LevelSorodonBurglary01b.on-init",
+      "LevelSorodonBurglary02b.on-init",
+      "LevelSorodonBurglary03b.on-init"
+    ],
+    "RXX_Lexa_damage": [
+      "LevelSorodonBurglary01b.on-init",
+      "LevelSorodonBurglary02b.on-init",
+      "LevelSorodonBurglary03b.on-init"
+    ],
+    "RXX_Indulf_impatient": [
+      "LevelSorodonBurglary01b.on-init",
+      "LevelSorodonBurglary02b.on-init",
+      "LevelSorodonBurglary03b.on-init"
+    ],
+    "RXX_Vladamir_damage": [
+      "LevelSorodonBurglary02b.on-init"
+    ],
+    "RXX_Vladamir_turn": [
+      "LevelSorodonBurglary02b.on-init"
+    ],
+    "RXX_Indulf_story": [
+      "LevelSorodonBurglary06.on-exit"
+    ],
+    "RXX_DarkCastle_intro": [
+      "LevelDarkCastle01.on-day"
+    ]
+  },
+  "capture_attribute": "SetVariableOnControl,ratmencampaign-duke-captured,yes",
+  "capture_attribute_serialized_occurrences": 1,
+  "follow_up_destinations": {
+    "LevelDarkCastle01a": [
+      "LevelDarkCastle01.on-day"
+    ]
+  },
+  "dynamic_failure_exits": {
+    "LevelSorodonBurglary01b.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelSorodonBurglary02b.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelSorodonBurglary03b.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "predecessor_unlock": "LevelSorodonSewersRatmen03",
+  "new_content_entries": 256,
+  "translated_main_campaign_entries": 1614,
+  "source_main_campaign_entries": 3710,
+  "separate_expansion_level_entries": 616,
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "Mage task includes turn seven; source label says before turn seven.",
+    "Captured-Duke branch grants four items and achievement; both outcomes converge on fixed 500 gold.",
+    "Hidden bridge uses random modulo seven on-day condition, not a fixed seven-day delay.",
+    "Image-only invitation illustration is unchanged; properties coverage does not translate image lettering.",
+    "Static commands and serialized attributes do not establish runtime control, rewards or layout."
+  ]
+}

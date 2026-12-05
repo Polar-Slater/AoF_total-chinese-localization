@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-26",
+  "added_runtime_files": 1,
+  "added_content_entries": 18,
+  "complete_dialogue_groups": 4,
+  "total_installed_runtime_files": 18,
+  "total_installed_runtime_entries": 10064,
+  "full_backup_hash_verified": true,
+  "installed_files_match_verified_stage": true,
+  "repository_and_installed_runtime_files_byte_identical": true,
+  "previous_runtime_files_preserved": 17,
+  "all_other_existing_files_preserved": true,
+  "fonts_licenses_and_preview_preserved": true,
+  "owner_check_passed": true,
+  "non_description_config_bytes_preserved": true,
+  "installed_description_matches_trimmed_repository": true,
+  "description_utf8_bytes": 3803,
+  "staged_java_decoded_entries": 10064,
+  "four_font_styles_and_engine_symbols_passed": true,
+  "checked_english_fallback_entries": 2238,
+  "inventory_fixture_required_height": 497,
+  "inventory_fixture_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "installed": true,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false
+}

@@ -1,0 +1,54 @@
+{
+  "batch": "Human campaign 2",
+  "date": "2026-11-26",
+  "new_content_entries": 37,
+  "new_level_entries": 23,
+  "new_dialogue_entries": 14,
+  "campaign_progress": {
+    "level_entries": 67,
+    "level_source_entries": 456,
+    "dialogue_entries": 74,
+    "dialogue_source_entries": 386,
+    "total": 141,
+    "source_total": 842,
+    "percentage": 16.7
+  },
+  "runtime_files": 20,
+  "runtime_entries_including_metadata": 10690,
+  "prior_human_content_keys_preserved": 104,
+  "other_editable_properties_byte_preserved": 86,
+  "other_runtime_properties_byte_preserved": 18,
+  "english_fallback_checks": {
+    "human_levels": 389,
+    "human_dialogue": 312,
+    "undead_levels": 0,
+    "undead_dialogue": 0,
+    "vampirehunter_dialogue": 1757,
+    "total": 2458
+  },
+  "checks": [
+    "build_translation.py via XML validator",
+    "check_human_batch2.py",
+    "CheckPilot.java: four font styles and engine symbols",
+    "CheckInventoryLayout.java: three fixtures, 497/500 pixels, 590x467 panel",
+    "previous translations preserved",
+    "16 percentage-only description progress cells",
+    "git diff --check"
+  ],
+  "description_utf8_bytes": 3343,
+  "installed": false,
+  "committed": false,
+  "pushed": false,
+  "steam_uploaded": false,
+  "in_game_tested": false,
+  "installed_baseline": {
+    "runtime_files": 18,
+    "runtime_entries_including_metadata": 10545,
+    "description_utf8_bytes": 3340
+  },
+  "limits": [
+    "Dynamic defeat target not resolved for every route.",
+    "Secret return narrative/exit discrepancy documented as REP-008; behavior untested.",
+    "Task deadline follows inclusive script condition; runtime untested."
+  ]
+}

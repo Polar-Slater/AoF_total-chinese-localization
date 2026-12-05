@@ -37,6 +37,10 @@ def main():
     (root / 'source/manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')
     from inspection.expansion_levels import extract_current_levels
     extract_current_levels(args.game, root)
+    from inspection.open_campaign_reference import extract_open_reference
+    extract_open_reference(args.game, root)
+    from inspection.minigame_localization import extract_minigames
+    extract_minigames(args.game, root)
     if args.font:
         from prepare_font import prepare_font
         target = root / 'pilot-mod/com/aof/resource/text/font/noto-sans-sc.ttf'

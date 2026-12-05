@@ -1926,6 +1926,78 @@
 - Kingdom Patrol的奖励沿用灵魂之铃；Soldiers沿用士兵。Monk标签译作僧侣，克里尔台词中泛称Priest时用祭司；Wight沿用尸妖。
 - “Over my dead body”保留“从我的尸体上踏过去”的说法，以承接幽灵没有身体的笑话；脚踝对话保留原文对往日礼俗的夸张羞耻感，不添加恋情细节。
 
+## 亡灵战役第6批补充
+
+- Rurok沿用鲁罗克；Karli暂译卡莉。Mad Necromancer＝疯狂的死灵法师 (Mad Necromancer)，Stonehenge沿用巨石阵 (Stonehenge)，Orcs' Hills沿用兽人丘陵 (Orcs' Hills)。亡灵战役巨石阵对白与通用据点分开统计。
+- Dryad沿用林妖，Forest Folk沿用森林族群，Swamp Mace／Ruby沿用沼泽钉锤／红宝石。诺娅对克里尔用敬称，克里尔在幻象中对主人的服从按原文保留，不补充身份。
+- 鲁罗克和克里尔互称IT，按轻蔑口吻译作“这东西／它”，保留物化称呼的呼应。鲁罗克的自语与笑声照原意处理，不增添病名或身世。
+
+## 亡灵战役第7批补充
+
+- Nuz暂译努兹；Chieftain沿用酋长，Ogre沿用食人魔，Greenskins沿用绿皮族。地图节点Greenskins Dispute译为绿皮冲突 (Greenskins Dispute)。
+- Bone Armour／Bone Helmet沿用骸骨护甲／骸骨头盔。Iron-man在兽人对骑士的叫喊中译为“铁皮人”，不引申为其他作品中的专名；Human-snack译为“人类小点心”。
+- 兽人用粗直口语，不添加地方口音；克里尔邀请朋友“凑热闹”的挖苦和诺娅对他首次认错的调侃均保留。部队恢复提示沿用原文，不扩写召唤机制或承诺保留全部临时亡灵。
+
+## 亡灵战役第8批补充
+
+- Sir Lucan暂译卢坎爵士；King William沿用威廉国王，Holy Church沿用圣教会。Last Stand作为地点标签译为最后的抵抗 (Last Stand)。
+- Lich＝巫妖，与Wight＝尸妖区分；Undead King沿用亡灵之王。此前传授知识的人物按上下文称“师父”，吸血鬼对克里尔仍称“主人”，不将两者混同。
+- donation按克里尔挖苦教会的语气译为“募捐”；banished在死亡／安葬对白中译为“消灭”，不增添放逐法术效果。原文关于灵魂返回身体及巫妖没有灵魂的叙述分别保留，不自行修补世界观。
+
+## 亡灵战役第9批补充
+
+- Sir Jarvis暂译贾维斯爵士，与Sir Lucan／卢坎爵士按原文分别保留，不因叙事中的回忆擅自合并。Bloody Revenge作为地点译为血腥复仇 (Bloody Revenge)。
+- Power Concentrate沿用魔力浓缩液；Footman沿用步兵。Hic译为“嗝”，结巴和自相矛盾的醉话保留，不增添地方口音。
+- 普通undead master用亡灵之主，不替换成具名角色亡灵之王；原文明确写As a Lich时仍用巫妖，分支适配疑点另行记录，不混译成尸妖。
+
+## 亡灵战役第10批补充
+
+- Level33地点Undead Legion沿用亡灵军团 (Undead Legion)，不把这个节点的覆盖当作同名开放战役的进度。Frozen Lands译为冰封之地 (Frozen Lands)，保留该处原名，不擅自改写成Iceland／Icelands。
+- acolytes按正文译为侍僧，不擅自升级成特定单位名称“黑暗侍僧”。叙事中的腐化、血圈和仪式遵循原文，不补入游戏奖励或新机制。
+- 幻象中的allies译为盟友，与受役使的仆从区分；保留诺娅的敬称和克里尔的狂笑，不揭示原文未点名的幻象人物。
+
+## 亡灵战役第11批补充
+
+- Northfay按用户建议译为北菲 (Northfay)；Black Knight作为地图节点用黑骑士 (Black Knight)，角色名与单位名仍用黑骑士。Frozen Lands沿用冰封之地 (Frozen Lands)。
+- Ballista沿用弩炮，Magical Hourglass沿用魔法沙漏，Magic Guild译为魔法公会；bastard sword译为手半剑，three bow shots译为约三箭之地。
+- Sire在黑骑士讥讽对手时译为“骑士老爷”；保留克里尔的嘲弄、诺娅的敬称，以及幻象前后的态度转变。战利品中的treasures用财宝，界面资金名称仍为资金。
+- Level36两项限时任务均使用LESS_EQUAL_20，译为“在第二十回合结束前”，不误写成第二十回合不计入。
+
+## 亡灵战役第12批补充
+
+- Old River按用户建议译为古河 (Old River)；地图节点Old River Crossing译为古河渡口 (Old River Crossing)。渡河叙事明确为封冻河面，不增写渡船或桥梁。
+- Amulet of Destruction沿用毁灭护符，Magical Hourglass沿用魔法沙漏；任务目标Knights／Soldiers分别沿用骑士／士兵，不把Soldiers泛化成所有敌军。
+- Level42三项任务分别使用LESS_EQUAL_12／16／20，中文用对应回合“结束前”。churchmen在战役叙事里指教会军，不把全军误写成祭司。
+- 诺娅的雪景感受和对杀戮的疑问均保留；克里尔斥责中的maggots译为蛆虫，保留人物的轻蔑语气，不替他补写道德辩解。
+
+## 亡灵战役第13批补充
+
+- Frozen Land沿用冰封之地 (Frozen Land)，此处原名为单数，不统一改成此前的Frozen Lands。Undead Legion在对白中指亡灵军团，不附地图地点英文。
+- Dark Elves Staff沿用黑暗精灵法杖；Radagast's Isolator沿用拉达加斯特的隔绝药剂，奖励数量保留×2。Capture任务用“俘获八名敌人”，不改写成捕获八个灵魂；其条件为战场计数器达到8。
+- young awakened译为年轻的觉醒者，不擅自新增单位种类。诺娅误认两个主人的笑话、劝克里尔晒太阳的关怀，以及幻象后的愤怒均按原文保留。
+- 第五次幻象明确署名Undead King，译为亡灵之王；raise him在威胁中译为“再唤起他”，不误写为治疗或让他恢复为活人。
+
+## 亡灵战役第14批补充
+
+- Catacombs作为地图节点译为地下墓穴 (Catacombs)；Silverhall暂译银厅 (Silverhall)，为原文中的古老矮人建筑名，不补写城市或王国设定。
+- Necromancer＝死灵法师，Fiend＝凶魔，Seer's Hat＝先知帽，Demon Heart＝恶魔之心，沿用既有术语。对白中泛称Demon时仍用恶魔，不强行替换成具体单位名。
+- `Astrachios asach abedumar silet scigin... ...ad modum desiderat cervus ad fantes aquarum!` 沿用咒语拟音方式：阿斯特拉基奥斯、阿萨赫、阿贝杜马尔、西莱特、斯基金；阿德、莫杜姆、德西德拉特、凯尔乌斯、阿德、凡特斯、阿夸鲁姆。不杜撰咒语字面含义，不改脚本。
+- task目标为死灵法师种族清零且回合数不大于20，译为“在第二十回合结束前消灭所有死灵法师”。克里尔指责敌人没有荣誉的台词照原意保留，不消除人物言行中的反讽。
+
+## 亡灵战役第15批补充
+
+- 最终节点Undead King译为亡灵之王 (Undead King)；角色署名只用亡灵之王。Silverhall／Human Kingdom／Underworld分别沿用银厅 (Silverhall)／人类王国 (Human Kingdom)／冥界 (Underworld)。泛称hell仍用地狱。
+- 通关提示中的游戏商品名Age of Fear: The Undead King保留英文，不改成Total。Note沿用提示；final chapter译为最终章，保留进入后暂不能返回其他关卡的提示。
+- old master指克里尔昔日的师父；亡灵之王称他child时译为孩子，保留克里尔的反驳。How is that a quest-为被打断的提问，译为“这还用问——”，不误当任务名称。
+- 保留诺娅被称女士的调侃、王后玩笑和克里尔的沉默。关于第一次叫名字的台词照原文译出，源文适配问题见TXT-008，不删除此前U12的称名。
+
+## 亡灵战役第16批补充
+
+- 两个扩展入口沿用永生之旅 (The Quest for Immortality)、咸狗酒馆 (Salty Dog)，以及此前通用资源中相同的开场叙事。商品标题保留Age of Fear: The Quest for Immortality Expansion与Age of Fear: Pirates! Expansion，并附中文扩展名。
+- Talnes＝塔尔尼斯，Teddy在克里尔回忆中用泰迪熊，与物品“克里尔的泰迪熊”一致。保留断续回忆与诺娅因玫瑰感到温暖的表达；克里尔用腐尸热气作答，保留笑话，不添加浪漫关系设定。
+- Lamp of Blood＝鲜血之灯，Blood Moon＝血月，Deploy turn＝部署回合；invocation在该提示中用祈唤。转化提示完整保留`${selected-unit-name}`，不将生命精华改成灵魂。
+- 评价提示是角色直接对玩家说话，Thumbs up译为“点个赞”；保留报丧女妖逐字强调及僵尸断续口吻，不擅自添加评分、奖励或实际提交评价操作。
+
 ## 永生之旅独立对白第1批补充
 
 - Talnes＝塔尔尼斯，Krill＝克里尔，Dragon Statue＝巨龙雕像，Note＝提示；`${hero-1-name}` 保留变量。Veteran＝老兵，提示描述单位资历，不泛指经验丰富的玩家。
@@ -2005,6 +2077,11 @@
 - Elixir of Switness为源文拼写，按SpeedPotionItem统一为迅捷灵药；Potion of Elemental Protection按ResistancePotionItem统一为元素防护药剂。其余任务奖励沿用物品表。
 - I TOLD YOU SO!统一为“我早就说过了！”，保留莱克莎反复挖苦的语气。BB、图片索引、任务状态与跳转标识不翻译；不把剧情中的“一天”“剩余材料”扩写为额外计时或返还规则。
 
+## 风暴山关联主战役反应第1批补充
+
+- Angela、Nazell、Franky分别沿用安吉拉、纳泽尔、弗兰基。安吉拉保留调侃和威胁口吻，纳泽尔保留自重身份的学者语气；不新增地名。
+- player明确指玩家，保留打破第四面墙的催促；chop chop按语境译为“快点，快点”。going easy on you译为“手下留情”，不引申为实际伤害减免。弗兰基的new body译为“新身体”，不扩写来源。
+
 ## 后续术语整理
 
 1. 回查已覆盖的单位、种族和场景名称，重点审核暂定译名和游戏中的显示长度；保持同族群、升级单位的命名一致。
@@ -2013,3 +2090,248 @@
 4. 回查既有译文；完成上述基线后，按 `docs/LOCALIZATION-PLAN.md` 推进说明与剧情文本。
 
 同一含义的英文短标签保持相同中文译法；Slow 在速度选项中是“慢”，作为法术是“迟缓术”；Elemental 在种族／特性中是“元素生物”，在物品套装中是“元素”。这些是有上下文依据的区分。花瓶的旧标签“空花瓶”统一为“花瓶”。文本键 GHOST 显示 Incorporeal，译为“无实体”；文本键 INCORPOREAL 实际显示 Phasing，译为“相位化”，两者不可按内部标识混译。Grogan／格罗甘和 Mancubus／曼库魔采用暂定音译；该工作基线不代表逐项人工批准，也不证明界面排版正常。
+
+## 人类战役第1批（2026-11-26）
+
+- Edward＝爱德华；Sir Edward＝爱德华爵士。早期开场尚未受封的叙述不提前加爵士称号，英雄名占位符保持原样。
+- Sir Galahad＝加拉哈德爵士、Borin＝博林、Tibald＝提巴尔德、Jacob＝雅各布、Marcos＝马科斯，暂定音译；后续同名角色沿用。chamberlain按宫廷职位译为内廷总管。
+- Bonepickle沿用博恩皮克尔，Lucifer沿用路西法；此处路西法为爱德华的坐骑，保留标点反应，不新增对白。King William＝威廉国王、Holy Church＝圣教会。
+- Red Castle沿用红堡 (Red Castle)；Goblin Hunter＝地精猎手 (Goblin Hunter)、Worthy Prey＝值得一猎的对手 (Worthy Prey)，用于地图节点。
+- Healing Brew沿用治疗药液；Charge沿用冲锋。engaged在冲锋提示中译为与敌人近身交战，不泛化为已经进入整场战斗。
+
+## 人类战役第2批（2026-11-26）
+
+- Ogre Slayer＝食人魔杀手 (Ogre Slayer)，用于地图节点；Slayer特性仍沿用杀手。Ring of Protection＝防护戒指、Ring of Strength＝力量戒指，沿用物品表。
+- Underworld沿用冥界 (Underworld)；返回剧情泛称hell译为地狱。宴会对白birds结合前文跳舞姑娘受惊的语境译为姑娘们；这属于该句的语境判断，不修改鸟类单位术语。
+
+## 人类战役第3批（2026-11-26）
+
+- Janistown＝贾尼斯镇 (Janistown)，暂定地名；Wolves Problem＝狼患 (Wolves Problem)，用于地图节点。
+- Warg沿用座狼，Quality Armour沿用精制护甲，Jacob沿用雅各布。叙事中的农夫与农民按语境区分，单位类型名称不变。
+
+## 人类战役第4批（2026-11-26）
+
+- Sir Navon＝纳冯爵士、Fendrel＝芬德雷尔、Sir Roland＝罗兰爵士、Brother Marc＝马克修士、Brother Oliver＝奥利弗修士、Master Hadrian＝哈德里安团长，暂定音译／职衔；Sir Lucan沿用卢坎爵士，Indulf／Indulf Blackheart沿用因杜尔夫／黑心因杜尔夫。
+- Balin＝巴林、Sorli＝索利、Skulhard＝斯库尔哈德、Kzunar＝克祖纳尔、Bdumar＝布杜马尔、Diekral＝迪克拉尔、Shathan＝沙森，暂定专名；Nairi／Karli／Gilrock沿用奈丽／卡莉／吉尔洛克。
+- 按既有建议采用灰岩镇 (Greyrock)、韦斯特林 (Westlyn)、尼特里科 (Nitriko)、银丛镇 (Silverbush)。新增暂定地名为菲堡 (Faycastle)、春苹村 (Springapple)、寒咒镇 (Coldspell)、高堡 (Highcastle)。红堡、古河、巨石阵、矮人堡垒、兽人丘陵、冰封之地、银厅等沿用既有译名。
+- Level62的Silverhill暂作银丘 (Silverhill)，与其他章节银厅 (Silverhall)的原文差异单列TXT-010；Oldriver、Frozen Land保留各处原始拼写，不改写为Old River、Frozen Lands。
+- Temple Order／Templar Knights按语境用圣殿骑士团／圣殿骑士；Holy Order of Paladins用圣骑士团，Paladin仍为圣骑士。field marshal译为陆军元帅。受封前后的Edward／Sir Edward与变量名保持原资源区分。
+- Berserker's Armour、Berserker's Helmet、Earrings of Viper、Hammer of Lightning、Invulnerability Formula、Radagast's Isolator、Sphere of Magic、Power Concentrate、Divine Cross沿用狂战士护甲、狂战士头盔、毒蛇耳环、闪电战锤、无敌配剂、拉达加斯特的隔绝药剂、魔法宝珠、魔力浓缩液、神圣十字架。
+- 原文限时任务的before turn N按LESS_EQUAL_N条件译为“第N回合结束前”。修道院祝福提示改用“受祝福的部队”，与脚本的适用单位过滤一致；每日200金币税收提示保留。
+- H11_Lich_damage的拉丁句采用独立句子直译，出处与处理见第4批记录。原文纯标点的坐骑反应原样保留；通关提示保留原商品名Age of Fear: The Undead King。
+
+## 恶魔战役第1批术语（2026-11-26）
+
+- Bel'Kara＝贝尔卡拉、简称Kara＝卡拉，沿用现有译名。新增暂定人物名Xar'Yagon＝扎尔雅贡、Yagon＝雅贡、Astaroth＝阿斯塔罗斯；blood lord＝血契之主，指本篇恶魔的主从关系，不是吸血鬼种类名称。
+- Conclave沿用秘会，Fiend沿用凶魔；Artificer／Demonologist／Summoner分别沿用炼金工匠／恶魔术士／召唤师。Nesting Doll沿用套娃。
+- Human Realm＝人界 (Human Realm)，Void＝虚空 (Void)；Tower of the Void与Tower of Void均译虚空之塔，并在每句保留对应英文拼写。Underworld／underworld沿用冥界并保留原文大小写；泛称hell译地狱。
+- 开场咒语包含虚构音节与真名，暂保留原文，不将未知词编译成确定的法术含义；同一咒语在叙事和对白中保持一致。
+
+## 恶魔战役完成批术语（2026-11-26）
+
+- 沿用珀西瓦尔爵士、爱德华爵士、马克神父、泽兰、吉尔洛克、多林、吉姆利、曼库魔、鬼火、尸妖、骸骨投石车。新增暂定：Sir Cornish＝科尼什爵士、Dur'Asiel＝杜尔阿西尔（Asiel＝阿西尔）、Segb＝塞格布、Dwarf Rogue＝矮人游荡者。
+- 按地图建议使用沃尔夫霍尔特堡 (Fort Wolfholt／Wolfholt)、尼特里科 (Nitriko)，各句保留实际英文；骨河 (Bone River)、红堡 (Red Castle)、兽人丘陵 (Orcs Hills)沿用已有名称。Shadowmarches与既有Shadowmarshes同译暗影沼泽，英文差异保留；C13原文Underground译地下世界 (Underground)，不擅自改为Underworld。Central Kingdom暂译王国腹地 (Central Kingdom)，Demon Realm＝恶魔界 (Demon Realm)。
+- 地图剧情节点Ancient Crypt＝古老墓穴、Undead Siege＝亡灵围城、Barbarian Princess＝野蛮人公主、Friends from Hell＝地狱来客、Village Raid＝村庄遇袭、Chimeras Attack＝奇美拉来袭、Escaped!＝逃出生天！、Swamp Beasts＝沼泽巨兽、Out of Swamps＝走出沼泽、The Queen of Hell＝地狱女王；每个标签均附原始英文。人物名作地图标签时也保留英文。
+- Chaos Hydra按当前chaoshydra单位用烈焰多头蛇；Hellblazer用地狱雷炮；Amulet of Life按AmuletOfLifeItem用健康护符；Collar of Command用统御项圈。Healing Brew／Magic Potion分别沿用治疗药液／魔力恢复剂；Fire Stone＝火焰符文石；Vial of Blood＝瓶装鲜血；Scroll of Tutor＝导师卷轴。
+- 当前任务奖励采用地狱蜡烛（HellishCandleItem）及蛮力药液与金条（StrengthPotionItem／GoldBarItem），与旧英文标签的差异见TXT-012、TXT-014。虚构鬼火语言保留音节，括号内释义译为中文。
+
+## 绿皮战役第1批术语（2026-11-26）
+
+- Katzok沿用卡佐克；Stuhard Bloody Axe暂译斯图哈尔·血斧。后续同一父亲出现Stuharg、Sturharg拼写，暂统一中文斯图哈尔，原文差异见TXT-015。兽人对白保持短句与名字自称，不额外添加方言；普通叙述正常行文。
+- Harvest Festival＝丰收节 (Harvest Festival)、Caravan＝商队 (Caravan)、Dead Night＝亡灵之夜 (Dead Night)，作为地图剧情节点保留英文。铁皮人是兽人对披甲人类的称呼，不替换正常单位名Knight＝骑士；Monk＝僧侣、Peasant＝农民、Pig＝猪、Treasure Chest＝宝箱沿用现有单位表。
+- 后续起点Hurl暂译赫尔，需在归乡批次结合完整人物对白继续复核。
+
+## 绿皮战役完成批次术语（2026-11-26）
+
+- Hurl＝赫尔、Razhir＝拉兹希尔、Dathnog＝达斯诺格、Sir Thomas＝托马斯爵士；Taz沿用塔兹，Sir Lucan沿用卢坎爵士。父亲Stuhard／Stuharg／Sturharg仍统一斯图哈尔；Bloody Axe Clan＝血斧氏族、Shadow Clan＝暗影氏族、War Clan＝战争氏族。人名音译暂定，原始键不变。
+- Wyverncastle采用用户地点表的威文城堡 (Wyverncastle)；Iceland／Icelands沿用冰原并分别保留英文。Orcs Village沿用兽人村落 (Orcs Village)，Brawl Arena沿用斗殴竞技场 (Brawl Arena)。
+- 地图节点：Welcome Home＝归乡、Uncle Hurl＝赫尔叔叔、Dwarven Mines＝矮人矿场、Labyrinth＝迷宫、Mages and Demons＝法师与恶魔、Goblin Assassins＝地精刺客、Swamp Witch＝沼泽女巫、Undead Servants＝亡灵仆从、Chieftain＝酋长、Cultists Camp＝邪教徒营地、Dragon Slayer＝屠龙者；全部附对应原始英文。
+- GoldBarItem沿用正文金锭；DragonTeethItem沿用龙牙，区别于DragonSwordItem／巨龙之剑。Armour／Helmet of Haste沿用迅捷护甲／迅捷头盔；Stone Golem＝岩石魔像、Slime＝史莱姆。只修正本批新增文本，不批量覆盖其他批次现有译文。
+- 卡佐克、赫尔、拉兹希尔和塔兹的对白保留简短直接、名字自称的特色，叙事仍用自然中文。dead-meat作为兽人蔑称译死肉，不代替正常单位名；iron men沿用铁皮人。
+
+## 森林战役第1批术语（2026-11-26）
+
+- Nairi＝奈丽、Karli＝卡莉、Balvar＝巴尔瓦、Lord Azil＝阿齐尔领主、Sir Galad＝加拉德爵士，沿用现有译名。Ted暂译泰德，Slurpy暂译斯勒皮；相关死亡对白因初始化引用提前翻译，角色加入剧情仍待后续。
+- Dryad＝林妖、Drider＝蛛人、Dire Bear＝恐熊、Vampire Hydra＝吸血多头蛇、Footman＝步兵、Barbarian＝野蛮人、Abomination＝憎恶。竞技场Announcer沿用正文角色名播报员；此前马戏团语境的报幕员不作批量替换。
+- Pit-Master＝角斗场总管；the Mother在奈丽祈叹中暂译母神，不补造具体神名。Chimera Blood＝奇美拉之血。
+- Dryads Forest＝林妖森林 (Dryads Forest)、Arena＝竞技场 (Arena)。战役标题Nature of the Monster沿用怪物的本性；欢迎提示保留原商品／战役英文名称。
+- 旁白保留法师第一人称的冷酷、讥讽和自负；奈丽与巴尔瓦的争执保持自然口语。先前兽人的第三人称自称风格不移用于本战役；原文特意用Balvar自称的惊慌句仍保留。
+
+## 森林战役第2批术语（2026-11-26）
+
+- Zellan＝泽兰、Lexa＝莱克莎、Noea＝诺娅沿用既有译名；Lechianina Xaviera暂译莱希安妮娜·泽维拉，为莱克莎自报的全名。Dag＝达格、Iron Bark＝铁皮、Hermione＝赫敏暂定；Iron Bark在此为树人姓名，不是兽人对人类士兵的泛称。
+- Cappy＝小菇帽、Mellea＝蜜菇、Clawsy＝爪爪采用昵称式译法，保留蘑菇笑话与角色口吻，不改原始脚本姓名。Mandragoras＝曼德拉草、Mandrake Root＝曼德拉草根；Fungusoid＝菌人、Insectoid＝虫人、Insectoid Hunter＝虫人猎手、Swamp Willow＝沼泽柳。
+- Damp Ridge＝潮湿山脊 (Damp Ridge)、Forlorn Swamp＝荒寂沼泽 (Forlorn Swamp)、Great Undercroft＝巨型地窟 (Great Undercroft)、Undercroft＝地窟 (Undercroft)、The College of Gohwart＝戈沃特学院 (The College of Gohwart)。ditch-and-quit暂译“弃地奇”游戏，保留原文戏仿，不替换为另一作品的正式名称。
+- 地图标签Escape＝逃脱、Mandragoras Field＝曼德拉草原野、Nature Choice＝自然的抉择、Demonic Tomb＝恶魔陵墓、Insectoid Tunnels＝虫人隧道、Bug Wars＝虫群战争；所有地点标签附原始英文。Undead Altar／Swamp Witch／Dwarven Mines／Underground沿用亡灵祭坛／沼泽女巫／矮人矿场／地下世界。
+- Control Nature提示对应当前林妖属性ControlPlantSpell，统一为正文的控制植物；Flame Throwers任务条件实际指dwarfflamethrower，统一为矮人工程师。见TXT-018。Gold Bar／Silver Bar沿用金锭／银锭，Warhorn＝战争号角，Fire Rune Stone＝火焰符文石，Fire Wand＝火焰魔杖，Thorn Bracelet＝荆棘手镯，Battle Mask＝战斗面具。
+
+## 森林战役第3批术语（2026-11-26）
+
+- Undead Crypt＝亡灵墓穴 (Undead Crypt)；Corrupt Wood＝腐化林地 (Corrupt Wood)。地点标签原文为Corrupted Forrest（双r），中文采用腐化森林 (Corrupted Forrest)，保留英文拼写，不替换成别处的Corrupted Forest。
+- Dracolich＝龙巫妖、Nature Sorceress＝自然女巫、Skeleton Mage＝骷髅法师、Sacrificial Mask＝献祭面具，沿用正文术语。F15_GhostDragon仍保留技术键，不按键名改动角色标签。
+- 墓穴与森林对白保留巴尔瓦、莱克莎之间的挖苦及奈丽的制止口吻；arthritis笑话译为“关……关什么炎？”，与关节炎对应，不保留生硬的英语音节。
+
+## 森林战役完成批次术语（2026-11-26）
+
+- Sobor＝索博尔、Virohedo＝维罗赫多、Earl Antone＝安通伯爵、Akoid＝阿科伊德、Baron David＝戴维男爵、Bouser＝鲍瑟、Bel'Xella＝贝尔·塞拉（简称Xella／塞拉）暂定音译。Loroos＝洛鲁斯、Cherry Bark＝樱桃树皮、Fugsy＝弗格西。Father Jonat沿用乔纳特神父，Blademaster沿用剑术大师。
+- Stonehenge＝巨石阵、Blood Moon＝血月、City Gates＝城门、The End＝终章、Pit Fights＝角斗坑之战、The Devil＝恶魔、Black Monolith＝黑色巨碑；地点标签全部附对应原始英文。Tanner's Road＝制革匠街 (Tanner's Road)，Pits＝角斗坑 (Pits)。Three Devils沿用三魔峰 (Three Devils)。
+- 扩展入口Elementalist／Blood and Moon分别沿用元素使／血与月；原商品名Age of Fear 3: The Elementalist Expansion和Age of Fear 3: The Blood and Moon Expansion保留英文。Grey Top Mountain沿用灰顶山 (Grey Top Mountain)，Silent Forest沿用寂静森林 (Silent Forest)。
+- Ring of Antivenom＝抗毒戒指，Amulet of Destruction＝毁灭护符，Archmage Hood＝大法师兜帽，Shimmer＝微光，Ring of Lighting＝闪电戒指，Invulnerability Potion＝无敌配剂，沿用正文物品标签。War Ogre＝战争食人魔，Mancubus＝曼库魔。
+- Nature Spring沿用自然之泉 (Nature Spring)，治疗提示限定每个受伤单位的一处重伤，避免把原文all healed扩大为全部重伤清除，见TXT-019。Pigada Kedavra保留原文咒语。泽兰及其继任者的第一人称旁白按各结局语境分别处理，不改写为同一个叙述者。
+
+## 矮人战役第1批术语（2026-11-26）
+
+- Gilrock＝吉尔洛克、Fin＝芬、Gimli＝吉姆利、Dorin＝多林、Erin＝埃林沿用既有译名；Kelogo暂译凯洛戈。The Legend of Gilrock沿用吉尔洛克传奇。
+- Sewers＝下水道 (Sewers)、Old Friend＝老朋友 (Old Friend)、Lost Brooch＝遗失的胸针 (Lost Brooch)。普通酒馆、码头和仓库未给专名时不擅自添加英文地名。
+- Waste Golem单位名沿用污秽魔像（game.object.shitgolem.name），不按内部键直译；Giant Rat＝巨鼠，Slime＝史莱姆，Power Strike＝强力打击，Prayer Beads＝念珠。
+- 旁白采用矮人向孩子讲往事的口语，以“咱们”“伙计”等表现粗犷语气，不用刻意难懂的方言拼写。吉姆利的醉话保留断句、笑声和打嗝；Twilight的文化梗译作《暮光之城》。不替未在本批确认的叙述者补姓名。
+
+### 矮人战役第2批：全文补齐
+
+- Sel'Zata＝塞尔·扎塔、Eugot＝尤戈特、Gindalf＝金达尔夫、Gurez＝古雷兹、Iosam＝伊奥萨姆、Dori＝多里、Ottela＝奥特拉、King Blare＝布莱尔国王，暂定音译。Dori与已有Dorin／多林保持区分；Balin／巴林、Taz／塔兹、Vladamir／弗拉达米尔、Willsama／威尔萨玛沿用既有译名，不自动修正英文拼写。
+- Lord Katras The Mighty＝威武的卡特拉斯领主；High Lord Azil＝大领主阿齐尔。源文桥上称呼不一致，保留并记录TXT-020，不擅自把Katras替换成Azil。House of Vale＝维尔家族，为家族而非地名。
+- Greyrook＝格雷鲁克 (Greyrook)、The Dwarven Northerlands＝矮人北境 (The Dwarven Northerlands)、The Northerlands＝北境 (The Northerlands)、The Mountain Kingdom＝山中王国 (The Mountain Kingdom)、Snowcliff＝雪崖 (Snowcliff)、Old Devil＝老魔头火山 (Old Devil)，暂定地名；寂静森林 (Silent Forest) 沿用既有译名。所有地点保留原英文大小写及单复数。
+- Night Raid＝夜袭、Crossroads＝十字路口、Harpies Lair＝鹰身女妖巢穴、Forest Fight＝森林之战、Elementals Lake＝元素之湖、Spiders Cave＝蜘蛛洞穴、Dragon's Cave＝龙穴、Bridge Brawl＝桥上斗殴、Entrance Hall＝入口大厅、Treasure Vault＝宝库、Throne Room＝王座厅、Undead Tunnel＝亡灵隧道、Dark Castle＝黑暗城堡、Paladins Order＝圣骑士团；作为地点时均附原文括号。不把Spiders Cave、Harpies Lair或Paladins Order擅自补成带撇号的英文。
+- Mechanical Hydra是本段对白对hydramechanical的称呼，沿用当前单位名发条多头蛇；Hydra＝多头蛇、Saint Warhammer＝圣徒战锤、Holy Church＝圣教会、All Seeing Eye＝全视之眼。原文多处简写或旧拼法不改变技术键名。
+- Girl-Rock的打趣采用“吉尔妞”；holy／holey warrior的烂笑话采用“圣战士／剩战士”，保留人物拿双关逗趣的语境。Mea Culpa、Vescere bracis meis作为拉丁文口令保留原拼写；虚构含混呓语按发音表现，未知署名???原样保留。
+
+### 钢铁杀手之谜第1批
+
+- Angela／Nazell／Gunther／Father Jonat沿用安吉拉／纳泽尔／冈瑟／乔纳特神父；High Priest＝大祭司，Holy Council暂用神圣议会，Holy Church仍用圣教会。Sister Marissa＝玛丽莎修女，Brother Bartolomeu＝巴托洛梅乌修士，暂定音译。
+- Millicent Cathedral暂译米利森特大教堂 (Millicent Cathedral)，Westlyn沿用韦斯特林 (Westlyn)。Cathedral＝大教堂 (Cathedral)、Vampire Crypt＝吸血鬼墓穴 (Vampire Crypt)、Night Assault＝夜袭 (Night Assault)、Hungry Wolves＝饥饿的狼群 (Hungry Wolves)。
+- Count Babytooth／Professor Baldsworth／Father Puckerfish分别用乳牙伯爵／秃头教授／撅嘴河豚神父，均为安吉拉的挖苦称呼，不新增人物身份。Holy Sponge用神圣海绵，保留对修士酒量的调侃。
+- Royal Guard＝皇家卫士、Silver Pistol＝白银手枪、Swamp Mace＝沼泽钉锤、Sea Diver＝潜海者、Naga＝娜迦，沿用正文术语。叙述中泛指亡灵的ghoul不强行认定为特定食尸鬼单位；课堂提示的Elementals按元素类生物理解。
+
+### 钢铁杀手之谜第2批
+
+- Iron Five暂译钢铁五巨头，指五名犯罪头目组成的势力群体。Grogan Hellhammer＝地狱之锤格罗甘、Nonus＝诺努斯、Saint Cornish＝圣科尼什，暂定译名；Cornish沿用科尼什，不凭同名推断与科尼什爵士的身份关系。Indulf Blackheart沿用黑心因杜尔夫。
+- Brass Shield Inn＝黄铜盾旅店 (Brass Shield Inn)、Crystal Forest＝水晶森林 (Crystal Forest)，沿用地图译名并保留原文冠词情况。Claw Mountain＝利爪山 (Claw Mountain)，Claw简称＝利爪山 (Claw)，与地图Claw Mountains／利爪山脉对应，英文保持单复数与简称原样。
+- Morbak＝莫尔巴克 (Morbak)、Morbak Gardens＝莫尔巴克墓园 (Morbak Gardens)，后者按贵族墓地语境处理；Millicent＝米利森特 (Millicent)，与大教堂全称区分。Grave Diggers地点标签＝盗墓贼 (Grave Diggers)。Dark Castle沿用黑暗城堡 (Dark Castle)。
+- Fire Pistol／Ring of Scholar沿用烈焰手枪／学者戒指；Earth Elemental／Water Elemental沿用土元素／水元素。Nazell Maneuver为安吉拉戏称“纳泽尔绝技”，不是新增技能名称。Holy Man／Saint是未知第五名头目的外号“圣者”／“圣人”，本阶段不据后续剧情提前改成真名。
+
+### 钢铁杀手之谜第3批
+
+- Swamp Chase＝沼泽追踪 (Swamp Chase)、Yazgut's Fort＝亚兹古特的堡垒 (Yazgut's Fort)。Yazgut在地图地点标签中用亚兹古特 (Yazgut)，人物姓名仍为亚兹古特；不得因原文字面相同而把地点括号直接复用到人名。
+- Morbak Gardens、Brass Shield Inn、Claw Mountain、Claw Mountains分别沿用莫尔巴克墓园、黄铜盾旅店、利爪山、利爪山脉，地点均附原英文并保留单复数。Hellhammer clan＝地狱之锤氏族，与Grogan Hellhammer／地狱之锤格罗甘对应，暂定。
+- Iron Golem、Swamp Beast、Warg、Wight、Goblin Wolf Rider、Naga Warrior、Sea Diver沿用钢铁魔像、沼泽巨兽、座狼、尸妖、地精狼骑兵、娜迦战士、潜海者。Undead Bane／Sprite Stones／Gold Bar沿用亡灵克星／精灵石／金锭。钢铁魔像说话使用简短指令句，吼叫用拟声表达，不增添对白内容。
+
+### 钢铁杀手之谜第4批
+
+- Grogan's Bandits＝格罗甘的强盗 (Grogan's Bandits)、Grogan's Rogues＝格罗甘的打手 (Grogan's Rogues)、Grogan Hellhammer地点标签＝地狱之锤格罗甘 (Grogan Hellhammer)、Grogan's Fortress＝格罗甘的堡垒 (Grogan's Fortress)、Dwarven Blacksmith＝矮人铁匠 (Dwarven Blacksmith)。人物名仍用格罗甘、吉尔洛克、芬、冈瑟。
+- Dwarven Rogue／Dwarven Warrior／Dwarf Warrior沿用矮人游荡者／矮人战士／矮人战士。Dwarven Mine是矮人地雷，不是矿场；Dwarf Miner＝矮人矿工。菌人长老、虫人蛮兵、虫人猎手、火焰符文石、迅捷头盔、迅捷护甲、力量战锤、机械之心沿用正文术语。
+- big cheese用“大奶酪”保留矿工误解的笑话，随后明确说“管事的人”；Exterminatrix暂译灭虫女王，为安吉拉戏称，非技能名。冈瑟被称beastman时使用野兽朋友，不误译成绿皮兽人。Fin署名、对白Finn和Gil简称统一沿用芬、吉尔，不改原键名。
+
+### 钢铁杀手之谜第5批
+
+- Clodius暂译克洛狄乌斯，Ursus暂译乌尔苏斯；Balbus／Nonus沿用巴尔布斯／诺努斯。Brilliant Balbus是讽刺称呼，译为“聪明绝顶”的巴尔布斯，不新增人物名称。
+- Butterport Beach＝巴特港海滩 (Butterport Beach)，Butterport／King's Sea沿用巴特港 (Butterport)／国王海 (King's Sea)。Run!为地图事件标签，采用快跑！ (Run!)，不擅自改成地名。
+- Naga Warrior、Sea Diver、Octopod、Harpy、Black Dragon沿用娜迦战士、潜海者、章鱼、鹰身女妖、黑龙。Assassin's Armour／Assassin's Helmet／Invulnerability Formula沿用刺客护甲／刺客头盔／无敌配剂；本段“shooty gun”按独眼巨人的幼稚口吻处理，不替换成未经证实的武器型号。
+
+### 钢铁杀手之谜第6批
+
+- Sir Percival＝珀西瓦尔爵士、Bel'Kara＝贝尔卡拉、Kara＝卡拉、King William＝威廉国王，沿用已有译名。Dal'Atos暂译达尔阿托斯，简称Atos＝阿托斯；Bel'Bexi暂译贝尔贝克茜，简称Bexi＝贝克茜。
+- Knight in Distress＝困境中的骑士 (Knight in Distress)；Red Castle／Underworld／Human Kingdom分别沿用红堡 (Red Castle)／冥界 (Underworld)／人类王国 (Human Kingdom)。
+- tiefling暂用提夫林，Beelzebubs用别西卜，保留低阶与高阶方言的原文区分，不自行补充种族设定；pit snails暂译地穴蜗牛，firetoss按扔火球游戏表达，均非已核对的正式单位或技能名。Knight's Mace沿用骑士钉锤，Succubus沿用魅魔。
+- Sir Brags-a-Lot用吹牛爵士，smell-caster用臭气法师，均为人物戏称。V21_Percival_death保留闭目养神的对白，不因技术键含death而增添阵亡叙述。
+
+### 钢铁杀手之谜第7批
+
+- Forest Treasure＝森林宝藏 (Forest Treasure)；Ent沿用树人，Mandragora用曼德拉草，Mandrake Root沿用曼德拉草根，按原文保留开场与战斗署名差别。Maul of Strength／Ruby沿用力量重锤／红宝石。
+- 树人分节发音用少量停顿表现；talking toothpicks与potted plants译为会说话的牙签、盆栽，是安吉拉对敌人的挖苦，不作为单位正式名称。
+
+### 钢铁杀手之谜第8批
+
+- Mordin＝莫尔丁、Lord Cromsbane＝克罗姆斯班阁下、Sokolot＝索科洛特、Dilbo＝迪尔博、Eadulf＝伊杜尔夫，暂定译名。Eadulf是替身的名字，与Indulf／因杜尔夫区分；Dulf／Dulfy是因杜尔夫的戏称，使用杜尔夫／小杜尔夫。Vladamir沿用弗拉达米尔，不改英文拼写。
+- Black Knight's Table作为地下赌场场所，译为黑骑士赌厅 (Black Knight's Table)；Crimson Isle暂译绯红岛 (Crimson Isle)。Dark Castle、Millicent Cathedral、Underworld沿用黑暗城堡、米利森特大教堂、冥界，地点附原文括号。不据岛屿线索自动改动CrulIsland等技术键。
+- Lord Toasty＝烤火勋爵、Duchess of Shootersdale＝枪鸣谷女公爵，均为武器昵称；Sir Black Bottom＝黑屁股爵士、Suckalot＝奶娃子、Blacky McKnighty＝黑不溜秋的骑士先生，均为调侃，不新增正式人物／地名。Naga eyes保留“娜迦眼”的骰子笑话。
+- Death Seeker／Dwarven Engineer／Dwarven Rogue／Magical Hourglass沿用寻死者／矮人工程师／矮人游荡者／魔法沙漏。赌场牌、骰子和杯子玩法分别称纸牌、骰子、猜杯子；通用小游戏资源及脚本英文范围保持原统计。
+
+### 钢铁杀手之谜第9批
+
+- Crul Island沿用地图建议名克鲁尔岛 (Crul Island)；Hamlin Forest采用汉姆林森林 (Hamlin Forest)，英文按本句大写H，不改成地图的hamlin。Boneyard暂译白骨荒原 (Boneyard)。保留前批Crimson Isle／绯红岛的原文名称差异，不自行统一英文或技术键。
+- 谢拉、冈瑟、泽兰、莱克莎、巴尔瓦、奈丽、威廉国王和马科斯沿用既有译名。Misses Norwich是针对“不是女巫”的口头戏称，译作“不是女巫”夫人，不另建诺里奇姓氏或地点。
+- Juggernaut Golem／Armoured Guardian／Clockwork Hydra沿用毁灭魔像／装甲守护者／发条多头蛇。Dracolich和Ghost Dragon分别保留龙巫妖、幽灵龙；不因同一单位资源而抹去原文用词差异。构装体、蟹神、蟹钳、黑暗精灵法杖、纯净魔力沿用正文。
+- 海族建筑沿用蟹人庇护所、水母养殖场、娜迦神殿、章鱼洞穴、风暴岩；本批Crabman Sanctuary与通用菜单Crabmen Sanctuary按各自原文保留单复数。Vampire Hunter Order称吸血鬼猎人组织，不套用没有来源的骑士团称号。
+- 安吉拉保留挖苦、枪械笑话和对父亲的亲昵；冈瑟平时关怀克制，战斗反应保留兽性。泽兰的反派独白、巴尔瓦的夸张嗜杀、奈丽的家庭式调侃各自保留。娜迦用适量“嘶”表现发音，不堆叠重复字。
+- 五条线索的继续选项按脚本阈值3明确为“五条线索中须至少找到三条”；另一条仍为全部五条。不在选项里提前揭示未给出的剧情身份或路线奖励。
+
+### 鼠人之日第1批
+
+- The Day of the Rat＝鼠人之日；Indulf／Indulf Blackheart／Lexa沿用因杜尔夫／黑心因杜尔夫／莱克莎。Sir Edward／Marcos／King William沿用爱德华爵士／马科斯／威廉国王。Old-bones是嘲讽，用老骨头，不补写巫妖专名。
+- Snowcliff／Sorodon沿用雪崖 (Snowcliff)／索罗顿 (Sorodon)。Marauders＝劫掠者 (Marauders)、Business As Usual＝照常开张 (Business As Usual)、Pitchforks!＝干草叉来了！ (Pitchforks!)，均为地图事件标签。
+- Dark Acolyte／Black Spider沿用黑暗侍僧／黑蜘蛛；蝾螈只是变形威胁中的动物，不新增技能名称。治安官对应sheriff，民兵对应militia。
+- 与人类战役相同的因杜尔夫／爱德华交锋台词沿用已译文本。因杜尔夫的自夸、佣金执念、莱克莎的调情与舞台式内心独白保留原意；剧情关键的年轻头像配置及角色技术名不翻译。
+
+## 鼠人之日第2批术语（2026-12-01）
+
+- White Whisker＝白须；Duke Fauntleroy＝方特勒罗伊公爵；Blackbottom McIntyre＝“黑屁股”麦金泰尔。均为人物称呼，不附地名括号。
+- Ratmen Nest＝鼠人巢穴 (Ratmen Nest)，Sorodon＝索罗顿 (Sorodon)，Human Kingdom＝人类王国 (Human Kingdom)，保留英文地名。
+- Rat Assassin／Rat Scout／Rat Guardian沿用鼠人刺客／鼠人斥候／鼠人卫士；Warrior Cyclops＝独眼巨人战士，Death Seeker＝寻死者。
+- Potion of Heroism＝英勇药剂，Belt of Giant's Strength＝巨力腰带，Gold Bar＝金锭，Antidote／Advanced Antidote＝解毒剂／高效解毒剂，均沿用正文。三个限时任务依据LESS_EQUAL分别写第4、6、8回合结束前。
+- 鼠人对人类的man-thing使用“人类玩意儿”，surface-walker／land-walker使用“地上人”；保留重复、短句和敌意，不刻意添加方言。
+
+## 鼠人之日第3批术语（2026-12-01）
+
+- Water Supply＝水源 (Water Supply)，Food Raid＝食物劫掠 (Food Raid)；鼠人巢穴附英文时保留原句的Ratmen nest／Ratmen Nest大小写。
+- Dwarven Cook＝矮人厨师，White Whisker沿用白须；lady-thing译为“女人玩意儿”，与man-thing／“人类玩意儿”对应。
+- Wishbone＝许愿骨，保留火鸡对白中的文化笑话。Diamond／Essence of Life／Ring of Protection沿用钻石／生命精华／防护戒指；ImprovedLifePotionItem是生命精华的内部名称，不另造显示名。
+- Fire Elemental／Dwarven Warrior／Dwarven Engineer沿用火元素／矮人战士／矮人工程师；限时任务分别写第8、6、4回合结束前。
+
+## 鼠人之日第4批术语（2026-12-01）
+
+- Daily Dairy＝每日鲜奶 (Daily Dairy)，Invaders!＝入侵者！ (Invaders!)。Sorodon沿用索罗顿 (Sorodon)，商会称呼中保留地名英文。
+- Gaddar＝加达尔；Dwarf Warrior沿用矮人战士。Cow／Bull＝奶牛／公牛，shorty-thing＝小矮子玩意儿，延续鼠人对他族的称呼。
+- Magic Ring在本任务指RingOfMagicItem，沿用魔法戒指；Elixir of Swiftness＝迅捷灵药，Cheese＝奶酪。任务截止含第8／6回合，两个SpeedPotionItem写2瓶迅捷灵药。
+
+## 鼠人之日第5批术语（2026-12-01）
+
+- Harpies!沿用鹰身女妖来袭！ (Harpies!)；Harpy／Black Spider沿用鹰身女妖／黑蜘蛛，Sorodon沿用索罗顿 (Sorodon)。
+- lady-birdies译作“女人鸟儿”，保留白须对鹰身女妖的特殊称呼；lady-thing继续用“女人玩意儿”。
+- Antidote沿用解毒剂；三个奖励命令项写3瓶。任务中的Spiders是种族范围，译为“所有蜘蛛”，不改成“所有黑蜘蛛”；LESS_EQUAL_8写第8回合结束前。
+
+## 鼠人之日第6批术语（2026-12-01）
+
+- Burglars地图标签＝夜盗 (Burglars)；Fauntleroy estate＝方特勒罗伊庄园 (Fauntleroy estate)。Ratmen nest＝鼠人巢穴 (Ratmen nest)，保留原文大小写；Sorodon沿用索罗顿 (Sorodon)。
+- Vladamir／Lady Willsama／Duke Fauntleroy沿用弗拉达米尔／威尔萨玛夫人／方特勒罗伊公爵；Vlad昵称为弗拉德。Otto＝奥托、Yancy＝扬西，后者是莱克莎临时编给因杜尔夫的车夫身份。
+- Night Eye提示对应既有Night's Eye物品，统一夜之眼；Shadow Oil／Magician Staff／Enslave沿用暗影油／魔术师法杖／奴役。Regular等级用正规军；ImmortalityBraceletItem实际显示名沿用暗石手镯，不按类名新造译名。
+- blue blood按贵族血统及吸血鬼品血语境译为贵族鲜血，不写成生理上的蓝色血液。弗拉达米尔保留品酒般的口吻，鼠人仍使用“人类玩意儿”“头儿”等称呼。
+- 魔术师法杖任务LESS_EQUAL_7写“在第7回合结束前”，与脚本包含截止回合一致。
+
+## 鼠人之日第7批术语（2026-12-01）
+
+- Dark Castle沿用黑暗城堡 (Dark Castle)，Sorodon沿用索罗顿 (Sorodon)。叙述中的rat's nest为揶揄性的“老鼠窝”，不把普通称呼补成具名地点。
+- Sobor／Azil／Zellan沿用索博尔／阿齐尔／泽兰；Vlad昵称沿用弗拉德，Lady Willsama仍为威尔萨玛夫人。Black Stallion为黑色骏马，不新造角色姓名。
+- Vampire Hydra／Rat Guardian／Insectoid／Troll／Hydra／Ent沿用吸血多头蛇／鼠人卫士／虫人／巨魔／多头蛇／树人；Charge沿用冲锋，召唤化身沿用Summon Avatar术语。
+- pit-fights译为角斗比赛；三类交付按钮不擅自增加复数数量。原对白提及数只生物，但脚本每次手动选择一个单位；各自保留叙事与实际选择范围。
+- green-eyed lady指嫉妒，译为“醋坛子”，不当成外貌描述。保留弗拉达米尔的礼貌招揽逐渐变成差遣的语气，以及因杜尔夫和莱克莎的争执。
+
+## 鼠人之日第8批术语（2026-12-01）
+
+- Firewood＝柴火 (Firewood)，Clothes trader＝服装商人 (Clothes trader)，作为地图标签保留原文大小写；Dark Castle沿用黑暗城堡 (Dark Castle)。
+- Hazel＝哈泽尔、Gilvak＝吉尔瓦克，为本批暂定人物音译。Lady Willsama沿用威尔萨玛夫人。
+- Ent／Saproling／Huntress／Maul of Strength沿用树人／幼树人／女猎手／力量重锤。三个限时标签按脚本写第6、6、5回合结束前；原文Bears标签仍称“所有熊”，实际条件检查cavebear类型。
+- cutthroat的服装生意笑话译为“竞争向来要人命”，保留字面死亡与竞争残酷的双关。水管工段落保留“两位大师”的暗示，不擅自补写其他作品的角色名；树人My nuts!译为“我的果子！”。
+
+## 鼠人之日第9批术语（2026-12-01）
+
+- Ransom!地图标签＝赎金！ (Ransom!)；Dark Castle沿用黑暗城堡 (Dark Castle)。King William／Sir Edward／Nairi沿用威廉国王／爱德华爵士／奈丽；boy-knight沿用“小骑士”，不在讥讽对白里改成正式头衔。
+- House of Blackhearts＝黑心家族，对应因杜尔夫的Blackheart称号，为家族名而非地点。保留他对血统与小胡子的夸耀，不补写未出现的家族历史。
+- Royal Guard／Earth Elemental／Earth Quake／Elementalist Staff沿用皇家卫士／土元素／地震／元素使法杖。Anti-Magic Drops／Magic Crystal／Flame Sword／Templar Knight's Shield沿用抗魔滴剂／魔法水晶／烈焰之剑／圣殿骑士之盾。
+- Priests任务按种族范围译为所有祭司，法师任务按mage类型；三个限时标签分别写第8、6、8回合结束前。绑架失败是剧情结果，不等同于两场战斗的失败出口。
+
+## 鼠人之日第10批术语（2026-12-01）
+
+- Ragis＝拉吉斯、Monkee Dee＝蒙基·迪、Aurora＝奥罗拉、Tatouille＝塔图伊、Grey Capone＝格雷·卡彭、Lord Emptypint＝空杯勋爵、Constantine Blackheart＝康斯坦丁·黑心、Duchess Deirdre＝迪尔德丽公爵夫人，为本批暂定人名。保留各英文资源键和不同拼写；White Whisker沿用白须，Grand Master Whisker为对白中的“白须大师”。
+- Ashlands＝灰烬荒原 (Ashlands)，King's Sea＝国王海 (King's Sea)，Elven Tower＝精灵塔 (Elven Tower)，Great Lighthouse＝大灯塔 (Great Lighthouse)，Red Castle＝红堡 (Red Castle)，Frozen Lands沿用冰封之地 (Frozen Lands)。The Salty Dog沿用咸狗酒馆；The Black Knight's Table沿用黑骑士赌厅，出现地名时保留各处英文名称及大小写。
+- Dark Oracle叙事称呼译为黑暗神谕者；对应单位显示名Fallen Angel仍为堕落天使，不替换核心单位名称。Oracle沿用神谕者；Toxicologist沿用毒药师；据点旧称Plague Cannon沿用实际单位显示名酸液炮；Rat Thrull沿用鼠人奴仆。
+- Armourer沿用军械坊；Assassins Lair沿用刺客巢穴；Sage Temple沿用贤者神殿；Toxicologist Workshop沿用毒药师工坊。Night's Eye统一夜之眼、Night Robe统一暗夜长袍，保留暗石手镯的实际显示名。
+- 保留原始开门咒语及驱魔拉丁文，不把错误念咒修成正确咒语。二十年是叙事时间，访问次数、日事件与随机数是脚本条件，中文不擅自换算。
+- 精灵塔首项任务奖励按脚本完整写作“抗魔盾与魔法水晶”，原英文只列抗魔盾，详见TXT-022。
+
+## 开放战役第1批（2026-12-01）
+
+- Open在战役标题中统一作“开放战役”；小型阵营是Minor factions的玩法分类，不暗示条目数量。公开简介保留16个双语名称。
+- Air Elemental＝风元素，Stone Giant＝岩石巨人，Monk＝僧侣，Regrowth＝复生，沿用正文；Rat Brawler／Assassin／Grenadier／Sage分别使用鼠人格斗士／鼠人刺客／鼠人掷弹兵／鼠人贤者。旧称plague cannons依照既有据点术语使用酸液炮。
+- King's Sea＝国王海 (King's Sea)、Westwall Mountains＝西墙山脉 (Westwall Mountains)、Crystal Forest＝水晶森林 (Crystal Forest)、World's Knot＝世界之结 (World's Knot)、Western Lands＝西部领地 (Western Lands)、Earth＝地球 (Earth)。人类王国与冥界作为地名时保留原文括号；各处英文大小写分别保留。
+- Age of Fear系列商品名保留英文。英雄说明中的旧产品可用性文字按源文件保留，不因Total包含相关内容而擅改购买条件；真实所有权门槛未实测。
+- 沙虫队伍“只有一条沙虫”与“不能俘获”按原文说明保留；不把建立资源键等同于验证全部玩法限制。

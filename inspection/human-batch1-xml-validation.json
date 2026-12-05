@@ -1,0 +1,144 @@
+{
+  "level_content_entries": {
+    "Level00": 16,
+    "Level01a": 8,
+    "Level01b": 2,
+    "Level03b": 1,
+    "Level04": 12,
+    "Level05": 2,
+    "LevelSecret01": 1,
+    "Level02": 0
+  },
+  "title_and_description_entries": 2,
+  "dialogue_content_entries": {
+    "H00_Paladin_death": 6,
+    "H01_Goblin_panic": 4,
+    "H01_TreasureChest_damage": 4,
+    "HXX_Edward_damage": 4,
+    "HXX_Edward_impatient": 12,
+    "HXX_Jacob_damage": 8,
+    "HXX_Jacob_death": 4,
+    "HXX_Marcos_damage": 4,
+    "HXX_SirEdward_damage": 6,
+    "HXX_SirEdward_impatient": 8
+  },
+  "total_added_content_entries": 104,
+  "source_only_keys_without_current_level_xml": [
+    "Level04.triggers.on-battle-task-2.text"
+  ],
+  "source_only_limit": "Treasure Chest task label retained from English; no corresponding current level task or reward command verified.",
+  "excluded_internal_xml_fields": [
+    "Level00.text: internal battle summary absent from English properties",
+    "Level04.text: internal battle summary absent from English properties"
+  ],
+  "image_only_indices_preserved": [
+    "Level04.conversations.0"
+  ],
+  "ignore_focus_indices_preserved": [
+    "HXX_Edward_impatient.conversations.0",
+    "HXX_Edward_impatient.conversations.2",
+    "HXX_Edward_impatient.conversations.4",
+    "HXX_SirEdward_damage.conversations.1",
+    "HXX_SirEdward_impatient.conversations.0",
+    "HXX_SirEdward_impatient.conversations.2"
+  ],
+  "serialized_board_reference_counts": {
+    "H00_Intro": {
+      "H00_Paladin_death": 1
+    },
+    "H01_Goblin_Hunter": {
+      "H01_Goblin_panic": 3,
+      "H01_TreasureChest_damage": 1
+    }
+  },
+  "reviewed_commands": {
+    "Level00.on-win": [
+      "goto Level01a"
+    ],
+    "Level00.on-lose": [
+      "goto Level01a"
+    ],
+    "Level01a.on-select-1": [
+      "set-val tutorial yes",
+      "give-unit knight Edward true",
+      "give-unit-attribute Edward Hero,1",
+      "give-unit-attribute Edward Brave",
+      "give-unit-attribute Edward Loyal",
+      "give-unit-attribute Edward DisableCapture",
+      "set-val edward-conversation-portrait humancampaign-edward.png",
+      "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+      "give-unit-attribute Edward NobilityPatentItem true",
+      "unlock-level Level01b",
+      "goto-world-map"
+    ],
+    "Level01a.on-select-2": [
+      "give-unit knight Edward true",
+      "give-unit-attribute Edward Hero,1",
+      "give-unit-attribute Edward Brave",
+      "give-unit-attribute Edward Loyal",
+      "set-val edward-conversation-portrait humancampaign-edward.png",
+      "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+      "give-unit-attribute Edward NobilityPatentItem true",
+      "give-unit-attribute Edward RingOfProtectionItem true",
+      "give-unit-attribute Edward LifePotionItem true",
+      "give-unit-experience-direct * 210",
+      "unlock-level Level09a",
+      "unlock-level Level13",
+      "give-gold 2000",
+      "goto-world-map"
+    ],
+    "Level01b.on-exit": [
+      "lock-level *",
+      "give-gold 500 true",
+      "goto Level02"
+    ],
+    "Level03b.on-exit": [
+      "goto Level04"
+    ],
+    "Level04.on-init": [
+      "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+      "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+      "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+      "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+      "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,10",
+      "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,10",
+      "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage"
+    ],
+    "Level04.on-win": [
+      "give-unit-experience * 25",
+      "unlock-level Level05",
+      "goto-world-map"
+    ],
+    "Level04.on-lose": [
+      "goto LevelSecret01"
+    ],
+    "Level04.on-battle-task-1": [
+      "give-item LifePotionItem"
+    ],
+    "Level05.on-exit": [
+      "lock-level *",
+      "goto Level06"
+    ],
+    "LevelSecret01.on-exit": [
+      "give-gold -10000000",
+      "remove-units-but-heroes *",
+      "upgrade-unit [+Hero]Edward blackknight",
+      "set-val edward-conversation-portrait humancampaign-edward-blackknight.png",
+      "set-val edward-night-conversation-portrait humancampaign-edward-blackknight-night.png",
+      "unlock-achievement BlackKnightAchievement",
+      "goto LevelSecret02"
+    ],
+    "Level02.on-exit": [
+      "goto Level03b"
+    ]
+  },
+  "reviewed_task_condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+  "task_wording_correction": "Healing Brew deadline includes turn six, following LESS_EQUAL_6.",
+  "next_level_dependencies_not_translated": [
+    "Level06",
+    "LevelSecret02",
+    "Level09a",
+    "Level13"
+  ],
+  "runtime": "Not tested. Board string references and init commands do not establish actual triggering or character availability."
+}

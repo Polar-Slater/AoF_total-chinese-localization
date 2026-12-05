@@ -1,5 +1,7 @@
 # Local game resources and materials (recreate from your own installation).
 /source/
+# Generated from the user's version-checked game XML; never redistribute source copies in Git.
+/pilot-mod/com/aof/resource/campaign/level/shared/aofzh-minigame-*.xml
 /AOFModdingGuide.pdf
 /inspection/*-bytecode.txt
 *.ttf

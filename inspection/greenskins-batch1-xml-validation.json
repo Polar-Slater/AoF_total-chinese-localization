@@ -1,0 +1,230 @@
+{
+  "level_counts": {
+    "LevelVillage01": 8,
+    "LevelVillage02": 17,
+    "LevelCaravan01a": 1,
+    "LevelCaravan01b": 2,
+    "LevelCaravan03": 8,
+    "LevelCaravan04": 1,
+    "LevelUndeadNight01": 2,
+    "LevelUndeadNight02b": 12,
+    "LevelUndeadNight03": 1,
+    "LevelSecretChessboard01": 1,
+    "LevelDefeat": 1,
+    "LevelCaravan02": 0,
+    "LevelCaravan05": 0,
+    "LevelUndeadNight02a": 0,
+    "LevelUndeadNight04": 0,
+    "LevelSecretChessboard02": 0
+  },
+  "title_and_description_entries": 2,
+  "dialogue_counts": {
+    "G01_Katzok_death": 2,
+    "G01_Goblin_death": 2,
+    "G01_Monk_damage": 8,
+    "G01_Peasant_panic": 4,
+    "G01_Pig_death": 4,
+    "G02_Knight_death": 4,
+    "G02_TreasureChest_death": 4,
+    "G03_Abomination_damage": 6,
+    "G03_Skeleton_damage": 2,
+    "G03_Zombie_damage": 6,
+    "GXX_Katzok_impatient": 4
+  },
+  "content_entries": 102,
+  "source_content_entries": 624,
+  "commands": {
+    "LevelVillage01.on-select-1": [
+      "set-val tutorial yes",
+      "give-unit orc Katzok true",
+      "give-unit-attribute Katzok Hero,1",
+      "give-unit-attribute Katzok Strong",
+      "give-unit-attribute Katzok Savage",
+      "give-unit-attribute Katzok Regular true",
+      "give-unit-attribute Katzok QualityAxeItem true",
+      "give-unit-attribute Katzok DisableCapture",
+      "give-unit-experience-direct * 104",
+      "give-unit-attribute Katzok ConversationOnDeath,G01_Katzok_death",
+      "give-unit orc",
+      "give-unit orc",
+      "give-unit orc",
+      "give-unit goblincatcher",
+      "give-unit goblincatcher",
+      "give-unit goblinarcher",
+      "give-unit-attribute goblincatcher ConversationOnDeath,G01_Goblin_death",
+      "give-unit-attribute goblinarcher ConversationOnDeath,G01_Goblin_death",
+      "unlock-level LevelVillage02",
+      "goto-world-map"
+    ],
+    "LevelVillage01.on-select-2": [
+      "set-val tutorial yes",
+      "give-unit orc Katzok true",
+      "give-unit-attribute Katzok Hero,1",
+      "give-unit-attribute Katzok Strong",
+      "give-unit-attribute Katzok Savage",
+      "give-unit-attribute Katzok Veteran true",
+      "give-unit-attribute Katzok QualityAxeItem true",
+      "give-unit-attribute Katzok AmuletOfLifeItem true",
+      "give-unit-experience-direct * 147",
+      "give-regular orc",
+      "give-regular orc",
+      "give-regular goblincatcher",
+      "give-regular goblinarcher",
+      "give-unit-experience-direct * 100",
+      "give-gold 2100 true",
+      "unlock-level LevelClan01",
+      "goto-world-map"
+    ],
+    "LevelVillage02.on-init": [
+      "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,10"
+    ],
+    "LevelVillage02.on-win": [
+      "lock-level *",
+      "give-unit-experience * 50",
+      "give-gold 500",
+      "goto LevelCaravan01a"
+    ],
+    "LevelVillage02.on-lose": [
+      "unlock-achievement BattleLostAchievement",
+      "lock-level *",
+      "goto LevelSecretChessboard01"
+    ],
+    "LevelCaravan01a.on-exit": [
+      "unlock-level LevelCaravan01b",
+      "goto-world-map"
+    ],
+    "LevelCaravan01b.on-exit": [
+      "lock-level *",
+      "goto LevelCaravan02"
+    ],
+    "LevelCaravan03.on-init": [
+      "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,10"
+    ],
+    "LevelCaravan03.on-win": [
+      "give-unit-experience * 50",
+      "give-gold 500",
+      "goto LevelCaravan04"
+    ],
+    "LevelCaravan03.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelCaravan04.on-exit": [
+      "give-unit-attribute Katzok AmuletOfLifeItem",
+      "unlock-level LevelUndeadNight01",
+      "goto-world-map"
+    ],
+    "LevelUndeadNight01.on-exit": [
+      "lock-level *",
+      "goto LevelUndeadNight02a"
+    ],
+    "LevelUndeadNight02b.on-win": [
+      "give-unit-experience * 100",
+      "give-gold 300",
+      "goto LevelUndeadNight03"
+    ],
+    "LevelUndeadNight02b.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelUndeadNight03.on-exit": [
+      "unlock-level LevelClan01",
+      "goto-world-map"
+    ],
+    "LevelSecretChessboard01.on-exit": [
+      "remove-units *",
+      "give-hero paladin King true",
+      "give-unit oracle Queen true",
+      "give-unit knight Knight true",
+      "give-unit knight Knight true",
+      "give-unit ballista Rook true",
+      "give-unit ballista Rook true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit pikeman Pawn true",
+      "give-unit highpriest Bishop true",
+      "give-unit highpriest Bishop true",
+      "unlock-achievement ChessMasterAchievement",
+      "goto LevelSecretChessboard02"
+    ],
+    "LevelDefeat.on-init": [
+      "play-conversation SXX_Defeat_difficulty"
+    ],
+    "LevelDefeat.on-exit": [
+      "unlock-achievement BattleLostAchievement",
+      "end-game"
+    ],
+    "LevelCaravan02.on-exit": [
+      "goto LevelCaravan03"
+    ],
+    "LevelCaravan05.on-exit": [
+      "goto LevelUndeadNight01"
+    ],
+    "LevelUndeadNight02a.on-exit": [
+      "goto LevelUndeadNight02b"
+    ],
+    "LevelUndeadNight04.on-exit": [
+      "goto LevelClan01"
+    ],
+    "LevelSecretChessboard02.on-win": [
+      "remove-units * false",
+      "goto LevelVillage01"
+    ],
+    "LevelSecretChessboard02.on-lose": [
+      "remove-units * false",
+      "goto LevelVillage01"
+    ]
+  },
+  "excluded_internal_fields": [
+    "LevelCaravan03.text",
+    "LevelSecretChessboard02.text",
+    "LevelUndeadNight02b.text",
+    "LevelVillage02.text"
+  ],
+  "source_only_keys": [],
+  "images": [],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "G01_Harvest_Festival.brd": {
+      "G01_Peasant_panic": 4,
+      "G01_Pig_death": 6,
+      "G01_Monk_damage": 1
+    },
+    "G02_Caravan_Ambush.brd": {
+      "G02_Knight_death": 1,
+      "G02_TreasureChest_death": 1
+    },
+    "G03_Night_Terrors.brd": {
+      "G03_Skeleton_damage": 1,
+      "G03_Zombie_damage": 2,
+      "G03_Abomination_damage": 1
+    },
+    "G18S_Vasa_III.brd": {}
+  },
+  "explicit_dialogue_references": {
+    "G01_Katzok_death": [
+      "LevelVillage01.on-select-1"
+    ],
+    "G01_Goblin_death": [
+      "LevelVillage01.on-select-1",
+      "LevelVillage01.on-select-1"
+    ],
+    "GXX_Katzok_impatient": [
+      "LevelVillage02.on-init",
+      "LevelCaravan03.on-init"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ]
+  },
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "Chess story promises release on victory but both outcomes return to the opening; source story retained.",
+    "Dynamic defeat destinations and runtime trigger behavior are unverified.",
+    "Scope counts source resource entries, not words or whole-game progress."
+  ]
+}

@@ -1,0 +1,3213 @@
+{
+  "source_sha256": {
+    "humancampaign-en.properties": "d82680137583f37648283a8fc99ac80d466ade383a8324f2e5d8469669d28767",
+    "humancampaign-conversations-en.properties": "cc738fdc0eebd91e877786ac348da2c75f66add3ca3c6e85ae86fc691cd4ff62"
+  },
+  "level_content_entries": 456,
+  "dialogue_content_entries": 386,
+  "total_content_entries": 842,
+  "level_group_counts": {
+    "LevelAlchemist01": 11,
+    "LevelPirates01": 11,
+    "Level00": 16,
+    "Level01a": 8,
+    "Level01b": 2,
+    "Level02": 0,
+    "Level03b": 1,
+    "Level04": 11,
+    "Level05": 2,
+    "Level06": 12,
+    "Level07": 1,
+    "Level08a": 4,
+    "Level08b": 1,
+    "Level09": 0,
+    "Level09a": 2,
+    "Level09b": 0,
+    "Level10": 12,
+    "Level11": 1,
+    "Level12": 0,
+    "Level13": 2,
+    "Level14": 0,
+    "Level15": 1,
+    "Level16": 15,
+    "Level17b": 1,
+    "Level17c": 2,
+    "Level18": 0,
+    "Level19a": 2,
+    "Level19b": 2,
+    "Level19c": 0,
+    "Level20": 10,
+    "Level21": 1,
+    "Level22a": 0,
+    "Level22b": 2,
+    "Level23": 2,
+    "Level23b": 0,
+    "Level24": 10,
+    "Level25": 1,
+    "Level26a": 11,
+    "Level26": 0,
+    "Level27": 16,
+    "Level28": 1,
+    "Level28a": 4,
+    "Level29a": 2,
+    "Level29b": 1,
+    "Level30": 0,
+    "Level31": 2,
+    "Level31b": 0,
+    "Level32": 17,
+    "Level33": 6,
+    "Level34": 18,
+    "Level35": 0,
+    "Level36b": 2,
+    "Level36c": 1,
+    "Level36d": 0,
+    "Level37": 10,
+    "Level38": 1,
+    "Level39": 0,
+    "Level40": 2,
+    "Level40b": 0,
+    "Level41": 10,
+    "Level42": 1,
+    "Level43": 0,
+    "Level44a": 2,
+    "Level44b": 1,
+    "LevelStonehenge01": 29,
+    "LevelDwarvenFortress01": 23,
+    "Level45a": 2,
+    "Level45b": 1,
+    "Level46": 0,
+    "Level47": 2,
+    "Level47b": 0,
+    "Level48": 23,
+    "Level49": 1,
+    "Level50": 22,
+    "Level51": 1,
+    "Level52": 0,
+    "Level53": 2,
+    "Level53b": 0,
+    "Level54": 17,
+    "Level55": 17,
+    "Level56": 0,
+    "Level57": 9,
+    "Level57a": 6,
+    "Level57b": 0,
+    "Level58": 25,
+    "Level59": 1,
+    "Level59b": 0,
+    "Level60": 7,
+    "Level61": 1,
+    "Level62": 1,
+    "Level63a": 1,
+    "Level63b": 2,
+    "LevelSecret01": 1,
+    "LevelSecret02": 2,
+    "LevelSecret03": 1,
+    "LevelSecret04": 1,
+    "LevelDefeat": 1
+  },
+  "dialogue_group_counts": {
+    "H00_Paladin_death": 6,
+    "H01_Goblin_panic": 4,
+    "H01_TreasureChest_damage": 4,
+    "H02_Ogre_damage": 6,
+    "H02_Ogre_death": 8,
+    "H03_Warg_death": 4,
+    "H04_Navon_damage": 12,
+    "H04_Orc_activation": 6,
+    "H05_Edward_turn": 2,
+    "H05_Monk_death": 2,
+    "H05_Necromancer_death": 16,
+    "H05_SirEdward_turn": 2,
+    "H05_Zombie_death": 8,
+    "H06_Goblin_activation": 10,
+    "H06_Orc_damage": 10,
+    "H06_Orc_death": 4,
+    "H07_Goblin_death": 8,
+    "H07_Orc_damage": 12,
+    "H07_Troll_death": 4,
+    "H08_Navon_death": 10,
+    "H08_Necromancer_damage": 4,
+    "H09_Ogre_death": 4,
+    "H09_PlayerUnit_control": 6,
+    "H09_Warg_damage": 2,
+    "H09_Warlock_damage": 8,
+    "H10_GoblinSapper_damage": 2,
+    "H10_Orc_death": 16,
+    "H11_Battle_prepare": 6,
+    "H11_Lich_damage": 4,
+    "H11_Necromancer_death": 8,
+    "H12_BlackKnight_damage": 8,
+    "H12_BlackKnight_turn": 10,
+    "H13_Vampire_damage": 6,
+    "H14_DarkAcolyte_death": 10,
+    "H15_Abomination_damage": 6,
+    "H15_UndeadKing_damage": 24,
+    "H15_UndeadKing_death": 16,
+    "HXX_Allies_talk": 12,
+    "HXX_Base_Marcos_enter": 14,
+    "HXX_Base_unlocked": 14,
+    "HXX_Edward_damage": 4,
+    "HXX_Edward_impatient": 12,
+    "HXX_FreeUnits_note": 2,
+    "HXX_Jacob_damage": 8,
+    "HXX_Jacob_death": 4,
+    "HXX_LandTax_gold": 2,
+    "HXX_Marcos_damage": 4,
+    "HXX_Please_review_us": 16,
+    "HXX_ReceiveBlessing_gain": 2,
+    "HXX_SirEdward_damage": 6,
+    "HXX_SirEdward_impatient": 8
+  },
+  "text_free_shop_levels": [
+    "Level02",
+    "Level09",
+    "Level09b",
+    "Level12",
+    "Level14",
+    "Level18",
+    "Level19c",
+    "Level22a",
+    "Level23b",
+    "Level26",
+    "Level30",
+    "Level31b",
+    "Level35",
+    "Level36d",
+    "Level39",
+    "Level40b",
+    "Level43",
+    "Level46",
+    "Level47b",
+    "Level52",
+    "Level53b",
+    "Level56",
+    "Level57b",
+    "Level59b"
+  ],
+  "excluded_internal_xml_fields": [
+    "Level00.text",
+    "Level04.text",
+    "Level06.text",
+    "Level10.text",
+    "Level16.text",
+    "Level20.text",
+    "Level24.text",
+    "Level27.text",
+    "Level28a.text",
+    "Level32.text",
+    "Level37.text",
+    "Level41.text",
+    "Level48.text",
+    "Level50.text",
+    "Level54.text",
+    "Level57a.text",
+    "Level58.text",
+    "Level60.text",
+    "LevelSecret02.text",
+    "LevelSecret03.text"
+  ],
+  "source_only_keys": [
+    "Level04.triggers.on-battle-task-2.text"
+  ],
+  "image_only_indices_preserved": [
+    "Level04.conversations.0",
+    "Level08a.conversations.0",
+    "Level28.conversations.0",
+    "Level48.conversations.0",
+    "HXX_Base_unlocked.conversations.6",
+    "HXX_LandTax_gold.conversations.0",
+    "HXX_ReceiveBlessing_gain.conversations.0"
+  ],
+  "dialogue_flags_preserved": [
+    "Level10.conversations.1.ignore-focus",
+    "Level10.conversations.3.ignore-focus",
+    "Level24.conversations.2.ignore-focus",
+    "Level27.conversations.2.ignore-focus",
+    "Level27.conversations.4.ignore-focus",
+    "Level54.conversations.5.ignore-focus",
+    "Level55.conversations.4.ignore-focus",
+    "Level55.conversations.6.ignore-focus",
+    "Level58.conversations.3.ignore-focus",
+    "Level60.conversations.1.ignore-focus",
+    "H02_Ogre_damage.conversations.1.ignore-dead",
+    "H02_Ogre_death.conversations.2.ignore-focus",
+    "H04_Orc_activation.conversations.0.ignore-dead",
+    "H04_Orc_activation.conversations.2.ignore-dead",
+    "H05_Necromancer_death.conversations.1.ignore-dead",
+    "H05_Necromancer_death.conversations.3.ignore-dead",
+    "H05_Necromancer_death.conversations.5.ignore-dead",
+    "H05_Necromancer_death.conversations.6.ignore-dead",
+    "H05_Zombie_death.conversations.0.ignore-dead",
+    "H05_Zombie_death.conversations.3.ignore-dead",
+    "H06_Goblin_activation.conversations.0.ignore-dead",
+    "H06_Goblin_activation.conversations.2.ignore-dead",
+    "H06_Goblin_activation.conversations.4.ignore-dead",
+    "H06_Orc_damage.conversations.1.ignore-focus",
+    "H06_Orc_damage.conversations.3.ignore-focus",
+    "H07_Orc_damage.conversations.2.ignore-focus",
+    "H07_Orc_damage.conversations.4.ignore-focus",
+    "H09_PlayerUnit_control.conversations.0.ignore-dead",
+    "H10_Orc_death.conversations.2.ignore-dead",
+    "H10_Orc_death.conversations.3.ignore-dead",
+    "H10_Orc_death.conversations.4.ignore-dead",
+    "H10_Orc_death.conversations.5.ignore-focus",
+    "H10_Orc_death.conversations.7.ignore-dead",
+    "H15_Abomination_damage.conversations.0.ignore-dead",
+    "H15_Abomination_damage.conversations.2.ignore-dead",
+    "H15_UndeadKing_damage.conversations.7.ignore-focus",
+    "H15_UndeadKing_death.conversations.4.ignore-focus",
+    "H15_UndeadKing_death.conversations.6.ignore-focus",
+    "HXX_Base_Marcos_enter.conversations.5.ignore-focus",
+    "HXX_Base_unlocked.conversations.3.ignore-focus",
+    "HXX_Edward_impatient.conversations.0.ignore-focus",
+    "HXX_Edward_impatient.conversations.2.ignore-focus",
+    "HXX_Edward_impatient.conversations.4.ignore-focus",
+    "HXX_SirEdward_damage.conversations.1.ignore-focus",
+    "HXX_SirEdward_impatient.conversations.0.ignore-focus",
+    "HXX_SirEdward_impatient.conversations.2.ignore-focus"
+  ],
+  "serialized_board_references": {
+    "H00_Intro.brd": {
+      "H00_Paladin_death": 1
+    },
+    "H01_Goblin_Hunter.brd": {
+      "H01_Goblin_panic": 3,
+      "H01_TreasureChest_damage": 1
+    },
+    "H02_Ogre_Lair.brd": {
+      "H02_Ogre_damage": 1,
+      "H02_Ogre_death": 1
+    },
+    "H03_Wolf_Problem.brd": {
+      "H03_Warg_death": 1
+    },
+    "H04_Road_Bandits.brd": {
+      "H04_Navon_damage": 1,
+      "H04_Orc_activation": 1
+    },
+    "H05_Curse_of_Westlyn.brd": {
+      "H05_Monk_death": 1,
+      "H05_Necromancer_death": 1,
+      "H05_Zombie_death": 3
+    },
+    "H06_Orc_Ambush.brd": {
+      "H06_Goblin_activation": 1,
+      "H06_Orc_damage": 1,
+      "H06_Orc_death": 3
+    },
+    "H07_Siege_of_Greyrock.brd": {
+      "H07_Orc_damage": 3,
+      "H07_Troll_death": 2
+    },
+    "H07_Greyrock_Charge.brd": {
+      "H07_Goblin_death": 2,
+      "H07_Orc_damage": 1
+    },
+    "H08_Navon's_Revenge.brd": {
+      "H08_Navon_death": 1,
+      "H08_Necromancer_damage": 2
+    },
+    "H09_Defense_of_Faycastle.brd": {
+      "H09_Ogre_death": 2,
+      "H09_Warg_damage": 3,
+      "H09_Warlock_damage": 1
+    },
+    "H10_Slave_Caravan.brd": {
+      "H10_GoblinSapper_damage": 1,
+      "H10_Orc_death": 5
+    },
+    "H11_Frozen_Lands_I.brd": {
+      "H11_Lich_damage": 1,
+      "H11_Necromancer_death": 1
+    },
+    "H12_Frozen_Lands_II.brd": {
+      "H12_BlackKnight_damage": 4,
+      "H12_BlackKnight_turn": 1
+    },
+    "H13_Battle_of_Silverhall.brd": {
+      "H13_Vampire_damage": 3
+    },
+    "H14_Defense_of_Silverhall.brd": {},
+    "H14_Undead_Guards.brd": {
+      "H14_DarkAcolyte_death": 2
+    },
+    "H15_Undead_King.brd": {
+      "H15_Abomination_damage": 2,
+      "H15_UndeadKing_damage": 1,
+      "H15_UndeadKing_death": 1
+    },
+    "H16S_Hellish_Arena.brd": {}
+  },
+  "explicit_dialogue_references": {
+    "HXX_Jacob_damage": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level20.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init",
+      "Level58.on-init",
+      "Level60.on-init"
+    ],
+    "HXX_Jacob_death": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level16.on-init",
+      "Level20.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init",
+      "Level58.on-init",
+      "Level60.on-init"
+    ],
+    "HXX_Edward_damage": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level20.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init",
+      "Level58.on-init",
+      "Level60.on-init"
+    ],
+    "HXX_SirEdward_damage": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level20.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init",
+      "Level58.on-init",
+      "Level60.on-init"
+    ],
+    "HXX_Edward_impatient": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init"
+    ],
+    "HXX_SirEdward_impatient": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init"
+    ],
+    "HXX_Marcos_damage": [
+      "Level04.on-init",
+      "Level06.on-init",
+      "Level10.on-init",
+      "Level20.on-init",
+      "Level24.on-init",
+      "Level27.on-init",
+      "Level32.on-init",
+      "Level37.on-init",
+      "Level41.on-init",
+      "Level48.on-init",
+      "Level50.on-init",
+      "Level54.on-init",
+      "Level58.on-init",
+      "Level60.on-init"
+    ],
+    "HXX_Base_unlocked": [
+      "Level17c.on-exit"
+    ],
+    "H05_Edward_turn": [
+      "Level20.on-init"
+    ],
+    "H05_SirEdward_turn": [
+      "Level20.on-init"
+    ],
+    "H09_PlayerUnit_control": [
+      "Level37.on-init"
+    ],
+    "HXX_FreeUnits_note": [
+      "Level42.on-exit"
+    ],
+    "HXX_Allies_talk": [
+      "Level44b.on-exit"
+    ],
+    "H11_Battle_prepare": [
+      "Level47b.on-init"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ],
+    "HXX_Base_Marcos_enter": [
+      "LevelHumanPlayerBase01.on-init",
+      "LevelHumanPlayerBase02.on-init",
+      "LevelHumanPlayerBase03.on-init"
+    ],
+    "HXX_ReceiveBlessing_gain": [
+      "LevelHumanPlayerBase02.on-select-5",
+      "LevelHumanPlayerBase03.on-select-5"
+    ],
+    "HXX_LandTax_gold": [
+      "LevelHumanPlayerBase02.on-day",
+      "LevelHumanPlayerBase03.on-day"
+    ]
+  },
+  "groups_without_verified_explicit_reference": [
+    "HXX_Please_review_us"
+  ],
+  "reviewed_choices": {
+    "LevelAlchemist01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open Age of Fear: The Quest for Immortality Expansion",
+      "description": "Open website.",
+      "icon-menu": "www.png",
+      "commands": [
+        {
+          "command": "open-page https://store.steampowered.com/app/972300/Age_of_Fear_The_Quest_for_Immortality_Expansion/",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelAlchemist01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPirates01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open Age of Fear: Pirates! Expansion",
+      "description": "Open website.",
+      "icon-menu": "www.png",
+      "commands": [
+        {
+          "command": "open-page https://store.steampowered.com/app/1087340/Age_of_Fear_Pirates_Expansion/",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPirates01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "Level01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit knight Edward true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward Brave",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward Loyal",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward DisableCapture",
+          "condition": null
+        },
+        {
+          "command": "set-val edward-conversation-portrait humancampaign-edward.png",
+          "condition": null
+        },
+        {
+          "command": "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward NobilityPatentItem true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level Level01b",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "Level01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "give-unit knight Edward true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward Brave",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward Loyal",
+          "condition": null
+        },
+        {
+          "command": "set-val edward-conversation-portrait humancampaign-edward.png",
+          "condition": null
+        },
+        {
+          "command": "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward NobilityPatentItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward RingOfProtectionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Edward LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 210",
+          "condition": null
+        },
+        {
+          "command": "unlock-level Level09a",
+          "condition": null
+        },
+        {
+          "command": "unlock-level Level13",
+          "condition": null
+        },
+        {
+          "command": "give-gold 2000",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "Level33.on-select-1": {
+      "type": "on-select-1",
+      "text": "Take cursed sword.",
+      "description": "Take cursed sword.",
+      "icon-attribute": "cursedsworditem.png",
+      "commands": [
+        {
+          "command": "give-item CursedSwordItem",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "Level33.on-select-2": {
+      "type": "on-select-2",
+      "text": "Leave cursed sword.",
+      "description": "Leave cursed sword.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "Level57.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's explore more.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "Level57.on-select-2": {
+      "type": "on-select-2",
+      "text": "Destroy the Undead King!",
+      "description": "Begin the final chapter.",
+      "icon-attribute": "undeadcrownitem.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto Level57a",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "reviewed_tasks": {
+    "Level04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Healing Brew: Eliminate all Goblins before turn six",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-item LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "200 gp: Eliminate Ogre before turn eight",
+      "condition": "(${battle-enemy-type-ogre-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 200",
+          "condition": null
+        }
+      ]
+    },
+    "Level06.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Protection: Find hidden Treasure Chest",
+      "condition": "(${battle-enemy-type-treasurechest-count}=='0')",
+      "commands": [
+        {
+          "command": "give-item RingOfProtectionItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level10.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Quality Armour: Eliminate all Wolves before turn ten",
+      "condition": "(${battle-enemy-race-Wolves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item QualityArmorItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level10.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "200 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 200",
+          "condition": null
+        }
+      ]
+    },
+    "Level16.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Heroism Potion: Eliminate Sir Navon before turn six",
+      "condition": "(${battle-enemy-type-knightevil-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-item HeroismPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level16.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Essence of Life: Eliminate all Orcs and Goblins before turn ten",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-enemy-race-Orcs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level16.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "200 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 200",
+          "condition": null
+        }
+      ]
+    },
+    "Level20.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Anti-Magic Shield: Eliminate Necromancer before turn eight",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item AntiMagicShieldItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level20.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Scholar: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-item RingOfScholarItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level24.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "Level24.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "Level27.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "250 gp: Eliminate all Shamans before turn eighteen",
+      "condition": "(${battle-enemy-race-Shamans-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+      "commands": [
+        {
+          "command": "give-gold 250",
+          "condition": null
+        }
+      ]
+    },
+    "Level27.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "250 gp: Eliminate all Trolls before turn eighteen",
+      "condition": "(${battle-enemy-race-Trolls-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+      "commands": [
+        {
+          "command": "give-gold 250",
+          "condition": null
+        }
+      ]
+    },
+    "Level27.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "250 gp: Eliminate all Orcs before turn eighteen",
+      "condition": "(${battle-enemy-race-Orcs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+      "commands": [
+        {
+          "command": "give-gold 250",
+          "condition": null
+        }
+      ]
+    },
+    "Level27.on-battle-task-4": {
+      "type": "on-battle-task-4",
+      "text": "250 gp: Eliminate all Goblins before turn eighteen",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+      "commands": [
+        {
+          "command": "give-gold 250",
+          "condition": null
+        }
+      ]
+    },
+    "Level32.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Berserker's Armour: Eliminate Sir Navon before turn eight",
+      "condition": "(${battle-enemy-race-Knights-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item BerserkerArmorItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level32.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Berserker's Helmet: Eliminate all Necromancers before turn twelve",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item BerserkerHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level32.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "Level37.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ruby: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-item RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level37.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Healing Brew: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-item LifePotionItem 2",
+          "condition": null
+        }
+      ]
+    },
+    "Level41.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Eliminate Shamans and Warlocks before turn twenty",
+      "condition": "(${battle-enemy-race-Shamans-count}=='0')AND(${battle-turn-number}LESS_EQUAL_20)",
+      "commands": [
+        {
+          "command": "give-item DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level41.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "Level48.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Earrings of Viper: Eliminate all Skeletons before turn sixteen",
+      "condition": "(${battle-enemy-race-Skeletons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-item EarringsOfViperItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level48.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Hammer of Lightning: Eliminate all Banshees before turn sixteen",
+      "condition": "(${battle-enemy-type-banshee-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-item HammerOfLightingItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level48.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "Level50.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Invulnerability Formula: Eliminate Indulf Blackheart before turn ten",
+      "condition": "(${battle-unit-Indulf-dead}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item InvulnerabilityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level50.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "1000 gp: Win battle before turn eighteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_18)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "Level54.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Radagast's Isolator: Eliminate all Vampires before turn sixteen",
+      "condition": "(${battle-enemy-race-Vampires-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-item MagicImmunityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level54.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Sphere of Magic: Eliminate all Necromancers before turn sixteen",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-item SphereOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level54.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "2x Power Concentrate: Win battle before turn twenty",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_20)",
+      "commands": [
+        {
+          "command": "give-item MagicRegenerationPotionItem 2",
+          "condition": null
+        }
+      ]
+    },
+    "Level58.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Divine Cross: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-item DivineCrossItem",
+          "condition": null
+        }
+      ]
+    },
+    "Level60.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Eliminate Undead King",
+      "condition": "(${battle-enemy-type-undeadking-count}=='0')",
+      "commands": [
+        {
+          "command": "noop",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSecret03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Escape Underworld",
+      "condition": "(${battle-over}=='true')",
+      "commands": [
+        {
+          "command": "noop",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "inclusive_deadline_keys": [
+    "Level04.on-battle-task-1",
+    "Level06.on-battle-task-1",
+    "Level10.on-battle-task-1",
+    "Level16.on-battle-task-1",
+    "Level16.on-battle-task-2",
+    "Level20.on-battle-task-1",
+    "Level20.on-battle-task-2",
+    "Level24.on-battle-task-1",
+    "Level27.on-battle-task-1",
+    "Level27.on-battle-task-2",
+    "Level27.on-battle-task-3",
+    "Level27.on-battle-task-4",
+    "Level32.on-battle-task-1",
+    "Level32.on-battle-task-2",
+    "Level37.on-battle-task-1",
+    "Level41.on-battle-task-1",
+    "Level48.on-battle-task-1",
+    "Level48.on-battle-task-2",
+    "Level50.on-battle-task-1",
+    "Level50.on-battle-task-2",
+    "Level54.on-battle-task-1",
+    "Level54.on-battle-task-2",
+    "Level54.on-battle-task-3"
+  ],
+  "level_commands": {
+    "LevelAlchemist01.on-select-1": [
+      {
+        "command": "open-page https://store.steampowered.com/app/972300/Age_of_Fear_The_Quest_for_Immortality_Expansion/",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelAlchemist01.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelPirates01.on-select-1": [
+      {
+        "command": "open-page https://store.steampowered.com/app/1087340/Age_of_Fear_Pirates_Expansion/",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelPirates01.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level00.on-win": [
+      {
+        "command": "goto Level01a",
+        "condition": null
+      }
+    ],
+    "Level00.on-lose": [
+      {
+        "command": "goto Level01a",
+        "condition": null
+      }
+    ],
+    "Level01a.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit knight Edward true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Brave",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Loyal",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-conversation-portrait humancampaign-edward.png",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward NobilityPatentItem true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level01b",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level01a.on-select-2": [
+      {
+        "command": "give-unit knight Edward true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Brave",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Loyal",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-conversation-portrait humancampaign-edward.png",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward NobilityPatentItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward RingOfProtectionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 210",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level09a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level13",
+        "condition": null
+      },
+      {
+        "command": "give-gold 2000",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level01b.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500 true",
+        "condition": null
+      },
+      {
+        "command": "goto Level02",
+        "condition": null
+      }
+    ],
+    "Level02.on-exit": [
+      {
+        "command": "goto Level03b",
+        "condition": null
+      }
+    ],
+    "Level03b.on-exit": [
+      {
+        "command": "goto Level04",
+        "condition": null
+      }
+    ],
+    "Level04.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,10",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,10",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level04.on-win": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level05",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level04.on-lose": [
+      {
+        "command": "goto LevelSecret01",
+        "condition": null
+      }
+    ],
+    "Level04.on-battle-task-1": [
+      {
+        "command": "give-item LifePotionItem",
+        "condition": null
+      }
+    ],
+    "Level05.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level06",
+        "condition": null
+      }
+    ],
+    "Level06.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,10",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,10",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level06.on-win": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto Level07",
+        "condition": null
+      }
+    ],
+    "Level06.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level06.on-battle-task-1": [
+      {
+        "command": "give-gold 200",
+        "condition": null
+      }
+    ],
+    "Level06.on-battle-task-2": [
+      {
+        "command": "give-item RingOfProtectionItem",
+        "condition": null
+      }
+    ],
+    "Level07.on-exit": [
+      {
+        "command": "remove-unit-attribute Edward Slayer",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward Slayer,Ogres",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward OgreHeadItem",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement OgreHeadAchievement",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level08a",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level08a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward RingOfStrengthItem",
+        "condition": null
+      },
+      {
+        "command": "goto Level08b",
+        "condition": null
+      }
+    ],
+    "Level08b.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level09a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level13",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level09.on-exit": [
+      {
+        "command": "goto Level09a",
+        "condition": null
+      }
+    ],
+    "Level09a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level09b",
+        "condition": null
+      }
+    ],
+    "Level09b.on-exit": [
+      {
+        "command": "goto Level10",
+        "condition": null
+      }
+    ],
+    "Level10.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,16",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,16",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level10.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "goto Level11",
+        "condition": null
+      }
+    ],
+    "Level10.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level10.on-battle-task-1": [
+      {
+        "command": "give-item QualityArmorItem",
+        "condition": null
+      }
+    ],
+    "Level10.on-battle-task-2": [
+      {
+        "command": "give-gold 200",
+        "condition": null
+      }
+    ],
+    "Level11.on-exit": [
+      {
+        "command": "unlock-achievement WolfsProblemAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-unit footman Jacob",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob Loyal",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Jacob 278",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level12.on-exit": [
+      {
+        "command": "goto Level13",
+        "condition": null
+      }
+    ],
+    "Level13.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto Level14",
+        "condition": null
+      }
+    ],
+    "Level14.on-exit": [
+      {
+        "command": "goto Level15",
+        "condition": null
+      }
+    ],
+    "Level15.on-exit": [
+      {
+        "command": "goto Level16",
+        "condition": null
+      }
+    ],
+    "Level16.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      }
+    ],
+    "Level16.on-win": [
+      {
+        "command": "remove-units [+New]Sir_Navon false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto Level17b",
+        "condition": null
+      }
+    ],
+    "Level16.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level16.on-battle-task-1": [
+      {
+        "command": "give-item HeroismPotionItem",
+        "condition": null
+      }
+    ],
+    "Level16.on-battle-task-2": [
+      {
+        "command": "give-item ImprovedLifePotionItem",
+        "condition": null
+      }
+    ],
+    "Level16.on-battle-task-3": [
+      {
+        "command": "give-gold 200",
+        "condition": null
+      }
+    ],
+    "Level17b.on-exit": [
+      {
+        "command": "unlock-level Level17c",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level17c.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level19a",
+        "condition": null
+      },
+      {
+        "command": "change-unit-name Edward Sir_Edward",
+        "condition": null
+      },
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelHumanPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation HXX_Base_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level18.on-exit": [
+      {
+        "command": "goto Level19a",
+        "condition": null
+      }
+    ],
+    "Level19a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level19b",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level22b",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level19b.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level19c",
+        "condition": null
+      }
+    ],
+    "Level19c.on-exit": [
+      {
+        "command": "goto Level20",
+        "condition": null
+      }
+    ],
+    "Level20.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,H05_Edward_turn,4",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,H05_SirEdward_turn,4",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level20.on-win": [
+      {
+        "command": "enable-unit-rename monk true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto Level21",
+        "condition": null
+      }
+    ],
+    "Level20.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level20.on-battle-task-1": [
+      {
+        "command": "give-item AntiMagicShieldItem",
+        "condition": null
+      }
+    ],
+    "Level20.on-battle-task-2": [
+      {
+        "command": "give-item RingOfScholarItem",
+        "condition": null
+      }
+    ],
+    "Level21.on-exit": [
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level22a.on-exit": [
+      {
+        "command": "goto Level22b",
+        "condition": null
+      }
+    ],
+    "Level22b.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level26a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level23",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level23.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level23b",
+        "condition": null
+      }
+    ],
+    "Level23b.on-exit": [
+      {
+        "command": "goto Level24",
+        "condition": null
+      }
+    ],
+    "Level24.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level24.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto Level25",
+        "condition": null
+      }
+    ],
+    "Level24.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level24.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "Level24.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "Level25.on-exit": [
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level26a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "lock-level Level23",
+        "condition": null
+      },
+      {
+        "command": "goto Level26",
+        "condition": null
+      }
+    ],
+    "Level26.on-exit": [
+      {
+        "command": "goto Level27",
+        "condition": null
+      }
+    ],
+    "Level27.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level27.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto Level28",
+        "condition": null
+      }
+    ],
+    "Level27.on-lose": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto Level28",
+        "condition": null
+      }
+    ],
+    "Level27.on-battle-task-1": [
+      {
+        "command": "give-gold 250",
+        "condition": null
+      }
+    ],
+    "Level27.on-battle-task-2": [
+      {
+        "command": "give-gold 250",
+        "condition": null
+      }
+    ],
+    "Level27.on-battle-task-3": [
+      {
+        "command": "give-gold 250",
+        "condition": null
+      }
+    ],
+    "Level27.on-battle-task-4": [
+      {
+        "command": "give-gold 250",
+        "condition": null
+      }
+    ],
+    "Level28.on-exit": [
+      {
+        "command": "goto Level28a",
+        "condition": null
+      }
+    ],
+    "Level28a.on-win": [
+      {
+        "command": "unlock-level Level29a",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level28a.on-lose": [
+      {
+        "command": "unlock-level Level29a",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level29a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto Level29b",
+        "condition": null
+      }
+    ],
+    "Level29b.on-exit": [
+      {
+        "command": "give-unit-attribute Sir_Edward HolyPendantItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward Survivor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Sir_Edward 200",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1250",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level31",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level34",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level30.on-exit": [
+      {
+        "command": "goto Level31",
+        "condition": null
+      }
+    ],
+    "Level31.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level31b",
+        "condition": null
+      }
+    ],
+    "Level31b.on-exit": [
+      {
+        "command": "goto Level32",
+        "condition": null
+      }
+    ],
+    "Level32.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,16",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,16",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level32.on-win": [
+      {
+        "command": "remove-units [+New]Sir_Navon false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto Level33",
+        "condition": null
+      }
+    ],
+    "Level32.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level32.on-battle-task-1": [
+      {
+        "command": "give-item BerserkerArmorItem",
+        "condition": null
+      }
+    ],
+    "Level32.on-battle-task-2": [
+      {
+        "command": "give-item BerserkerHelmetItem",
+        "condition": null
+      }
+    ],
+    "Level32.on-battle-task-3": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "Level33.on-select-1": [
+      {
+        "command": "give-item CursedSwordItem",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level33.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level34.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward CarrotItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit mage Marcos",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos Intelligent",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos Focused",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos MagicTorcItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos StudyBookItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos FireWandItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ChainLightingSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Marcos 210",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level36b",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level35.on-exit": [
+      {
+        "command": "goto Level36b",
+        "condition": null
+      }
+    ],
+    "Level36b.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level36c",
+        "condition": null
+      }
+    ],
+    "Level36c.on-exit": [
+      {
+        "command": "goto Level36d",
+        "condition": null
+      }
+    ],
+    "Level36d.on-exit": [
+      {
+        "command": "goto Level37",
+        "condition": null
+      }
+    ],
+    "Level37.on-init": [
+      {
+        "command": "give-unit-attribute * ConversationOnControl,H09_PlayerUnit_control",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level37.on-win": [
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto Level38",
+        "condition": null
+      }
+    ],
+    "Level37.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level37.on-battle-task-1": [
+      {
+        "command": "give-item RubyItem",
+        "condition": null
+      }
+    ],
+    "Level37.on-battle-task-2": [
+      {
+        "command": "give-item LifePotionItem 2",
+        "condition": null
+      }
+    ],
+    "Level38.on-exit": [
+      {
+        "command": "give-gold 1500",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level40",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level44a",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level39.on-exit": [
+      {
+        "command": "goto Level40",
+        "condition": null
+      }
+    ],
+    "Level40.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level40b",
+        "condition": null
+      }
+    ],
+    "Level40b.on-exit": [
+      {
+        "command": "goto Level41",
+        "condition": null
+      }
+    ],
+    "Level41.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level41.on-win": [
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto Level42",
+        "condition": null
+      }
+    ],
+    "Level41.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level41.on-battle-task-1": [
+      {
+        "command": "give-item DiamondItem",
+        "condition": null
+      }
+    ],
+    "Level41.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "Level42.on-exit": [
+      {
+        "command": "give-gold 750",
+        "condition": null
+      },
+      {
+        "command": "play-conversation HXX_FreeUnits_note",
+        "condition": null
+      },
+      {
+        "command": "goto Level43",
+        "condition": null
+      }
+    ],
+    "Level43.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level44a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level44b",
+        "condition": null
+      }
+    ],
+    "Level44b.on-exit": [
+      {
+        "command": "unlock-level Level45a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelStonehenge01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDwarvenFortress01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation HXX_Allies_talk",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelStonehenge01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenFortress01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level45a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level45b",
+        "condition": null
+      }
+    ],
+    "Level45b.on-exit": [
+      {
+        "command": "give-gold 1250",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level47",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level46.on-exit": [
+      {
+        "command": "goto Level47",
+        "condition": null
+      }
+    ],
+    "Level47.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level47b",
+        "condition": null
+      }
+    ],
+    "Level47b.on-init": [
+      {
+        "command": "play-conversation H11_Battle_prepare",
+        "condition": null
+      }
+    ],
+    "Level47b.on-exit": [
+      {
+        "command": "goto Level48",
+        "condition": null
+      }
+    ],
+    "Level48.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level48.on-win": [
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto Level49",
+        "condition": null
+      }
+    ],
+    "Level48.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level48.on-battle-task-1": [
+      {
+        "command": "give-item EarringsOfViperItem",
+        "condition": null
+      }
+    ],
+    "Level48.on-battle-task-2": [
+      {
+        "command": "give-item HammerOfLightingItem",
+        "condition": null
+      }
+    ],
+    "Level48.on-battle-task-3": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "Level49.on-exit": [
+      {
+        "command": "goto Level50",
+        "condition": null
+      }
+    ],
+    "Level50.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level50.on-win": [
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto Level51",
+        "condition": null
+      }
+    ],
+    "Level50.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level50.on-battle-task-1": [
+      {
+        "command": "give-item InvulnerabilityPotionItem",
+        "condition": null
+      }
+    ],
+    "Level50.on-battle-task-2": [
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      }
+    ],
+    "Level51.on-exit": [
+      {
+        "command": "upgrade-unit [+Hero]Marcos archmage",
+        "condition": null
+      },
+      {
+        "command": "give-gold 750",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level53",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level52.on-exit": [
+      {
+        "command": "goto Level53",
+        "condition": null
+      }
+    ],
+    "Level53.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelStonehenge01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelDwarvenFortress01",
+        "condition": null
+      },
+      {
+        "command": "goto Level53b",
+        "condition": null
+      }
+    ],
+    "Level53b.on-exit": [
+      {
+        "command": "goto Level54",
+        "condition": null
+      }
+    ],
+    "Level54.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,28",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,28",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level54.on-win": [
+      {
+        "command": "give-unit-attribute Dwarves Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto Level55",
+        "condition": null
+      }
+    ],
+    "Level54.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level54.on-battle-task-1": [
+      {
+        "command": "give-item MagicImmunityPotionItem",
+        "condition": null
+      }
+    ],
+    "Level54.on-battle-task-2": [
+      {
+        "command": "give-item SphereOfMagicItem",
+        "condition": null
+      }
+    ],
+    "Level54.on-battle-task-3": [
+      {
+        "command": "give-item MagicRegenerationPotionItem 2",
+        "condition": null
+      }
+    ],
+    "Level55.on-exit": [
+      {
+        "command": "upgrade-unit [+Hero]Sir_Edward paladin",
+        "condition": null
+      },
+      {
+        "command": "set-val demon-city-available no",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-conversation-portrait humancampaign-edward.png",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-night-conversation-portrait humancampaign-edward-night.png",
+        "condition": null
+      },
+      {
+        "command": "give-elite paladin Sir_Lucan",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level57",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level56.on-exit": [
+      {
+        "command": "goto Level57",
+        "condition": null
+      }
+    ],
+    "Level57.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "Level57.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto Level57a",
+        "condition": null
+      }
+    ],
+    "Level57a.on-win": [
+      {
+        "command": "goto Level57b",
+        "condition": null
+      }
+    ],
+    "Level57a.on-lose": [
+      {
+        "command": "goto Level57b",
+        "condition": null
+      }
+    ],
+    "Level57b.on-exit": [
+      {
+        "command": "goto Level58",
+        "condition": null
+      }
+    ],
+    "Level58.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level58.on-win": [
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto Level59",
+        "condition": null
+      }
+    ],
+    "Level58.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level58.on-battle-task-1": [
+      {
+        "command": "give-item DivineCrossItem",
+        "condition": null
+      }
+    ],
+    "Level59.on-exit": [
+      {
+        "command": "remove-unit-permanent-wounds *",
+        "condition": null
+      },
+      {
+        "command": "goto Level59b",
+        "condition": null
+      }
+    ],
+    "Level59b.on-exit": [
+      {
+        "command": "goto Level60",
+        "condition": null
+      }
+    ],
+    "Level60.on-init": [
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage",
+        "condition": null
+      }
+    ],
+    "Level60.on-win": [
+      {
+        "command": "goto Level61",
+        "condition": null
+      }
+    ],
+    "Level60.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "Level60.on-battle-task-1": [
+      {
+        "command": "noop",
+        "condition": null
+      }
+    ],
+    "Level61.on-exit": [
+      {
+        "command": "goto Level62",
+        "condition": null
+      }
+    ],
+    "Level62.on-exit": [
+      {
+        "command": "unlock-achievement SaviorOfTheKingdomAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto Level63a",
+        "condition": null
+      }
+    ],
+    "Level63a.on-exit": [
+      {
+        "command": "goto Level63b",
+        "condition": null
+      }
+    ],
+    "Level63b.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecret01.on-exit": [
+      {
+        "command": "give-gold -10000000",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "upgrade-unit [+Hero]Edward blackknight",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-conversation-portrait humancampaign-edward-blackknight.png",
+        "condition": null
+      },
+      {
+        "command": "set-val edward-night-conversation-portrait humancampaign-edward-blackknight-night.png",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BlackKnightAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecret02",
+        "condition": null
+      }
+    ],
+    "LevelSecret02.on-win": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "unlock-level Level05",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecret02.on-lose": [
+      {
+        "command": "give-unit marine Dan",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Tom",
+        "condition": null
+      },
+      {
+        "command": "give-unit marine Les",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecret03",
+        "condition": null
+      }
+    ],
+    "LevelSecret03.on-win": [
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecret04",
+        "condition": null
+      }
+    ],
+    "LevelSecret03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSecret03.on-battle-task-1": [
+      {
+        "command": "noop",
+        "condition": null
+      }
+    ],
+    "LevelSecret04.on-exit": [
+      {
+        "command": "unlock-level Level05",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "trigger_conditions": {
+    "Level04.on-battle-task-1": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "Level06.on-battle-task-1": "(${battle-enemy-type-ogre-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "Level06.on-battle-task-2": "(${battle-enemy-type-treasurechest-count}=='0')",
+    "Level10.on-battle-task-1": "(${battle-enemy-race-Wolves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "Level10.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level16.on-battle-task-1": "(${battle-enemy-type-knightevil-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "Level16.on-battle-task-2": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-enemy-race-Orcs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "Level16.on-battle-task-3": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level20.on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "Level20.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level24.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level24.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level27.on-battle-task-1": "(${battle-enemy-race-Shamans-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+    "Level27.on-battle-task-2": "(${battle-enemy-race-Trolls-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+    "Level27.on-battle-task-3": "(${battle-enemy-race-Orcs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+    "Level27.on-battle-task-4": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_18)",
+    "Level32.on-battle-task-1": "(${battle-enemy-race-Knights-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "Level32.on-battle-task-2": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "Level32.on-battle-task-3": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level37.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level37.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level41.on-battle-task-1": "(${battle-enemy-race-Shamans-count}=='0')AND(${battle-turn-number}LESS_EQUAL_20)",
+    "Level41.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level48.on-battle-task-1": "(${battle-enemy-race-Skeletons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level48.on-battle-task-2": "(${battle-enemy-type-banshee-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level48.on-battle-task-3": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level50.on-battle-task-1": "(${battle-unit-Indulf-dead}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "Level50.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_18)",
+    "Level54.on-battle-task-1": "(${battle-enemy-race-Vampires-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level54.on-battle-task-2": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "Level54.on-battle-task-3": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_20)",
+    "Level58.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "Level60.on-battle-task-1": "(${battle-enemy-type-undeadking-count}=='0')",
+    "LevelSecret03.on-battle-task-1": "(${battle-over}=='true')"
+  },
+  "shared_base_calls": {
+    "LevelHumanPlayerBase01.on-init": [
+      "set-val player-base-level 1",
+      "play-conversation HXX_Base_Marcos_enter"
+    ],
+    "LevelHumanPlayerBase02.on-init": [
+      "set-val player-base-level 2",
+      "play-conversation HXX_Base_Marcos_enter"
+    ],
+    "LevelHumanPlayerBase02.on-select-5": [
+      "set-val receive-blessing-available no",
+      "give-unit-attribute [-Undead][-Demon][-Elemental][-MagicImmunity]* Blessed",
+      "play-conversation HXX_ReceiveBlessing_gain true",
+      "goto *"
+    ],
+    "LevelHumanPlayerBase02.on-day": [
+      "set-val receive-blessing-available",
+      "play-conversation HXX_LandTax_gold true",
+      "give-gold 200 true"
+    ],
+    "LevelHumanPlayerBase03.on-init": [
+      "set-val player-base-level 3",
+      "play-conversation HXX_Base_Marcos_enter"
+    ],
+    "LevelHumanPlayerBase03.on-select-5": [
+      "set-val receive-blessing-available no",
+      "give-unit-attribute [-Undead][-Demon][-Elemental][-MagicImmunity]* Blessed",
+      "play-conversation HXX_ReceiveBlessing_gain true",
+      "goto *"
+    ],
+    "LevelHumanPlayerBase03.on-day": [
+      "set-val receive-blessing-available",
+      "play-conversation HXX_LandTax_gold true",
+      "give-gold 200 true"
+    ]
+  },
+  "limits": [
+    "Full source coverage does not include script-generated English or whole-game coverage.",
+    "Source-only Level04 treasure task remains unverified (RES-006).",
+    "Review dialogue exists with uppercase P; ask-for-review calls preserved, explicit group reference unresolved.",
+    "Silverhill differs from Silverhall in original epilogue; Oldriver/Frozen Land spellings retained.",
+    "Blessing script excludes Undead/Demon/Elemental/MagicImmunity despite broad original wording.",
+    "Runtime choices, resource precedence, board triggers and layout not tested."
+  ]
+}

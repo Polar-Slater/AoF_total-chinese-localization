@@ -1,0 +1,506 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelSorodonRatmenWaterSupply01a": 22,
+    "LevelSorodonRatmenWaterSupply01b": 1,
+    "LevelSorodonRatmenWaterSupply01c": 2,
+    "LevelSorodonRatmenWaterSupply01d": 11,
+    "LevelSorodonRatmenRestaurantRaid01a": 34,
+    "LevelSorodonRatmenRestaurantRaid01b": 17,
+    "LevelSorodonRatmenRestaurantRaid01c": 2,
+    "LevelSorodonRatmenRestaurantRaid01d": 11
+  },
+  "dialogue_counts": {
+    "R07_ElementalWater_damage": 6,
+    "R07_ElementalWater_death": 4,
+    "R08_DwarfDeathSeeker_damage": 4,
+    "R08_DwarfDeathSeeker_death": 4,
+    "R08_DwarfWarrior_damage": 8,
+    "RXX_Indulf_damage": 6,
+    "RXX_Indulf_impatient": 10,
+    "RXX_Indulf_story": 14,
+    "RXX_Lexa_damage": 10,
+    "RXX_RatmenBase_SewerDefense": 2
+  },
+  "existing_dialogue_groups_rechecked": [
+    "RXX_Indulf_damage",
+    "RXX_Lexa_damage"
+  ],
+  "commands": {
+    "LevelSorodonRatmenWaterSupply01a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmenWaterSupply01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01b.on-exit": [
+      {
+        "command": "goto LevelSorodonRatmenWaterSupply01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01c.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01c.on-win": [
+      {
+        "command": "goto LevelSorodonRatmenWaterSupply01d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01c.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01c.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01c.on-battle-task-2": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenWaterSupply01d.on-exit": [
+      {
+        "command": "lock-level LevelRatmenPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelRatmenPlayerBase02",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelRatmenPlayerBase03",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSorodonRatmenSewerDefense01a",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_RatmenBase_SewerDefense",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmenRestaurantRaid01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01b.on-exit": [
+      {
+        "command": "goto LevelSorodonRatmenRestaurantRaid01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01c.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,12",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01c.on-win": [
+      {
+        "command": "goto LevelSorodonRatmenRestaurantRaid01d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01c.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01c.on-battle-task-1": [
+      {
+        "command": "give-items-direct ImprovedLifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01c.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfProtectionItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmenRestaurantRaid01d.on-exit": [
+      {
+        "command": "unlock-level LevelSorodonRatmenDairyRaid01a",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_Indulf_story",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelSorodonRatmenWaterSupply01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmenWaterSupply01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmenWaterSupply01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,16",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmenWaterSupply01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Diamond: Kill all Fire Elementals before turn eight",
+      "condition": "(${battle-enemy-type-elementalfire-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01d.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level LevelRatmenPlayerBase01",
+          "condition": null
+        },
+        {
+          "command": "lock-level LevelRatmenPlayerBase02",
+          "condition": null
+        },
+        {
+          "command": "lock-level LevelRatmenPlayerBase03",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSorodonRatmenSewerDefense01a",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_RatmenBase_SewerDefense",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmenRestaurantRaid01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmenRestaurantRaid01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,12",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmenRestaurantRaid01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Essence of Life: Eliminate Dwarf Warriors before turn six",
+      "condition": "(${battle-enemy-type-dwarfwarrior-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Protection: Kill the Dwarf Engineer before turn four",
+      "condition": "(${battle-enemy-type-dwarfflamethrower-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfProtectionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01d.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelSorodonRatmenDairyRaid01a",
+          "condition": null
+        },
+        {
+          "command": "give-gold 500",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_Indulf_story",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelSorodonRatmenWaterSupply01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenWaterSupply01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Diamond: Kill all Fire Elementals before turn eight",
+      "condition": "(${battle-enemy-type-elementalfire-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Essence of Life: Eliminate Dwarf Warriors before turn six",
+      "condition": "(${battle-enemy-type-dwarfwarrior-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmenRestaurantRaid01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Protection: Kill the Dwarf Engineer before turn four",
+      "condition": "(${battle-enemy-type-dwarfflamethrower-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfProtectionItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "excluded_internal_fields": {
+    "LevelSorodonRatmenWaterSupply01c.text": "Indulf + Lexa VS Elementals at underground lake",
+    "LevelSorodonRatmenRestaurantRaid01c.text": "Indulf + Lexa VS Dwarves in restaurant/kitchen"
+  },
+  "images": [],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "R07_Underground_Lake.brd": {
+      "R07_ElementalWater_damage": 1,
+      "R07_ElementalWater_death": 1
+    },
+    "R08_Kitchen_Raid.brd": {
+      "R08_DwarfWarrior_damage": 1,
+      "R08_DwarfDeathSeeker_death": 1,
+      "R08_DwarfDeathSeeker_damage": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "RXX_Indulf_damage": [
+      "LevelSorodonRatmenWaterSupply01c.on-init",
+      "LevelSorodonRatmenRestaurantRaid01c.on-init"
+    ],
+    "RXX_Lexa_damage": [
+      "LevelSorodonRatmenWaterSupply01c.on-init",
+      "LevelSorodonRatmenRestaurantRaid01c.on-init"
+    ],
+    "RXX_Indulf_impatient": [
+      "LevelSorodonRatmenWaterSupply01c.on-init",
+      "LevelSorodonRatmenRestaurantRaid01c.on-init"
+    ],
+    "RXX_RatmenBase_SewerDefense": [
+      "LevelSorodonRatmenWaterSupply01d.on-exit"
+    ],
+    "RXX_Indulf_story": [
+      "LevelSorodonRatmenRestaurantRaid01d.on-exit"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {
+    "LevelSorodonRatmenSewerDefense01a": [
+      "LevelSorodonRatmenWaterSupply01d.on-exit"
+    ],
+    "LevelSorodonRatmenDairyRaid01a": [
+      "LevelSorodonRatmenRestaurantRaid01d.on-exit"
+    ]
+  },
+  "dynamic_failure_exits": {
+    "LevelSorodonRatmenWaterSupply01c.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelSorodonRatmenRestaurantRaid01c.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "new_content_entries": 152,
+  "translated_main_campaign_entries": 1150,
+  "source_main_campaign_entries": 3710,
+  "separate_expansion_level_entries": 616,
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "Base defense and dairy raid are unlocked follow-ups, not translated in this batch.",
+    "Water mission has a conditional 500-gold task, not an unconditional result-page payment.",
+    "Static conditions and serialized dialogue names do not establish runtime triggers, rewards or layout."
+  ]
+}

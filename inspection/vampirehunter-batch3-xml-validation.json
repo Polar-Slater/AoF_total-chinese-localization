@@ -1,0 +1,650 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 298,
+  "new_level_entries": 176,
+  "new_dialogue_entries": 122,
+  "existing_reaction_entries_in_checked_groups": 18,
+  "level_counts": {
+    "LevelYazgut01": 14,
+    "LevelYazgut02": 30,
+    "LevelYazgut03": 8,
+    "LevelYazgutSwampMonsters01": 2,
+    "LevelYazgutSwampMonsters02": 24,
+    "LevelYazgutSwampMonsters03": 11,
+    "LevelYazgutSwampMonsters04": 1,
+    "LevelYazgutOrcsFort01": 14,
+    "LevelYazgutOrcsFort02": 26,
+    "LevelYazgutOrcsFort03": 20,
+    "LevelYazgutOrcsFort04": 15,
+    "LevelYazgutOrcsFort05": 10,
+    "LevelDefeatYazgut": 1
+  },
+  "dialogue_counts": {
+    "V08_Angela_battle": 8,
+    "V08_Orc_death": 6,
+    "V08_Wight_turn": 4,
+    "V09_Nazell_damage": 6,
+    "V09_SwampBeast_damage": 8,
+    "V09_SwampBeast_death": 6,
+    "V10_Angela_damage": 10,
+    "V10_GoblinWolfRider_damage": 4,
+    "V10_Warg_death": 6,
+    "V10_Wolf_damage": 2,
+    "V10_Wolf_death": 8,
+    "V10_Yazgut_death": 10,
+    "VXX_Angela_damage": 4,
+    "VXX_Angela_impatient": 6,
+    "VXX_Clue_gain": 2,
+    "VXX_Franky_damage": 4,
+    "VXX_IronGolem_damage": 4,
+    "VXX_Nazell_damage": 4,
+    "VXX_NextClue_info": 10,
+    "VXX_OrcsFort_GolemPiece_info": 28
+  },
+  "text_free_levels": [],
+  "triggers": {
+    "LevelYazgut01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 2",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgut02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,V08_Angela_battle,3",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgut03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Swamp Mace: All Greenskins are dead before turn twelve",
+      "condition": "(${battle-team-Greenskins-unit-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item SwampMaceItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Undead Bane: All Undead are destroyed before turn twelve",
+      "condition": "(${battle-team-Undead-unit-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item UndeadBaneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelYazgutSwampMonsters01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelBlacksmithGilrock01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutSwampMonsters02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelYazgutSwampMonsters03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters03.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,V09_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters03.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 80",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutSwampMonsters04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters03.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatYazgut",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Sprite Stones: All Swamp Beasts are dead before turn ten",
+      "condition": "(${battle-enemy-type-swampbeast-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item SpriteStonesItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters04.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelYazgutOrcsFort01",
+          "condition": null
+        },
+        {
+          "command": "ask-for-review",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutOrcsFort02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V10_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutOrcsFort03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatYazgut",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "100 gp: Kill all Greenskins before Iron Golems are defeated",
+      "condition": "(${battle-team-Iron_Killer-unit-count}!='0')AND(${battle-team-Greenskins-unit-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 100",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "100 gp: Destroy Iron Golems before Greenskins are defeated",
+      "condition": "(${battle-team-Iron_Killer-unit-count}=='0')AND(${battle-team-Greenskins-unit-count}!='0')",
+      "commands": [
+        {
+          "command": "give-gold 100",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Get out of here!",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 9",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_NextClue_info",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Stay and investigate.",
+      "description": "Inspect the fallen Golem.=BR=(Battle will commence.)",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 9",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutOrcsFort04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort04.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort04.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutOrcsFort05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort04.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatYazgut",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Gold Bar: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "play-conversation VXX_OrcsFort_GolemPiece_info",
+          "condition": "${vampirehunter-campaign-quest-grogan-state}=='1'"
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-GolemPiece-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDefeatYazgut.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-achievement BattleLostAchievement",
+          "condition": null
+        },
+        {
+          "command": "end-game",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelYazgutOrcsFort03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Get out of here!",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 9",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_NextClue_info",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Stay and investigate.",
+      "description": "Inspect the fallen Golem.=BR=(Battle will commence.)",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 9",
+          "condition": null
+        },
+        {
+          "command": "goto LevelYazgutOrcsFort04",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelYazgut02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Swamp Mace: All Greenskins are dead before turn twelve",
+      "condition": "(${battle-team-Greenskins-unit-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item SwampMaceItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgut02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Undead Bane: All Undead are destroyed before turn twelve",
+      "condition": "(${battle-team-Undead-unit-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item UndeadBaneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutSwampMonsters03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Sprite Stones: All Swamp Beasts are dead before turn ten",
+      "condition": "(${battle-enemy-type-swampbeast-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item SpriteStonesItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "100 gp: Kill all Greenskins before Iron Golems are defeated",
+      "condition": "(${battle-team-Iron_Killer-unit-count}!='0')AND(${battle-team-Greenskins-unit-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 100",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "100 gp: Destroy Iron Golems before Greenskins are defeated",
+      "condition": "(${battle-team-Iron_Killer-unit-count}=='0')AND(${battle-team-Greenskins-unit-count}!='0')",
+      "commands": [
+        {
+          "command": "give-gold 100",
+          "condition": null
+        }
+      ]
+    },
+    "LevelYazgutOrcsFort04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Gold Bar: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem GoldBarItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {},
+  "board_dialogue_name_occurrences": {
+    "V08_Disturbed_Graves.brd": {
+      "V08_Wight_turn": 1,
+      "V08_Orc_death": 3
+    },
+    "V09_Swamp_Monsters.brd": {
+      "V09_SwampBeast_death": 2,
+      "V09_SwampBeast_damage": 5
+    },
+    "V10_Orc_Fort_I.brd": {
+      "V10_Yazgut_death": 1,
+      "VXX_IronGolem_damage": 2,
+      "V10_Warg_death": 2
+    },
+    "V10_Orc_Fort_II.brd": {
+      "V10_Wolf_death": 3,
+      "V10_Warg_death": 1,
+      "V10_Wolf_damage": 1,
+      "V10_GoblinWolfRider_damage": 2
+    }
+  },
+  "explicit_dialogue_references": {
+    "VXX_Angela_damage": [
+      "LevelYazgut02.on-init",
+      "LevelYazgutSwampMonsters03.on-init",
+      "LevelYazgutOrcsFort04.on-init"
+    ],
+    "VXX_Nazell_damage": [
+      "LevelYazgut02.on-init",
+      "LevelYazgutOrcsFort02.on-init",
+      "LevelYazgutOrcsFort04.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelYazgut02.on-init",
+      "LevelYazgutSwampMonsters03.on-init",
+      "LevelYazgutOrcsFort02.on-init",
+      "LevelYazgutOrcsFort04.on-init"
+    ],
+    "V08_Angela_battle": [
+      "LevelYazgut02.on-init"
+    ],
+    "V09_Nazell_damage": [
+      "LevelYazgutSwampMonsters03.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelYazgutSwampMonsters03.on-init",
+      "LevelYazgutOrcsFort02.on-init",
+      "LevelYazgutOrcsFort04.on-init"
+    ],
+    "V10_Angela_damage": [
+      "LevelYazgutOrcsFort02.on-init"
+    ],
+    "VXX_NextClue_info": [
+      "LevelYazgutOrcsFort03.on-select-1"
+    ],
+    "VXX_OrcsFort_GolemPiece_info": [
+      "LevelYazgutOrcsFort05.on-exit"
+    ],
+    "VXX_Clue_gain": [
+      "LevelYazgutOrcsFort05.on-exit"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {
+    "LevelBlacksmithGilrock01": [
+      "LevelYazgut03.on-exit"
+    ]
+  },
+  "dynamic_exits": {
+    "LevelYazgut02.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "images": [
+    "LevelYazgutSwampMonsters02.conversations.7",
+    "LevelYazgutOrcsFort03.conversations.0"
+  ],
+  "flags": [
+    "V10_Angela_damage.conversations.1.ignore-dead",
+    "V10_Angela_damage.conversations.3.ignore-dead",
+    "V10_Yazgut_death.conversations.1.ignore-dead",
+    "V10_Yazgut_death.conversations.2.ignore-dead",
+    "V10_Yazgut_death.conversations.3.ignore-dead",
+    "V10_Yazgut_death.conversations.4.ignore-dead"
+  ],
+  "excluded_internal_fields": [
+    "LevelYazgut02.text",
+    "LevelYazgutSwampMonsters03.text",
+    "LevelYazgutOrcsFort02.text",
+    "LevelYazgutOrcsFort04.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "The newly unlocked blacksmith storyline remains outside this batch.",
+    "Both fort choices complete the Yazgut quest; only the investigation path sets the GolemPiece clue.",
+    "The review command is preserved; it does not diagnose the historical review-dialogue warning.",
+    "Static checks do not establish runtime battle outcomes, task timing or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

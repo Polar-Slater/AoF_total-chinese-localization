@@ -1,0 +1,1126 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 329,
+  "new_level_entries": 57,
+  "new_dialogue_entries": 272,
+  "existing_reaction_entries_in_checked_groups": 18,
+  "level_counts": {
+    "LevelGraveRobbers01": 16,
+    "LevelGraveRobbers02": 17,
+    "LevelGraveRobbers03": 1,
+    "LevelBrassShieldInn01": 2,
+    "LevelBrassShieldInn01b": 14,
+    "LevelBrassShieldInnFirePistol": 5,
+    "LevelBrassShieldInn02": 0,
+    "LevelBalbus01": 2
+  },
+  "dialogue_counts": {
+    "V05_CornishTreasure_death": 2,
+    "V05_Goblin_death": 6,
+    "V05_Orc_damage": 6,
+    "V05_Orc_death": 6,
+    "VXX_Angela_damage": 4,
+    "VXX_Angela_impatient": 6,
+    "VXX_Franky_damage": 4,
+    "VXX_Nazell_damage": 4,
+    "VXX_Nazell_elementals": 40,
+    "VXX_TavernShop_enter": 26,
+    "VXX_Tavern_Balbus_capture_select": 11,
+    "VXX_Tavern_Balbus_info": 14,
+    "VXX_Tavern_Balbus_warning": 26,
+    "VXX_Tavern_FifthCrimeLord_info": 10,
+    "VXX_Tavern_FirePistol_fail": 2,
+    "VXX_Tavern_FirePistol_gain": 6,
+    "VXX_Tavern_FirePistol_select": 1,
+    "VXX_Tavern_ForestTreasure_info": 20,
+    "VXX_Tavern_Graverobbers_info": 18,
+    "VXX_Tavern_Grogan_info": 20,
+    "VXX_Tavern_Indulf_info": 16,
+    "VXX_Tavern_IronFive_info": 12,
+    "VXX_Tavern_Yazgut_info": 12,
+    "VXX_Tavern_enter": 12,
+    "VXX_Tavern_round": 2,
+    "VXX_Tavern_round_gain": 4
+  },
+  "text_free_levels": [
+    "LevelBrassShieldInn02"
+  ],
+  "triggers": {
+    "LevelGraveRobbers01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGraveRobbers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGraveRobbers02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,20",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGraveRobbers02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 40",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGraveRobbers03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGraveRobbers02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGraveRobbers02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ring of Scholar: All Goblins are killed before turn eight",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item RingOfScholarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGraveRobbers03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-graverobbers-state 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Nazell_elementals",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelBrassShieldInn01b",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_enter",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_Balbus_warning",
+          "condition": "(${vampirehunter-campaign-quest-balbus-state}=='1')AND(${vampirehunter-campaign-quest-yazgut-state}=='9')AND(${vampirehunter-campaign-quest-grogan-state}=='9')"
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-balbus-state 2",
+          "condition": "(${vampirehunter-campaign-quest-balbus-state}=='1')AND(${vampirehunter-campaign-quest-yazgut-state}=='9')AND(${vampirehunter-campaign-quest-grogan-state}=='9')"
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-day": {
+      "type": "on-day",
+      "executions-limit": "1",
+      "condition": "(${vampirehunter-campaign-quest-balbus-state}=='2')AND(${random}%11==0)",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Balbus_capture_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's be on our way.",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Nazell_elementals",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Trade with the Tavernmaster.",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelBrassShieldInn02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Ask about trophy pistol.",
+      "condition": "${item-FirePistolItem-count}=='0'",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "firepistolitem.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-4": {
+      "type": "on-select-4",
+      "text": "Buy everyone a round! (100 gp)",
+      "condition": "${gold}GREATER_EQUAL_100",
+      "icon-attribute": "drunkard.png",
+      "commands": [
+        {
+          "command": "give-gold -100",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-forest-treasure-counter (parseInt(${vampirehunter-campaign-quest-forest-treasure-counter})||0)+1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_ForestTreasure_info",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='3')"
+        },
+        {
+          "command": "unlock-level LevelForestTreasure01",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='3')"
+        },
+        {
+          "command": "play-conversation VXX_Tavern_round_gain",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='5')"
+        },
+        {
+          "command": "give-item RubyItem",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='5')"
+        },
+        {
+          "command": "play-conversation VXX_Tavern_round_gain",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='13')"
+        },
+        {
+          "command": "give-item DiamondItem",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='13')"
+        },
+        {
+          "command": "play-conversation VXX_Tavern_round true",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}!='3')AND(${vampirehunter-campaign-quest-forest-treasure-counter}!='5')AND(${vampirehunter-campaign-quest-forest-treasure-counter}!='13')"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-10": {
+      "type": "on-select-10",
+      "executions-limit": "1",
+      "text": "Ask about grave-robbing.",
+      "condition": "${vampirehunter-campaign-quest-graverobbers-state}=='1'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Graverobbers_info",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-graverobbers-state 9",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-11": {
+      "type": "on-select-11",
+      "executions-limit": "1",
+      "text": "Ask about the Iron Five.",
+      "condition": "${vampirehunter-campaign-quest-graverobbers-state}=='9'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_IronFive_info true",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-grogan-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-balbus-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-lexa-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 1",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-12": {
+      "type": "on-select-12",
+      "executions-limit": "1",
+      "text": "Ask about Yazgut's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-yazgut-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Yazgut_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelYazgut01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-13": {
+      "type": "on-select-13",
+      "executions-limit": "1",
+      "text": "Ask about Grogan's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-grogan-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Grogan_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelGrogan01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelGroganTavernRogues01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-14": {
+      "type": "on-select-14",
+      "executions-limit": "1",
+      "text": "Ask about Balbus's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-balbus-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Balbus_info true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-15": {
+      "type": "on-select-15",
+      "executions-limit": "1",
+      "text": "Ask about Indulf's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-indulf-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Indulf_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastleCasino01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-16": {
+      "type": "on-select-16",
+      "executions-limit": "1",
+      "text": "Ask about the fifth crime lord's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-lexa-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FifthCrimeLord_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelLexa01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-1": {
+      "type": "on-select-1",
+      "text": "Offer 200 gp",
+      "condition": "${gold}GREATER_EQUAL_200",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_fail true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-2": {
+      "type": "on-select-2",
+      "text": "Offer 500 gp",
+      "condition": "${gold}GREATER_EQUAL_500",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_fail true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-3": {
+      "type": "on-select-3",
+      "text": "Offer 1000 gp",
+      "condition": "${gold}GREATER_EQUAL_1000",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -1000 true",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_gain true",
+          "condition": null
+        },
+        {
+          "command": "give-item FirePistolItem",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-4": {
+      "type": "on-select-4",
+      "text": "Offer 2000 gp",
+      "condition": "${gold}GREATER_EQUAL_2000",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -2000 true",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_gain true",
+          "condition": null
+        },
+        {
+          "command": "give-item FirePistolItem",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-5": {
+      "type": "on-select-5",
+      "text": "Maybe next time",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn02.on-init": {
+      "type": "on-init",
+      "executions-limit": "1",
+      "commands": [
+        {
+          "command": "play-conversation VXX_TavernShop_enter",
+          "condition": "${hero-Angela-type}!=''"
+        },
+        {
+          "command": "give-item LifePotionItem 2",
+          "condition": "${hero-Angela-type}!=''"
+        }
+      ]
+    },
+    "LevelBrassShieldInn02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus01.on-select-1": {
+      "type": "on-select-1",
+      "text": "(Your sleeping party is captured by a Cyclops gang!)",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Debug: skip",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelBrassShieldInn01b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's be on our way.",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Nazell_elementals",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Trade with the Tavernmaster.",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelBrassShieldInn02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Ask about trophy pistol.",
+      "condition": "${item-FirePistolItem-count}=='0'",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "firepistolitem.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-4": {
+      "type": "on-select-4",
+      "text": "Buy everyone a round! (100 gp)",
+      "condition": "${gold}GREATER_EQUAL_100",
+      "icon-attribute": "drunkard.png",
+      "commands": [
+        {
+          "command": "give-gold -100",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-forest-treasure-counter (parseInt(${vampirehunter-campaign-quest-forest-treasure-counter})||0)+1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_ForestTreasure_info",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='3')"
+        },
+        {
+          "command": "unlock-level LevelForestTreasure01",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='3')"
+        },
+        {
+          "command": "play-conversation VXX_Tavern_round_gain",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='5')"
+        },
+        {
+          "command": "give-item RubyItem",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='5')"
+        },
+        {
+          "command": "play-conversation VXX_Tavern_round_gain",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='13')"
+        },
+        {
+          "command": "give-item DiamondItem",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}=='13')"
+        },
+        {
+          "command": "play-conversation VXX_Tavern_round true",
+          "condition": "(${vampirehunter-campaign-quest-forest-treasure-counter}!='3')AND(${vampirehunter-campaign-quest-forest-treasure-counter}!='5')AND(${vampirehunter-campaign-quest-forest-treasure-counter}!='13')"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-10": {
+      "type": "on-select-10",
+      "executions-limit": "1",
+      "text": "Ask about grave-robbing.",
+      "condition": "${vampirehunter-campaign-quest-graverobbers-state}=='1'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Graverobbers_info",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-graverobbers-state 9",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-11": {
+      "type": "on-select-11",
+      "executions-limit": "1",
+      "text": "Ask about the Iron Five.",
+      "condition": "${vampirehunter-campaign-quest-graverobbers-state}=='9'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_IronFive_info true",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-yazgut-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-grogan-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-balbus-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-lexa-state 1",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-indulf-state 1",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-12": {
+      "type": "on-select-12",
+      "executions-limit": "1",
+      "text": "Ask about Yazgut's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-yazgut-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Yazgut_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelYazgut01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-13": {
+      "type": "on-select-13",
+      "executions-limit": "1",
+      "text": "Ask about Grogan's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-grogan-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Grogan_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelGrogan01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelGroganTavernRogues01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-14": {
+      "type": "on-select-14",
+      "executions-limit": "1",
+      "text": "Ask about Balbus's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-balbus-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Balbus_info true",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-15": {
+      "type": "on-select-15",
+      "executions-limit": "1",
+      "text": "Ask about Indulf's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-indulf-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_Indulf_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDarkCastleCasino01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInn01b.on-select-16": {
+      "type": "on-select-16",
+      "executions-limit": "1",
+      "text": "Ask about the fifth crime lord's whereabouts.",
+      "condition": "(${vampirehunter-campaign-quest-lexa-state}=='1')AND(${hero-Angela-type}!='')",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FifthCrimeLord_info true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelLexa01",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-1": {
+      "type": "on-select-1",
+      "text": "Offer 200 gp",
+      "condition": "${gold}GREATER_EQUAL_200",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_fail true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-2": {
+      "type": "on-select-2",
+      "text": "Offer 500 gp",
+      "condition": "${gold}GREATER_EQUAL_500",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_fail true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-3": {
+      "type": "on-select-3",
+      "text": "Offer 1000 gp",
+      "condition": "${gold}GREATER_EQUAL_1000",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -1000 true",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_gain true",
+          "condition": null
+        },
+        {
+          "command": "give-item FirePistolItem",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-4": {
+      "type": "on-select-4",
+      "text": "Offer 2000 gp",
+      "condition": "${gold}GREATER_EQUAL_2000",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -2000 true",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Tavern_FirePistol_gain true",
+          "condition": null
+        },
+        {
+          "command": "give-item FirePistolItem",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBrassShieldInnFirePistol.on-select-5": {
+      "type": "on-select-5",
+      "text": "Maybe next time",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelBrassShieldInn01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus01.on-select-1": {
+      "type": "on-select-1",
+      "text": "(Your sleeping party is captured by a Cyclops gang!)",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Debug: skip",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelGraveRobbers02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ring of Scholar: All Goblins are killed before turn eight",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item RingOfScholarItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {
+    "VXX_Tavern_Balbus_capture_select.0": {
+      "type": "on-select-1",
+      "level": "LevelBalbus01"
+    },
+    "VXX_Tavern_Balbus_capture_select.1": {
+      "type": "on-select-2",
+      "level": "LevelBalbus01"
+    },
+    "VXX_Tavern_FirePistol_select.0": {
+      "type": "on-select-1",
+      "level": "LevelBrassShieldInnFirePistol"
+    },
+    "VXX_Tavern_FirePistol_select.1": {
+      "type": "on-select-2",
+      "level": "LevelBrassShieldInnFirePistol"
+    },
+    "VXX_Tavern_FirePistol_select.2": {
+      "type": "on-select-3",
+      "level": "LevelBrassShieldInnFirePistol"
+    },
+    "VXX_Tavern_FirePistol_select.3": {
+      "type": "on-select-4",
+      "level": "LevelBrassShieldInnFirePistol"
+    },
+    "VXX_Tavern_FirePistol_select.4": {
+      "type": "on-select-5",
+      "level": "LevelBrassShieldInnFirePistol"
+    }
+  },
+  "board_dialogue_name_occurrences": {
+    "V05_Grave_Diggers.brd": {
+      "V05_Goblin_death": 2,
+      "V05_Orc_damage": 1,
+      "V05_CornishTreasure_death": 1,
+      "V05_Orc_death": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "VXX_Angela_damage": [
+      "LevelGraveRobbers02.on-init"
+    ],
+    "VXX_Nazell_damage": [
+      "LevelGraveRobbers02.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelGraveRobbers02.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelGraveRobbers02.on-init"
+    ],
+    "VXX_Nazell_elementals": [
+      "LevelGraveRobbers03.on-exit",
+      "LevelBrassShieldInn01b.on-select-1"
+    ],
+    "VXX_Tavern_enter": [
+      "LevelBrassShieldInn01b.on-init"
+    ],
+    "VXX_Tavern_Balbus_warning": [
+      "LevelBrassShieldInn01b.on-init"
+    ],
+    "VXX_Tavern_Balbus_capture_select": [
+      "LevelBrassShieldInn01b.on-day"
+    ],
+    "VXX_Tavern_FirePistol_select": [
+      "LevelBrassShieldInn01b.on-select-3"
+    ],
+    "VXX_Tavern_ForestTreasure_info": [
+      "LevelBrassShieldInn01b.on-select-4"
+    ],
+    "VXX_Tavern_round_gain": [
+      "LevelBrassShieldInn01b.on-select-4",
+      "LevelBrassShieldInn01b.on-select-4"
+    ],
+    "VXX_Tavern_round": [
+      "LevelBrassShieldInn01b.on-select-4"
+    ],
+    "VXX_Tavern_Graverobbers_info": [
+      "LevelBrassShieldInn01b.on-select-10"
+    ],
+    "VXX_Tavern_IronFive_info": [
+      "LevelBrassShieldInn01b.on-select-11"
+    ],
+    "VXX_Tavern_Yazgut_info": [
+      "LevelBrassShieldInn01b.on-select-12"
+    ],
+    "VXX_Tavern_Grogan_info": [
+      "LevelBrassShieldInn01b.on-select-13"
+    ],
+    "VXX_Tavern_Balbus_info": [
+      "LevelBrassShieldInn01b.on-select-14"
+    ],
+    "VXX_Tavern_Indulf_info": [
+      "LevelBrassShieldInn01b.on-select-15"
+    ],
+    "VXX_Tavern_FifthCrimeLord_info": [
+      "LevelBrassShieldInn01b.on-select-16"
+    ],
+    "VXX_Tavern_FirePistol_fail": [
+      "LevelBrassShieldInnFirePistol.on-select-1",
+      "LevelBrassShieldInnFirePistol.on-select-2"
+    ],
+    "VXX_Tavern_FirePistol_gain": [
+      "LevelBrassShieldInnFirePistol.on-select-3",
+      "LevelBrassShieldInnFirePistol.on-select-4"
+    ],
+    "VXX_TavernShop_enter": [
+      "LevelBrassShieldInn02.on-init"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {
+    "LevelForestTreasure01": [
+      "LevelBrassShieldInn01b.on-select-4"
+    ],
+    "LevelYazgut01": [
+      "LevelBrassShieldInn01b.on-select-12"
+    ],
+    "LevelGrogan01": [
+      "LevelBrassShieldInn01b.on-select-13"
+    ],
+    "LevelGroganTavernRogues01": [
+      "LevelBrassShieldInn01b.on-select-13"
+    ],
+    "LevelDarkCastleCasino01": [
+      "LevelBrassShieldInn01b.on-select-15"
+    ],
+    "LevelLexa01": [
+      "LevelBrassShieldInn01b.on-select-16"
+    ],
+    "LevelBalbus02": [
+      "LevelBalbus01.on-select-1",
+      "LevelBalbus01.on-select-2"
+    ]
+  },
+  "dynamic_exits": {
+    "LevelGraveRobbers02.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "images": [
+    "VXX_Tavern_Balbus_capture_select.conversations.0",
+    "VXX_Tavern_Balbus_capture_select.conversations.6",
+    "VXX_Tavern_FirePistol_select.conversations.0"
+  ],
+  "flags": [
+    "V05_CornishTreasure_death.conversations.0.ignore-focus"
+  ],
+  "excluded_internal_fields": [
+    "LevelGraveRobbers02.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "Full tavern hub is translated; later boss and forest-treasure stories remain outside this batch.",
+    "The two Balbus choices both lead to LevelBalbus02; the second is debug-only.",
+    "Static command checks do not establish random encounters, runtime behavior or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

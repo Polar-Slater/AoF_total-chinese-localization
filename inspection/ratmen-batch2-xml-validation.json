@@ -1,0 +1,3616 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelSorodon01": 2,
+    "LevelSorodon01a": 12,
+    "LevelSorodon02": 9,
+    "LevelSorodonTownHall01a": 6,
+    "LevelSorodonTownHall01b": 36,
+    "LevelSorodonTownHall01c": 17,
+    "LevelSorodonBazaar01": 0,
+    "LevelSorodonTavern01a": 12,
+    "LevelSorodonTavernShop01": 0,
+    "LevelSorodonTavernBrawl01a": 36,
+    "LevelSorodonTavernBrawl01b": 20,
+    "LevelSorodonTavernBrawl01c": 26,
+    "LevelSorodonSewers01": 5,
+    "LevelSorodonSewersBattle": 7,
+    "LevelSorodonSewers02": 5,
+    "LevelSorodonSewers03a": 5,
+    "LevelSorodonSewers03b": 4,
+    "LevelSorodonSewers04a": 4,
+    "LevelSorodonSewers04b": 5,
+    "LevelSorodonSewers04c": 5,
+    "LevelSorodonSewers05a": 3,
+    "LevelSorodonSewers05b": 5,
+    "LevelSorodonSewers05c": 3,
+    "LevelSorodonSewers05d": 4,
+    "LevelSorodonSewers05e": 6,
+    "LevelSorodonSewers06a": 4,
+    "LevelSorodonSewers06b": 3,
+    "LevelSorodonSewers06c": 3,
+    "LevelSorodonSewers06d": 4,
+    "LevelSorodonSewers06e": 4,
+    "LevelSorodonSewers06f": 3,
+    "LevelSorodonSewers07a": 3,
+    "LevelSorodonSewers07b": 3,
+    "LevelSorodonRatmen01a": 15,
+    "LevelSorodonSewersRatmen01b": 12,
+    "LevelSorodonSewersRatmen01c": 45,
+    "LevelSorodonSewersRatmen02": 69,
+    "LevelSorodonSewersRatmen03": 19
+  },
+  "dialogue_counts": {
+    "R03_Footman_damage": 4,
+    "R03_Footman_death": 4,
+    "R04_Necromancer_activation": 2,
+    "R04_Orc_activation": 2,
+    "R04_RoyalGuard_activation": 2,
+    "R05_Cyclops_damage": 6,
+    "R05_Cyclops_death": 4,
+    "R05_DwarfWarrior_activation": 4,
+    "R05_Mage_activation": 2,
+    "R06_Lexa_turn": 8,
+    "R06_RatGuardian_damage": 4,
+    "RXX_Indulf_damage": 6,
+    "RXX_Lexa_damage": 10,
+    "RXX_RatmenBase_unlocked": 2,
+    "RXX_SorodonBazaar_intro": 18,
+    "RXX_SorodonSewersBattle_select": 1,
+    "RXX_SorodonSewers_intro": 12,
+    "RXX_SorodonTavernDrunkardEntry": 24,
+    "RXX_SorodonTavernRound1": 24,
+    "RXX_SorodonTavernRound3": 24,
+    "RXX_SorodonTavernRound5": 22,
+    "RXX_SorodonTavernRound8": 30,
+    "RXX_SorodonTavernRoundAny": 2,
+    "RXX_SorodonTavernRumours": 52
+  },
+  "commands": {
+    "LevelSorodon01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSorodon02",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodon01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodon01a.on-win": [
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodon01a.on-lose": [
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodon02.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSorodon02.on-select-2": [
+      {
+        "command": "goto LevelSorodonTownHall01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodon02.on-select-3": [
+      {
+        "command": "goto LevelSorodonBazaar01",
+        "condition": null
+      }
+    ],
+    "LevelSorodon02.on-select-4": [
+      {
+        "command": "goto LevelSorodonTavern01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodon02.on-select-5": [
+      {
+        "command": "goto LevelSorodonSewers01",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTownHall01a.on-select-1": [
+      {
+        "command": "goto LevelSorodonTownHall01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTownHall01a.on-select-2": [
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTownHall01b.on-exit": [
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonTownHall01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTownHall01c.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTownHall01c.on-lose": [
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTownHall01c.on-battle-task-1": [
+      {
+        "command": "give-items-direct HeroismPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBazaar01.on-init": [
+      {
+        "command": "play-conversation RXX_SorodonBazaar_intro",
+        "condition": null
+      }
+    ],
+    "LevelSorodonBazaar01.on-exit": [
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-1": [
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-2": [
+      {
+        "command": "play-conversation RXX_SorodonTavernDrunkardEntry",
+        "condition": null
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-3": [
+      {
+        "command": "goto LevelSorodonTavernBrawl01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-4": [
+      {
+        "command": "goto LevelSorodonTavernShop01",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-5": [
+      {
+        "command": "play-conversation RXX_SorodonTavernRumours true",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sewers-unlocked yes",
+        "condition": null
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-6": [
+      {
+        "command": "give-gold -100",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmen-campaign-sorodon-tavern-rounds-counter (parseInt(${ratmen-campaign-sorodon-tavern-rounds-counter})||0)+1",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRound1 true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='1')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRoundAny true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='2')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRound3 true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='3')"
+      },
+      {
+        "command": "give-items-direct AntidotePotionItem AntidotePotionItem AntidotePotionItem",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='3')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRoundAny true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='4')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRound5 true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='5')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRoundAny true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='6')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRoundAny true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='7')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRound8 true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='8')"
+      },
+      {
+        "command": "play-conversation RXX_SorodonTavernRoundAny true",
+        "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}GREATER_THAN_8)"
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-7": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameCards_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavern01a.on-select-8": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameDice_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernShop01.on-exit": [
+      {
+        "command": "goto LevelSorodonTavern01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernBrawl01a.on-exit": [
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonTavernBrawl01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernBrawl01b.on-win": [
+      {
+        "command": "goto LevelSorodonTavernBrawl01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernBrawl01b.on-lose": [
+      {
+        "command": "goto LevelSorodonTavernBrawl01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernBrawl01b.on-battle-task-1": [
+      {
+        "command": "give-items-direct BeltOfStrengthItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernBrawl01b.on-battle-task-2": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelSorodonTavernBrawl01c.on-exit": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem ImprovedLifePotionItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-tavern-trade yes",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonTavern01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers01.on-init": [
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 7",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewers_intro",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers01.on-select-1": [
+      {
+        "command": "goto LevelSorodon02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers01.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers01.on-select-20": [
+      {
+        "command": "goto LevelSorodonRatmen01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersBattle.on-select-1": [
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-ai-sewer-team-size ${random}%3",
+        "condition": null
+      },
+      {
+        "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0**** 3 * * ${return-level-name} LevelDefeat false",
+        "condition": "${ratmencampaign-ai-sewer-team-size}=='0'"
+      },
+      {
+        "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 4 * * ${return-level-name} LevelDefeat false",
+        "condition": "${ratmencampaign-ai-sewer-team-size}=='1'"
+      },
+      {
+        "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 5 * * ${return-level-name} LevelDefeat false",
+        "condition": "${ratmencampaign-ai-sewer-team-size}=='2'"
+      },
+      {
+        "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** * * * ${return-level-name} LevelDefeat false",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersBattle.on-select-2": [
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 2",
+        "condition": null
+      },
+      {
+        "command": "remove-items AntidotePotionItem 1",
+        "condition": null
+      },
+      {
+        "command": "noop-final",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersBattle.on-select-3": [
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 2",
+        "condition": null
+      },
+      {
+        "command": "remove-items AdvancedAntidotePotionItem 1",
+        "condition": null
+      },
+      {
+        "command": "noop-final",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersBattle.on-select-4": [
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter",
+        "condition": null
+      },
+      {
+        "command": "noop-final",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers02.on-init": [
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers02.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers01",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers02.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers03a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers02.on-select-3": [
+      {
+        "command": "goto LevelSorodonSewers03b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers03a.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers03a.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers03a.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers04a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers03a.on-select-3": [
+      {
+        "command": "goto LevelSorodonSewers04b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers03b.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers03b.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers03b.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers04c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04a.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers04a.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers03a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04a.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers05a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04b.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers04b.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers03a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04b.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers05b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04b.on-select-3": [
+      {
+        "command": "goto LevelSorodonSewers05c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04c.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers04c.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers03b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04c.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers05d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers04c.on-select-3": [
+      {
+        "command": "goto LevelSorodonSewers05e",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05a.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers05a.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers04a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05b.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers05b.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers04b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05b.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers06a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05b.on-select-3": [
+      {
+        "command": "goto LevelSorodonSewers06b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05c.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers05c.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers04b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05d.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers05d.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers04c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05d.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers06c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05e.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers05e.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers04c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05e.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers06d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05e.on-select-3": [
+      {
+        "command": "goto LevelSorodonSewers06e",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers05e.on-select-4": [
+      {
+        "command": "goto LevelSorodonSewers06f",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06a.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers06a.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers05b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06a.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers07a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06b.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers06b.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers05b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06c.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers06c.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers05d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06d.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers06d.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers05e",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06d.on-select-2": [
+      {
+        "command": "goto LevelSorodonSewers07b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06e.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers06e.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers05e",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06e.on-select-2": [
+      {
+        "command": "goto LevelSorodonRatmen01a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers06f.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers06f.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers05e",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers07a.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers07a.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers06a",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewers07b.on-init": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_SorodonSewersBattle_select true",
+        "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+      }
+    ],
+    "LevelSorodonSewers07b.on-select-1": [
+      {
+        "command": "goto LevelSorodonSewers06d",
+        "condition": null
+      }
+    ],
+    "LevelSorodonRatmen01a.on-exit": [
+      {
+        "command": "set-val ratmencampaign-sewers-unlocked",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonSewersRatmen01b",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersRatmen01b.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,R06_Lexa_turn,4",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersRatmen01b.on-win": [
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonSewersRatmen01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersRatmen01b.on-lose": [
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonSewersRatmen01c",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersRatmen01c.on-exit": [
+      {
+        "command": "goto LevelSorodonSewersRatmen02",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersRatmen02.on-exit": [
+      {
+        "command": "change-gui-style ratmen",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonSewersRatmen03",
+        "condition": null
+      }
+    ],
+    "LevelSorodonSewersRatmen03.on-exit": [
+      {
+        "command": "unlock-level LevelSorodonRatmenWaterSupply01a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSorodonRatmenRestaurantRaid01a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSorodonRatmenHarpyNest01a",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSorodonBurglary01a",
+        "condition": null
+      },
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelRatmenPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_RatmenBase_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelSorodon01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSorodon02",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodon01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon01a.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon01a.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Exit city",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Visit town hall",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTownHall01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Visit bazaar",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBazaar01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Visit tavern",
+      "icon-attribute": "drunkard.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavern01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-5": {
+      "type": "on-select-5",
+      "text": "Explore sewers",
+      "condition": "${ratmencampaign-sewers-unlocked}=='yes'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "sewers.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Punch back the mean dwarf!",
+      "description": "There will be a fight!",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTownHall01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Leave the angry mob alone",
+      "description": "Return to Sorodon main.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonTownHall01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Potion of Heroism: Eliminate Death Seeker before turn four",
+      "condition": "(${battle-enemy-type-dwarfdeathseeker-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct HeroismPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBazaar01.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation RXX_SorodonBazaar_intro",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonBazaar01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's be on our way",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Talk to the drunkard",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation RXX_SorodonTavernDrunkardEntry",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-3": {
+      "type": "on-select-3",
+      "text": "Talk to the barkeeper",
+      "condition": "${ratmencampaign-sorodon-tavern-trade}!='yes'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavernBrawl01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-4": {
+      "type": "on-select-4",
+      "text": "Trade with the barkeeper",
+      "condition": "${ratmencampaign-sorodon-tavern-trade}=='yes'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavernShop01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-5": {
+      "type": "on-select-5",
+      "text": "Listen to rumours.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation RXX_SorodonTavernRumours true",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sewers-unlocked yes",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-6": {
+      "type": "on-select-6",
+      "text": "Buy everyone a round! (100 gp)",
+      "condition": "${gold}GREATER_EQUAL_100",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -100",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-sorodon-tavern-rounds-counter (parseInt(${ratmen-campaign-sorodon-tavern-rounds-counter})||0)+1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound1 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='1')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='2')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound3 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='3')"
+        },
+        {
+          "command": "give-items-direct AntidotePotionItem AntidotePotionItem AntidotePotionItem",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='3')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='4')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound5 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='5')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='6')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='7')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound8 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='8')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}GREATER_THAN_8)"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-7": {
+      "type": "on-select-7",
+      "text": "Play cards",
+      "description": "Do you fancy a little game of cards?",
+      "icon-menu": "gamblecards.png",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCards_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-8": {
+      "type": "on-select-8",
+      "text": "Play dice",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernShop01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavern01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonTavernBrawl01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavernBrawl01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavernBrawl01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Belt of Giant's Strength: Eliminate Warrior Cyclops before turn six",
+      "condition": "(${battle-enemy-type-cyclopswar-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct BeltOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Gold Bar: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem ImprovedLifePotionItem",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-tavern-trade yes",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonTavern01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 7",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewers_intro",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's go back to city.",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Explore sewers.",
+      "icon-menu": "sewers.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Skip Sewers.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmen01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-1": {
+      "type": "on-select-1",
+      "text": "Defend yourself!",
+      "description": "Your party will fight.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-ai-sewer-team-size ${random}%3",
+          "condition": null
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0**** 3 * * ${return-level-name} LevelDefeat false",
+          "condition": "${ratmencampaign-ai-sewer-team-size}=='0'"
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 4 * * ${return-level-name} LevelDefeat false",
+          "condition": "${ratmencampaign-ai-sewer-team-size}=='1'"
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 5 * * ${return-level-name} LevelDefeat false",
+          "condition": "${ratmencampaign-ai-sewer-team-size}=='2'"
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** * * * ${return-level-name} LevelDefeat false",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-2": {
+      "type": "on-select-2",
+      "text": "Throw Antidote at the slimes!",
+      "description": "Slimes will withdraw.",
+      "condition": "(${item-AntidotePotionItem-count}!='0')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "antidotepotionitem.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 2",
+          "condition": null
+        },
+        {
+          "command": "remove-items AntidotePotionItem 1",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-3": {
+      "type": "on-select-3",
+      "text": "Throw Advanced Antidote at the slimes!",
+      "description": "Slimes will withdraw.",
+      "condition": "(${item-AdvancedAntidotePotionItem-count}!='0')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "advancedantidotepotionitem.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 2",
+          "condition": null
+        },
+        {
+          "command": "remove-items AdvancedAntidotePotionItem 1",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-4": {
+      "type": "on-select-4",
+      "text": "Debug: Skip battle",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back to the sewers entry.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go left.",
+      "icon-menu": "go-left.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Continue forward.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go to the lower level.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers03b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Keep going forward.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04a.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers04a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage ahead.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Continue forward.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Turn right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go left.",
+      "icon-menu": "go-left.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05a.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers05a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go to the upper level.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go to the lower level.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers05c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05d.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers05d.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05d.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage ahead.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage ahead.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-3": {
+      "type": "on-select-3",
+      "text": "Turn left.",
+      "icon-menu": "go-left.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-4": {
+      "type": "on-select-4",
+      "text": "Turn right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06f",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06a.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers06a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers07a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers06b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers06c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06d.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers06d.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06d.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers07b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06e.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers06e.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06e.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmen01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06f.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers06f.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers07a.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers07a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers07b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter (parseInt(${ratmencampaign-sorodon-sewers-slimes-battle-counter})||0)+1+(${random}%3)",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonSewersBattle_select true",
+          "condition": "${ratmencampaign-sorodon-sewers-slimes-battle-counter}GREATER_EQUAL_10"
+        }
+      ]
+    },
+    "LevelSorodonSewers07b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonRatmen01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sewers-unlocked",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonSewersRatmen01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersRatmen01b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,R06_Lexa_turn,4",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersRatmen01b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 250",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonSewersRatmen01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersRatmen01b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 250",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonSewersRatmen01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersRatmen01c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewersRatmen02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersRatmen02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "change-gui-style ratmen",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonSewersRatmen03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersRatmen03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelSorodonRatmenWaterSupply01a",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSorodonRatmenRestaurantRaid01a",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSorodonRatmenHarpyNest01a",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSorodonBurglary01a",
+          "condition": null
+        },
+        {
+          "command": "set-val player-base-level 1",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelRatmenPlayerBase01",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_RatmenBase_unlocked",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelSorodon02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Exit city",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Visit town hall",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTownHall01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Visit bazaar",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonBazaar01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Visit tavern",
+      "icon-attribute": "drunkard.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavern01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodon02.on-select-5": {
+      "type": "on-select-5",
+      "text": "Explore sewers",
+      "condition": "${ratmencampaign-sewers-unlocked}=='yes'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "sewers.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Punch back the mean dwarf!",
+      "description": "There will be a fight!",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTownHall01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTownHall01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Leave the angry mob alone",
+      "description": "Return to Sorodon main.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's be on our way",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Talk to the drunkard",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation RXX_SorodonTavernDrunkardEntry",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-3": {
+      "type": "on-select-3",
+      "text": "Talk to the barkeeper",
+      "condition": "${ratmencampaign-sorodon-tavern-trade}!='yes'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavernBrawl01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-4": {
+      "type": "on-select-4",
+      "text": "Trade with the barkeeper",
+      "condition": "${ratmencampaign-sorodon-tavern-trade}=='yes'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "shop.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonTavernShop01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-5": {
+      "type": "on-select-5",
+      "text": "Listen to rumours.",
+      "executions-limit": "1",
+      "hidden-when-disabled": "true",
+      "icon-menu": "talk.png",
+      "commands": [
+        {
+          "command": "play-conversation RXX_SorodonTavernRumours true",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-sewers-unlocked yes",
+          "condition": null
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-6": {
+      "type": "on-select-6",
+      "text": "Buy everyone a round! (100 gp)",
+      "condition": "${gold}GREATER_EQUAL_100",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -100",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-sorodon-tavern-rounds-counter (parseInt(${ratmen-campaign-sorodon-tavern-rounds-counter})||0)+1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound1 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='1')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='2')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound3 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='3')"
+        },
+        {
+          "command": "give-items-direct AntidotePotionItem AntidotePotionItem AntidotePotionItem",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='3')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='4')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound5 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='5')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='6')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='7')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRound8 true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}=='8')"
+        },
+        {
+          "command": "play-conversation RXX_SorodonTavernRoundAny true",
+          "condition": "(${ratmen-campaign-sorodon-tavern-rounds-counter}GREATER_THAN_8)"
+        },
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-7": {
+      "type": "on-select-7",
+      "text": "Play cards",
+      "description": "Do you fancy a little game of cards?",
+      "icon-menu": "gamblecards.png",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCards_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavern01a.on-select-8": {
+      "type": "on-select-8",
+      "text": "Play dice",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's go back to city.",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodon02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Explore sewers.",
+      "icon-menu": "sewers.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers01.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Skip Sewers.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmen01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-1": {
+      "type": "on-select-1",
+      "text": "Defend yourself!",
+      "description": "Your party will fight.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmencampaign-ai-sewer-team-size ${random}%3",
+          "condition": null
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0**** 3 * * ${return-level-name} LevelDefeat false",
+          "condition": "${ratmencampaign-ai-sewer-team-size}=='0'"
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 4 * * ${return-level-name} LevelDefeat false",
+          "condition": "${ratmencampaign-ai-sewer-team-size}=='1'"
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 5 * * ${return-level-name} LevelDefeat false",
+          "condition": "${ratmencampaign-ai-sewer-team-size}=='2'"
+        },
+        {
+          "command": "goto-random-battle sewer ratmencampaign-ai-slimes 0*** * * * ${return-level-name} LevelDefeat false",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-2": {
+      "type": "on-select-2",
+      "text": "Throw Antidote at the slimes!",
+      "description": "Slimes will withdraw.",
+      "condition": "(${item-AntidotePotionItem-count}!='0')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "antidotepotionitem.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 2",
+          "condition": null
+        },
+        {
+          "command": "remove-items AntidotePotionItem 1",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-3": {
+      "type": "on-select-3",
+      "text": "Throw Advanced Antidote at the slimes!",
+      "description": "Slimes will withdraw.",
+      "condition": "(${item-AdvancedAntidotePotionItem-count}!='0')",
+      "hidden-when-disabled": "true",
+      "icon-attribute": "advancedantidotepotionitem.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter 2",
+          "condition": null
+        },
+        {
+          "command": "remove-items AdvancedAntidotePotionItem 1",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewersBattle.on-select-4": {
+      "type": "on-select-4",
+      "text": "Debug: Skip battle",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "set-val ratmencampaign-sorodon-sewers-slimes-battle-counter",
+          "condition": null
+        },
+        {
+          "command": "noop-final",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back to the sewers entry.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go left.",
+      "icon-menu": "go-left.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Continue forward.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03a.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go to the lower level.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers03b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Keep going forward.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage ahead.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Continue forward.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Turn right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go left.",
+      "icon-menu": "go-left.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers04c.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go to the upper level.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05b.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go to the lower level.",
+      "icon-menu": "go-stairs.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05d.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05d.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage ahead.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage ahead.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-3": {
+      "type": "on-select-3",
+      "text": "Turn left.",
+      "icon-menu": "go-left.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers05e.on-select-4": {
+      "type": "on-select-4",
+      "text": "Turn right.",
+      "icon-menu": "go-right.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06f",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers07a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06c.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06d.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06d.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers07b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06e.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06e.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the passage.",
+      "icon-menu": "go-forward.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonRatmen01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers06f.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers05e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers07a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonSewers07b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back.",
+      "icon-menu": "go-back.png",
+      "commands": [
+        {
+          "command": "goto LevelSorodonSewers06d",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelSorodonTownHall01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Potion of Heroism: Eliminate Death Seeker before turn four",
+      "condition": "(${battle-enemy-type-dwarfdeathseeker-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct HeroismPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Belt of Giant's Strength: Eliminate Warrior Cyclops before turn six",
+      "condition": "(${battle-enemy-type-cyclopswar-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct BeltOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSorodonTavernBrawl01b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Gold Bar: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "excluded_internal_fields": {
+    "LevelSorodon01a.text": "Intro battle",
+    "LevelSorodonTownHall01c.text": "Indulf + Lexa VS angry Dwarves at Town Hall. lots of Neutral Passive bystanders around (which can be activated to fight)",
+    "LevelSorodonTavernBrawl01b.text": "Indulf + Lexa VS Bandits at Tavern",
+    "LevelSorodonSewersRatmen01b.text": "Indulf + Lexa vs. Ratmen."
+  },
+  "images": [
+    "RXX_SorodonSewersBattle_select.conversations.0",
+    "RXX_SorodonTavernRumours.conversations.12",
+    "RXX_SorodonTavernRumours.conversations.17"
+  ],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "R03_Sorodon_Sewers_intro.brd": {
+      "R03_Footman_damage": 2,
+      "R03_Footman_death": 3
+    },
+    "R04_Angry_Mob.brd": {
+      "R04_Necromancer_activation": 1,
+      "R04_Orc_activation": 1,
+      "R04_RoyalGuard_activation": 1
+    },
+    "R05_Tavern_Brawl.brd": {
+      "R05_Cyclops_damage": 2,
+      "R05_Mage_activation": 1,
+      "R05_Cyclops_death": 1,
+      "R05_DwarfWarrior_activation": 1
+    },
+    "R06_Sewers_Rats.brd": {
+      "R06_RatGuardian_damage": 2
+    }
+  },
+  "explicit_dialogue_references": {
+    "RXX_SorodonBazaar_intro": [
+      "LevelSorodonBazaar01.on-init"
+    ],
+    "RXX_SorodonTavernDrunkardEntry": [
+      "LevelSorodonTavern01a.on-select-2"
+    ],
+    "RXX_SorodonTavernRumours": [
+      "LevelSorodonTavern01a.on-select-5"
+    ],
+    "RXX_SorodonTavernRound1": [
+      "LevelSorodonTavern01a.on-select-6"
+    ],
+    "RXX_SorodonTavernRoundAny": [
+      "LevelSorodonTavern01a.on-select-6",
+      "LevelSorodonTavern01a.on-select-6",
+      "LevelSorodonTavern01a.on-select-6",
+      "LevelSorodonTavern01a.on-select-6",
+      "LevelSorodonTavern01a.on-select-6"
+    ],
+    "RXX_SorodonTavernRound3": [
+      "LevelSorodonTavern01a.on-select-6"
+    ],
+    "RXX_SorodonTavernRound5": [
+      "LevelSorodonTavern01a.on-select-6"
+    ],
+    "RXX_SorodonTavernRound8": [
+      "LevelSorodonTavern01a.on-select-6"
+    ],
+    "SXX_GameCards_init_select": [
+      "LevelSorodonTavern01a.on-select-7"
+    ],
+    "SXX_GameDice_init_select": [
+      "LevelSorodonTavern01a.on-select-8"
+    ],
+    "RXX_SorodonSewers_intro": [
+      "LevelSorodonSewers01.on-init"
+    ],
+    "RXX_SorodonSewersBattle_select": [
+      "LevelSorodonSewers02.on-init",
+      "LevelSorodonSewers03a.on-init",
+      "LevelSorodonSewers03b.on-init",
+      "LevelSorodonSewers04a.on-init",
+      "LevelSorodonSewers04b.on-init",
+      "LevelSorodonSewers04c.on-init",
+      "LevelSorodonSewers05a.on-init",
+      "LevelSorodonSewers05b.on-init",
+      "LevelSorodonSewers05c.on-init",
+      "LevelSorodonSewers05d.on-init",
+      "LevelSorodonSewers05e.on-init",
+      "LevelSorodonSewers06a.on-init",
+      "LevelSorodonSewers06b.on-init",
+      "LevelSorodonSewers06c.on-init",
+      "LevelSorodonSewers06d.on-init",
+      "LevelSorodonSewers06e.on-init",
+      "LevelSorodonSewers06f.on-init",
+      "LevelSorodonSewers07a.on-init",
+      "LevelSorodonSewers07b.on-init"
+    ],
+    "RXX_Indulf_damage": [
+      "LevelSorodonSewersRatmen01b.on-init"
+    ],
+    "RXX_Lexa_damage": [
+      "LevelSorodonSewersRatmen01b.on-init"
+    ],
+    "R06_Lexa_turn": [
+      "LevelSorodonSewersRatmen01b.on-init"
+    ],
+    "RXX_RatmenBase_unlocked": [
+      "LevelSorodonSewersRatmen03.on-exit"
+    ]
+  },
+  "dialogue_selection_references": [
+    {
+      "group": "RXX_SorodonSewersBattle_select",
+      "target": "LevelSorodonSewersBattle.on-select-1"
+    },
+    {
+      "group": "RXX_SorodonSewersBattle_select",
+      "target": "LevelSorodonSewersBattle.on-select-2"
+    },
+    {
+      "group": "RXX_SorodonSewersBattle_select",
+      "target": "LevelSorodonSewersBattle.on-select-3"
+    },
+    {
+      "group": "RXX_SorodonSewersBattle_select",
+      "target": "LevelSorodonSewersBattle.on-select-4"
+    }
+  ],
+  "follow_up_destinations": {
+    "LevelSorodonRatmenWaterSupply01a": [
+      "LevelSorodonSewersRatmen03.on-exit"
+    ],
+    "LevelSorodonRatmenRestaurantRaid01a": [
+      "LevelSorodonSewersRatmen03.on-exit"
+    ],
+    "LevelSorodonRatmenHarpyNest01a": [
+      "LevelSorodonSewersRatmen03.on-exit"
+    ],
+    "LevelSorodonBurglary01a": [
+      "LevelSorodonSewersRatmen03.on-exit"
+    ],
+    "LevelRatmenPlayerBase01": [
+      "LevelSorodonSewersRatmen03.on-exit"
+    ]
+  },
+  "dynamic_battle_returns": {
+    "LevelSorodonSewersBattle.on-select-1": [
+      "goto-random-battle sewer ratmencampaign-ai-slimes 0**** 3 * * ${return-level-name} LevelDefeat false",
+      "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 4 * * ${return-level-name} LevelDefeat false",
+      "goto-random-battle sewer ratmencampaign-ai-slimes 0*** 5 * * ${return-level-name} LevelDefeat false",
+      "goto-random-battle sewer ratmencampaign-ai-slimes 0*** * * * ${return-level-name} LevelDefeat false"
+    ]
+  },
+  "shared_base_entry_fields_checked": [
+    "LevelRatmenPlayerBase01.text",
+    "LevelRatmenPlayerBase01.location.name",
+    "LevelRatmenPlayerBase01.selection-text",
+    "LevelRatmenPlayerBase01.triggers.on-select-1.text",
+    "LevelRatmenPlayerBase01.triggers.on-select-1.description",
+    "LevelRatmenPlayerBase01.triggers.on-select-2.text",
+    "LevelRatmenPlayerBase01.triggers.on-select-2.description",
+    "LevelRatmenPlayerBase01.triggers.on-select-3.text",
+    "LevelRatmenPlayerBase01.triggers.on-select-3.description",
+    "LevelRatmenPlayerBase01.triggers.on-select-15.text",
+    "LevelRatmenPlayerBase01.triggers.on-select-15.description",
+    "LevelRatmenPlayerBase01.triggers.on-select-20.text",
+    "LevelRatmenPlayerBase01.triggers.on-select-21.text"
+  ],
+  "new_content_entries": 693,
+  "translated_main_campaign_entries": 998,
+  "source_main_campaign_entries": 3710,
+  "separate_expansion_level_entries": 616,
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "REP-019: first sewer junction writes a different return variable from the random-battle consumer; runtime untested.",
+    "Battle-over reward condition does not explicitly check the winning team; actual task evaluation untested.",
+    "Static command and board checks do not establish runtime behavior, discounts or layout.",
+    "Post-alliance missions remain outside this batch; shared base and minigames keep separate coverage."
+  ]
+}

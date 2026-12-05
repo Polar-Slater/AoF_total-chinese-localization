@@ -1,0 +1,990 @@
+{
+  "source_sha256": {
+    "dwarvescampaign-en.properties": "0c65b629bc2d2478997b959734bfcdd6dfd1535a3ca1eda9254c8aab97da6708",
+    "dwarvescampaign-conversations-en.properties": "0a72ab47e56ff95859b1d9bf949e1594fcda25a45f87a8e6c909e7b3e577afeb"
+  },
+  "content_entries": 248,
+  "source_content_entries": 1652,
+  "level_counts": {
+    "LevelSewers01": 8,
+    "LevelSewers02": 17,
+    "LevelSewers03": 16,
+    "LevelSewers04a": 1,
+    "LevelSewers04b": 1,
+    "LevelSewers04c": 1,
+    "LevelSewers05a": 4,
+    "LevelSewers05b": 8,
+    "LevelSewers06": 13,
+    "LevelSewers07": 4,
+    "LevelSewers08": 13,
+    "LevelSewers09": 8,
+    "LevelSewers10": 1,
+    "LevelSewers11": 17,
+    "LevelMageFin01": 34,
+    "LevelSewersExtra01": 17,
+    "LevelSewersExtra02": 0,
+    "LevelSewersExtra03": 8,
+    "LevelSewersExtra04": 12,
+    "LevelDefeatSewers": 1,
+    "LevelDefeatNecromancerSewer": 1,
+    "LevelDefeat": 1
+  },
+  "title_and_description_entries": 2,
+  "dialogue_counts": {
+    "D01_Rat_panic": 6,
+    "D02_RatOrZombie_damage": 12,
+    "D02_Slime_damage": 4,
+    "D03_Golem_damage": 4,
+    "D03_Golem_death": 4,
+    "D03_Zombie_damage": 8,
+    "D04_ExplosiveBarrel_detonate": 6,
+    "D04_Necromancer_death": 12,
+    "DXX_Gilrock_damage": 4
+  },
+  "commands": {
+    "LevelSewers01.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Erin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Erin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Gimli true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Intoxicated",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Drunkard",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfgunner Dorin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin Regular",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSewers02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSewers01.on-select-2": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1200 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarflord Gilrock true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Hero,1",
+        "condition": null
+      },
+      {
+        "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Nobility",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Arachnophobia",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock DwarvenSwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock PowerStrikeAttack",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock SummonExplosiveBarrelsSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 127",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Erin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Erin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 65",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfgunner Dorin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 47",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Gimli true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Intoxicated",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Drunkard",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Gambler",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 148",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelMageFin01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSewers02.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers02.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement RatSlayerAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewers03",
+        "condition": null
+      }
+    ],
+    "LevelSewers02.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewers03.on-select-1": [
+      {
+        "command": "goto LevelSewers04a",
+        "condition": null
+      }
+    ],
+    "LevelSewers03.on-select-2": [
+      {
+        "command": "goto LevelSewers04b",
+        "condition": null
+      }
+    ],
+    "LevelSewers03.on-select-3": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewers04c",
+        "condition": null
+      }
+    ],
+    "LevelSewers04a.on-exit": [
+      {
+        "command": "goto LevelSewers05a",
+        "condition": null
+      }
+    ],
+    "LevelSewers04b.on-exit": [
+      {
+        "command": "goto LevelSewers05b",
+        "condition": null
+      }
+    ],
+    "LevelSewers04c.on-exit": [
+      {
+        "command": "goto LevelSewers06",
+        "condition": null
+      }
+    ],
+    "LevelSewers05a.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers05a.on-win": [
+      {
+        "command": "goto LevelSewers06",
+        "condition": null
+      }
+    ],
+    "LevelSewers05a.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewers05b.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers05b.on-win": [
+      {
+        "command": "goto LevelSewers06",
+        "condition": null
+      }
+    ],
+    "LevelSewers05b.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewers06.on-exit": [
+      {
+        "command": "give-unit dwarflord Gilrock true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Hero,1",
+        "condition": null
+      },
+      {
+        "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Nobility",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Greedy true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Arachnophobia",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock DwarvenSwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock PowerStrikeAttack",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock SummonExplosiveBarrelsSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewers07",
+        "condition": null
+      }
+    ],
+    "LevelSewers07.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers07.on-win": [
+      {
+        "command": "goto LevelSewers08",
+        "condition": null
+      }
+    ],
+    "LevelSewers07.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSewers08.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers08.on-exit": [
+      {
+        "command": "goto LevelSewers09",
+        "condition": null
+      }
+    ],
+    "LevelSewers09.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers09.on-win": [
+      {
+        "command": "goto LevelSewers10",
+        "condition": null
+      }
+    ],
+    "LevelSewers09.on-lose": [
+      {
+        "command": "goto LevelDefeatNecromancerSewer",
+        "condition": null
+      }
+    ],
+    "LevelSewers10.on-exit": [
+      {
+        "command": "goto LevelSewers11",
+        "condition": null
+      }
+    ],
+    "LevelSewers11.on-exit": [
+      {
+        "command": "unlock-level LevelMerchant01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelMageFin01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelMageFin01.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelMerchant01",
+        "condition": null
+      },
+      {
+        "command": "enable-unit-rename * true",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * Intoxicated",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 120",
+        "condition": null
+      },
+      {
+        "command": "give-unit mage Fin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Fin 175",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Coward",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin MagicianStaffItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin MagicCrystalItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin RingOfProtectionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin RingOfScholarItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin MagicPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelWarehouse01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelTavern01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewersExtra02",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra02.on-exit": [
+      {
+        "command": "goto LevelSewersExtra03",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewersExtra04",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-battle-task-2": [
+      {
+        "command": "give-items-direct PrayerBeadsItem",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDefeatSewers.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatNecromancerSewer.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "trigger_conditions": {
+    "LevelSewersExtra03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelSewersExtra03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')"
+  },
+  "choices": {
+    "LevelSewers01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Erin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Erin Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Gimli true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Intoxicated",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Drunkard",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfgunner Dorin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Dorin Regular",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSewers02",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1200 true",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarflord Gilrock true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Hero,1",
+          "condition": null
+        },
+        {
+          "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Nobility",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Greedy",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Arachnophobia",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock DwarvenSwordItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock QualityArmorItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock PowerStrikeAttack",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock SummonExplosiveBarrelsSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 127",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Erin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Erin Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 65",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfgunner Dorin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Dorin Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 47",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Gimli true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Intoxicated",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Drunkard",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Gambler",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 148",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelMageFin01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Follow the smell o' rotten meat",
+      "description": "Fight zombies.",
+      "icon-attribute": "undead.png",
+      "commands": [
+        {
+          "command": "goto LevelSewers04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the trail o' goo",
+      "description": "Fight slimes.",
+      "icon-attribute": "summonslimesspell.png",
+      "commands": [
+        {
+          "command": "goto LevelSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers03.on-select-3": {
+      "type": "on-select-3",
+      "text": "Follow the buzzin' sound",
+      "description": "Skip battle.",
+      "icon-attribute": "songoffear.png",
+      "commands": [
+        {
+          "command": "give-unit-experience * 25",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSewers04c",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelSewersExtra03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Win battle before turn seven",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewersExtra03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Prayer Beads: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct PrayerBeadsItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "excluded_internal_fields": {
+    "LevelSewers02.text": "Giant Rats in sewers",
+    "LevelSewers05a.text": "Undead in sewers",
+    "LevelSewers05b.text": "Slime in sewers",
+    "LevelSewers07.text": "Undeads in Sewers (hero Gilrock joins)",
+    "LevelSewers09.text": "Necromancer in Sewers, explosive barrels present in level",
+    "LevelSewersExtra03.text": "Shit golems is sewers"
+  },
+  "source_only_keys_in_scope": [],
+  "images": [
+    "D04_ExplosiveBarrel_detonate.conversations.0"
+  ],
+  "flags": [
+    "D01_Rat_panic.conversations.1.ignore-dead",
+    "D01_Rat_panic.conversations.2.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.0.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.1.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.2.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.3.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.4.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.5.ignore-dead",
+    "D02_Slime_damage.conversations.1.ignore-dead",
+    "D03_Zombie_damage.conversations.1.ignore-dead",
+    "D03_Zombie_damage.conversations.2.ignore-dead",
+    "D03_Zombie_damage.conversations.3.ignore-dead",
+    "D04_ExplosiveBarrel_detonate.conversations.1.ignore-dead",
+    "D04_ExplosiveBarrel_detonate.conversations.2.ignore-dead",
+    "D04_ExplosiveBarrel_detonate.conversations.3.ignore-dead"
+  ],
+  "board_dialogue_name_occurrences": {
+    "D01_Sewer_Rats.brd": {
+      "D01_Rat_panic": 5
+    },
+    "D02_Sewers_I.brd": {
+      "D02_RatOrZombie_damage": 5
+    },
+    "D02_Sewers_II.brd": {
+      "D02_Slime_damage": 2
+    },
+    "D03_Sewers_III.brd": {
+      "D03_Zombie_damage": 1
+    },
+    "D04_Explosive_Necromancer.brd": {
+      "D04_Necromancer_death": 1,
+      "D04_ExplosiveBarrel_detonate": 17
+    },
+    "D03_Sewers_IV.brd": {
+      "D03_Golem_damage": 4,
+      "D03_Golem_death": 3
+    }
+  },
+  "explicit_dialogue_references": {
+    "DXX_Gilrock_damage": [
+      "LevelSewersExtra03.on-init"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ]
+  },
+  "untranslated_follow_up_destinations": {
+    "LevelMerchant01": [
+      "LevelSewers11.on-exit"
+    ],
+    "LevelWarehouse01": [
+      "LevelMageFin01.on-exit"
+    ],
+    "LevelTavern01": [
+      "LevelMageFin01.on-exit"
+    ]
+  },
+  "dynamic_exits": {
+    "LevelSewers07.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "side_quest_unlock": {
+    "level": "LevelTavern07",
+    "command": "unlock-level LevelSewersExtra01"
+  },
+  "limits": [
+    "Entry counts do not establish word count or whole-game completion.",
+    "The brooch side quest is translated ahead of its later tavern unlock.",
+    "The generic defeat resource is included, but the dynamic defeat variable is not resolved by this XML audit.",
+    "Tutorial survival text and scripted defeat pages are retained; no runtime death behavior is inferred.",
+    "Serialized names do not establish runtime triggers or UI layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

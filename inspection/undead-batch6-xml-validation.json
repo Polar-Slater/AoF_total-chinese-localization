@@ -1,0 +1,149 @@
+{
+  "level_content_entries": {
+    "Level19": 2,
+    "Level20": 16,
+    "LevelStonehenge01": 13,
+    "LevelDefeat": 1,
+    "Level19b": 0
+  },
+  "dialogue_content_entries": {
+    "U06_Rurok_damage": 8,
+    "U06_Rurok_death": 8,
+    "U06_Rurok_raise": 12,
+    "UXX_Vision_2a": 12,
+    "UXX_Stonehenge_exit": 10
+  },
+  "total_added_content_entries": 82,
+  "image_only_indices_preserved": [
+    "UXX_Vision_2a.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level20.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_references_checked": [
+    "U06_Rurok_damage",
+    "U06_Rurok_death",
+    "U06_Rurok_raise"
+  ],
+  "explicit_dialogue_dependencies": [
+    "SXX_Defeat_difficulty",
+    "UXX_Krill_damage",
+    "UXX_Krill_impatient",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death",
+    "UXX_Stonehenge_exit",
+    "UXX_Vision_2a"
+  ],
+  "reviewed_commands": {
+    "Level19.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 750",
+        null
+      ],
+      [
+        "goto Level19b",
+        null
+      ]
+    ],
+    "Level20.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,16",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level20.on-win": [
+      [
+        "give-unit-experience * 100",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_2a",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "unlock-level LevelStonehenge01",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level20.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level20.on-battle-task-1": [
+      [
+        "give-item SwampMaceItem",
+        null
+      ]
+    ],
+    "Level20.on-battle-task-2": [
+      [
+        "give-item RubyItem",
+        null
+      ]
+    ],
+    "LevelStonehenge01.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "play-conversation UXX_Stonehenge_exit",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "LevelDefeat.on-init": [
+      [
+        "play-conversation SXX_Defeat_difficulty",
+        null
+      ]
+    ],
+    "LevelDefeat.on-exit": [
+      [
+        "unlock-achievement BattleLostAchievement",
+        null
+      ],
+      [
+        "end-game",
+        null
+      ]
+    ],
+    "Level19b.on-exit": [
+      [
+        "goto Level20",
+        null
+      ]
+    ]
+  },
+  "runtime_trigger_behavior": "Not tested; dynamic defeat target preserved."
+}

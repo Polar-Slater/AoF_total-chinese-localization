@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-01",
+  "batch": "minigame-scripts-1",
+  "installed": true,
+  "script_labels": 34,
+  "new_properties_files": 2,
+  "new_xml_overrides": 3,
+  "updated_properties_files": 1,
+  "changed_files": [
+    "com/aof/resource/campaign/level/shared/aofzh-minigame-cards.xml",
+    "com/aof/resource/campaign/level/shared/aofzh-minigame-cups.xml",
+    "com/aof/resource/campaign/level/shared/aofzh-minigame-roulette.xml",
+    "com/aof/resource/text/i18n/minigames-en.properties",
+    "com/aof/resource/text/i18n/minigames-zh.properties",
+    "com/aof/resource/text/i18n/shared-conversations-zh.properties"
+  ],
+  "backup_files": 56,
+  "full_backup_hash_verified": true,
+  "whole_folder_files_verified": 61,
+  "previous_files_unchanged": 55,
+  "installed_files_match_verified_stage": true,
+  "repository_resources_byte_identical": 53,
+  "total_runtime_properties_files": 50,
+  "runtime_entries_including_metadata": 24705,
+  "chinese_runtime_entries_including_metadata": 24669,
+  "english_fallback_entries_including_metadata": 36,
+  "owner_check_passed": true,
+  "config_preserved_byte_for_byte": true,
+  "fonts_licenses_preview_map_preserved": true,
+  "description_matches_repository": true,
+  "installed_description_utf8_bytes": 3500,
+  "repository_description_utf8_bytes": 3501,
+  "staged_script_engine_cases_passed": 2709,
+  "staged_font_styles_passed": 4,
+  "staged_inventory_fixtures_passed": 3,
+  "inventory_required_available_height": [
+    497,
+    500
+  ],
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false,
+  "limits": [
+    "Workshop resource precedence and interactions with other mods untested",
+    "In-game layout and mid-minigame save/resume untested"
+  ]
+}

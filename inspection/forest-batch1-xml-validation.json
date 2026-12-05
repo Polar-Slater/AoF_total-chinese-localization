@@ -1,0 +1,634 @@
+{
+  "source_sha256": {
+    "forestcampaign-en.properties": "3c608738a9c19dba0c6ec4beaae79d563ad94af549c2d412bd6f6e9c3822b663",
+    "forestcampaign-conversations-en.properties": "d26d1fc5610df0a953af9adb073f959d070c88ea12d110e959193e331b8fedb4"
+  },
+  "level_counts": {
+    "LevelForest01": 8,
+    "LevelForest02": 11,
+    "LevelForest03": 1,
+    "LevelArena01": 1,
+    "LevelArena02": 18,
+    "LevelArena03": 21,
+    "LevelArena04": 12,
+    "LevelArena05": 1,
+    "LevelArena06": 23,
+    "LevelArena07": 1,
+    "LevelArena08": 12,
+    "LevelEscape01": 1,
+    "LevelDefeatArena": 1
+  },
+  "title_and_description_entries": 2,
+  "dialogue_counts": {
+    "F01_Dryad_damage": 4,
+    "F01_Footman_panic": 4,
+    "F01_Knight_damage": 4,
+    "F01_WaspNest_damage": 2,
+    "F02_BalvarOrNairiOrHydra_death": 6,
+    "F02_Balvar_damage": 4,
+    "F02_Balvar_panic": 4,
+    "F02_Barbarian_death": 4,
+    "FXX_Balvar_panic": 2,
+    "FXX_Slurpy_death": 8,
+    "FXX_Ted_death": 10
+  },
+  "content_entries": 165,
+  "source_content_entries": 2086,
+  "commands": {
+    "LevelForest01.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-regular dryadsorceress Karli true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli NatureWisdom",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli PigPolymorphSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli ChainLightingSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli BeesSwarmSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli MagicPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit direbear Iron_Claw true",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Felice true",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Lucie true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Scorchwood true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Maple_Bark true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Clever_Cherry true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Hazelburn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Felice ConversationOnDamage,F01_Dryad_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lucie ConversationOnDamage,F01_Dryad_damage",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForest02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest01.on-select-2": [
+      {
+        "command": "give-unit drider Balvar true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Madness",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityAxeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityShieldItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 121",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Nairi true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi BeesSwarmSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Loyal",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi RingOfScholarItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi AmuletOfLifeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 273",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1500 true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelPlains01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest02.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold -999999",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement GreenpeaceAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest03",
+        "condition": null
+      }
+    ],
+    "LevelForest02.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest03",
+        "condition": null
+      }
+    ],
+    "LevelForest03.on-exit": [
+      {
+        "command": "goto LevelArena01",
+        "condition": null
+      }
+    ],
+    "LevelArena01.on-exit": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "give-unit drider Balvar true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Madness",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityAxeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityShieldItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Nairi true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi BeesSwarmSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Loyal",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi RingOfScholarItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi AmuletOfLifeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDamage,F02_Balvar_damage",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena02",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-win": [
+      {
+        "command": "unlock-level LevelArena03",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArena03.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena04",
+        "condition": null
+      }
+    ],
+    "LevelArena03.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-win": [
+      {
+        "command": "goto LevelArena05",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArena05.on-exit": [
+      {
+        "command": "goto LevelArena06",
+        "condition": null
+      }
+    ],
+    "LevelArena06.on-select-1": [
+      {
+        "command": "goto LevelArena07",
+        "condition": null
+      }
+    ],
+    "LevelArena06.on-select-2": [
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelArena07.on-exit": [
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDamage,F02_Balvar_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,F02_Balvar_panic",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDeath,F02_BalvarOrNairiOrHydra_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi ConversationOnDeath,F02_BalvarOrNairiOrHydra_death",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena08",
+        "condition": null
+      }
+    ],
+    "LevelArena08.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelArena08.on-win": [
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelArena08.on-lose": [
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelEscape01.on-exit": [
+      {
+        "command": "unlock-level LevelEscape02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDefeatArena.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "trigger_attributes": {
+    "LevelForest01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png"
+    },
+    "LevelForest01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png"
+    },
+    "LevelForest02.on-win": {
+      "type": "on-win"
+    },
+    "LevelForest02.on-lose": {
+      "type": "on-lose"
+    },
+    "LevelForest03.on-exit": {
+      "type": "on-exit"
+    },
+    "LevelArena01.on-exit": {
+      "type": "on-exit"
+    },
+    "LevelArena02.on-init": {
+      "type": "on-init"
+    },
+    "LevelArena02.on-win": {
+      "type": "on-win"
+    },
+    "LevelArena02.on-lose": {
+      "type": "on-lose"
+    },
+    "LevelArena03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Wait. After the next fight...",
+      "description": "Continue arena fights.",
+      "icon-menu": "attack.png"
+    },
+    "LevelArena03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Escape now!",
+      "description": "Break out while you can!",
+      "icon-menu": "exit.png"
+    },
+    "LevelArena04.on-init": {
+      "type": "on-init"
+    },
+    "LevelArena04.on-win": {
+      "type": "on-win"
+    },
+    "LevelArena04.on-lose": {
+      "type": "on-lose"
+    },
+    "LevelArena05.on-exit": {
+      "type": "on-exit"
+    },
+    "LevelArena06.on-select-1": {
+      "type": "on-select-1",
+      "text": "We are ready for the next fight.",
+      "description": "Continue arena fights.",
+      "icon-menu": "attack.png"
+    },
+    "LevelArena06.on-select-2": {
+      "type": "on-select-2",
+      "text": "Fine! We are escaping!",
+      "description": "Escape!",
+      "icon-menu": "exit.png"
+    },
+    "LevelArena07.on-exit": {
+      "type": "on-exit"
+    },
+    "LevelArena08.on-init": {
+      "type": "on-init"
+    },
+    "LevelArena08.on-win": {
+      "type": "on-win"
+    },
+    "LevelArena08.on-lose": {
+      "type": "on-lose"
+    },
+    "LevelEscape01.on-exit": {
+      "type": "on-exit"
+    },
+    "LevelDefeatArena.on-exit": {
+      "type": "on-exit"
+    }
+  },
+  "excluded_internal_fields": [
+    "LevelArena02.text",
+    "LevelArena04.text",
+    "LevelArena08.text",
+    "LevelForest02.text"
+  ],
+  "source_only_keys": [],
+  "images": [
+    "LevelArena03.conversations.7"
+  ],
+  "flags": [
+    "LevelArena02.conversations.0.ignore-focus",
+    "LevelArena02.conversations.1.ignore-focus",
+    "LevelArena02.conversations.2.ignore-focus",
+    "LevelArena04.conversations.0.ignore-focus",
+    "LevelArena04.conversations.1.ignore-focus",
+    "LevelArena04.conversations.3.ignore-focus",
+    "LevelArena04.conversations.5.ignore-focus",
+    "F02_Barbarian_death.conversations.1.ignore-focus"
+  ],
+  "board_dialogue_name_occurrences": {
+    "F01_Dryads_Forest.brd": {
+      "F01_Footman_panic": 3,
+      "F01_Knight_damage": 1,
+      "F01_WaspNest_damage": 3
+    },
+    "F02_Arena_I.brd": {},
+    "F02_Arena_II.brd": {
+      "F02_Barbarian_death": 2
+    },
+    "F02_Arena_III.brd": {
+      "F02_BalvarOrNairiOrHydra_death": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "F01_Dryad_damage": [
+      "LevelForest01.on-select-1",
+      "LevelForest01.on-select-1"
+    ],
+    "F02_Balvar_damage": [
+      "LevelArena01.on-exit",
+      "LevelArena07.on-exit"
+    ],
+    "FXX_Ted_death": [
+      "LevelArena02.on-init",
+      "LevelArena04.on-init",
+      "LevelArena08.on-init"
+    ],
+    "FXX_Slurpy_death": [
+      "LevelArena02.on-init",
+      "LevelArena04.on-init",
+      "LevelArena08.on-init"
+    ],
+    "FXX_Balvar_panic": [
+      "LevelArena02.on-init",
+      "LevelArena04.on-init",
+      "LevelArena08.on-init"
+    ],
+    "F02_Balvar_panic": [
+      "LevelArena07.on-exit"
+    ],
+    "F02_BalvarOrNairiOrHydra_death": [
+      "LevelArena07.on-exit",
+      "LevelArena07.on-exit"
+    ]
+  },
+  "not_in_this_batch": [
+    "LevelPlains01 skip-introduction destination",
+    "LevelEscape02 and subsequent sewer branches",
+    "Later arena-return content and its additional F02 groups",
+    "Expansion gateway labels"
+  ],
+  "limits": [
+    "Two panic conversation attributes are assigned in sequence; replacement/stacking is untested.",
+    "Ted and Slurpy receive conditional-by-unit-presence commands; this batch does not establish their recruitment or appearance.",
+    "Both Hydra battle outcomes lead to escape; the generic army-restoration hint is retained without runtime verification.",
+    "Source entry counts and serialized names do not establish whole-game completion or runtime behavior."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

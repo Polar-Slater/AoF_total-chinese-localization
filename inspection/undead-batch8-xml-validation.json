@@ -1,0 +1,108 @@
+{
+  "level_content_entries": {
+    "Level24": 2,
+    "Level26": 8,
+    "Level27": 1,
+    "Level28": 1,
+    "Level25": 0
+  },
+  "dialogue_content_entries": {
+    "U08_Krill_death": 4,
+    "U08_SirLucan_damage": 4,
+    "UXX_Vision_3": 8
+  },
+  "total_added_content_entries": 28,
+  "image_only_indices_preserved": [
+    "Level27.conversations.0",
+    "UXX_Vision_3.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level26.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_references_checked": [
+    "U08_Krill_death",
+    "U08_SirLucan_damage"
+  ],
+  "explicit_dialogue_dependencies": [
+    "UXX_Vision_3"
+  ],
+  "reviewed_commands": {
+    "Level24.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "goto Level26",
+        null
+      ]
+    ],
+    "Level26.on-win": [
+      [
+        "upgrade-unit [+Hero]Krill lich",
+        null
+      ],
+      [
+        "set-val krill-conversation-portrait undeadcampaign-krill-lich.png",
+        null
+      ],
+      [
+        "goto Level27",
+        null
+      ]
+    ],
+    "Level26.on-lose": [
+      [
+        "upgrade-unit [+Hero]Krill lich",
+        null
+      ],
+      [
+        "set-val krill-conversation-portrait undeadcampaign-krill-lich.png",
+        null
+      ],
+      [
+        "goto Level27",
+        null
+      ]
+    ],
+    "Level27.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "ask-for-review",
+        null
+      ],
+      [
+        "goto Level28",
+        null
+      ]
+    ],
+    "Level28.on-exit": [
+      [
+        "unlock-level Level30",
+        null
+      ],
+      [
+        "unlock-level Level33",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_3",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level25.on-exit": [
+      [
+        "goto Level26",
+        null
+      ]
+    ]
+  },
+  "runtime_trigger_behavior": "Not tested; observer battle and identical win/loss routes preserved."
+}

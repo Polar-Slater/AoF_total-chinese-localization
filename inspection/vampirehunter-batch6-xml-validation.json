@@ -1,0 +1,249 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 205,
+  "new_level_entries": 171,
+  "new_dialogue_entries": 34,
+  "existing_entries_in_checked_groups": 12,
+  "external_route_commands": {
+    "LevelGrogan06.on-exit": [
+      "unlock-level LevelKnightInDistress01"
+    ],
+    "LevelChurchReturn06.on-exit": [
+      "lock-level LevelKnightInDistress01",
+      "lock-level LevelKnightInDistressRedCastle01"
+    ]
+  },
+  "level_counts": {
+    "LevelKnightInDistress01": 20,
+    "LevelKnightInDistress02": 20,
+    "LevelKnightInDistress03": 26,
+    "LevelKnightInDistressRedCastle01": 6,
+    "LevelKnightInDistressRedCastle02": 61,
+    "LevelKnightInDistressRedCastle03": 38
+  },
+  "dialogue_counts": {
+    "V21_BlackOrc_death": 10,
+    "V21_Percival_damage": 6,
+    "V21_Percival_death": 8,
+    "VXX_Angela_damage3": 4,
+    "VXX_Angela_impatient": 6,
+    "VXX_Clue_gain": 2,
+    "VXX_Franky_damage": 4,
+    "VXX_Nazell_damage3": 6
+  },
+  "text_free_levels": [],
+  "triggers": {
+    "LevelKnightInDistress01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelKnightInDistress02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 80",
+          "condition": null
+        },
+        {
+          "command": "remove-units Percival false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelKnightInDistress03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Knight's Mace: Eliminate all Orcs before turn eight",
+      "condition": "(${battle-enemy-race-Orcs-count}=='0')AND((parseInt(${battle-turn-number})||0)LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item KnightsMaceItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "1000 gp: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelKnightInDistressRedCastle01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistressRedCastle01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelKnightInDistressRedCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistressRedCastle02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelKnightInDistressRedCastle03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistressRedCastle03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "set-val vampirehunter-campaign-clue-DemonicTongue-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {},
+  "battle_tasks": {
+    "LevelKnightInDistress02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Knight's Mace: Eliminate all Orcs before turn eight",
+      "condition": "(${battle-enemy-race-Orcs-count}=='0')AND((parseInt(${battle-turn-number})||0)LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item KnightsMaceItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelKnightInDistress02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "1000 gp: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {},
+  "board_dialogue_name_occurrences": {
+    "V21_Knight_In_Distress.brd": {
+      "V21_Percival_death": 1,
+      "V21_Percival_damage": 1,
+      "V21_BlackOrc_death": 3
+    }
+  },
+  "explicit_dialogue_references": {
+    "VXX_Angela_damage3": [
+      "LevelKnightInDistress02.on-init"
+    ],
+    "VXX_Nazell_damage3": [
+      "LevelKnightInDistress02.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelKnightInDistress02.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelKnightInDistress02.on-init"
+    ],
+    "VXX_Clue_gain": [
+      "LevelKnightInDistressRedCastle03.on-exit"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {},
+  "dynamic_exits": {
+    "LevelKnightInDistress02.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "images": [],
+  "flags": [
+    "V21_BlackOrc_death.conversations.1.ignore-dead",
+    "V21_BlackOrc_death.conversations.4.ignore-dead",
+    "V21_Percival_damage.conversations.1.ignore-dead"
+  ],
+  "excluded_internal_fields": [
+    "LevelKnightInDistress02.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "The Percival death-named group describes resting; its key and source meaning are preserved.",
+    "Victory removes the Percival unit and continues the fixed dinner story; this does not establish runtime death or recruitment behavior.",
+    "The dinner offer of 100 then 10 gold is dialogue, not a scripted gold reward.",
+    "The later ChurchReturn06 lock commands are checked as external references; that story remains outside this batch.",
+    "Static checks do not establish task timing, dynamic defeat routing or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

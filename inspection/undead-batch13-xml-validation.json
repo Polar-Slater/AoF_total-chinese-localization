@@ -1,0 +1,132 @@
+{
+  "level_content_entries": {
+    "Level45": 2,
+    "Level46": 16,
+    "Level47": 1,
+    "Level45b": 0
+  },
+  "dialogue_content_entries": {
+    "U12_SkeletonRider_damage": 6,
+    "UXX_Vision_5": 10
+  },
+  "total_added_content_entries": 35,
+  "image_only_indices_preserved": [
+    "UXX_Vision_5.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level46.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_reference_counts": {
+    "U12_Frozen_Land": {
+      "U12_SkeletonRider_damage": 3
+    }
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Krill_impatient",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death",
+    "UXX_Vision_5"
+  ],
+  "reviewed_commands": {
+    "Level45.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 500",
+        null
+      ],
+      [
+        "goto Level45b",
+        null
+      ]
+    ],
+    "Level46.on-init": [
+      [
+        "set-val battle-u12-capture-counter",
+        null
+      ],
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,24",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level46.on-win": [
+      [
+        "give-unit-experience * 150",
+        null
+      ],
+      [
+        "goto Level47",
+        null
+      ]
+    ],
+    "Level46.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level46.on-battle-task-1": [
+      [
+        "give-item DarkElvesStaffItem",
+        null
+      ]
+    ],
+    "Level46.on-battle-task-2": [
+      [
+        "give-item MagicImmunityPotionItem 2",
+        null
+      ]
+    ],
+    "Level47.on-exit": [
+      [
+        "unlock-level Level49",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_5",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level45b.on-exit": [
+      [
+        "goto Level46",
+        null
+      ]
+    ]
+  },
+  "reviewed_task_conditions": {
+    "on-battle-task-1": "(${battle-u12-capture-counter}GREATER_EQUAL_8)",
+    "on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_20)"
+  },
+  "capture_counter_serialized_strings": {
+    "battle-u12-capture-counter": 29,
+    "(parseInt(${battle-u12-capture-counter})||0)+1": 29,
+    "SetVariableOnControl": 1
+  },
+  "runtime_trigger_behavior": "Not tested; capture-counter strings are static evidence only. Rewards, dynamic defeat target, conditional vision and world-map return preserved."
+}

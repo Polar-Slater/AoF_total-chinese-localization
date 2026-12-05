@@ -1,0 +1,1553 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelFrozenLandsRevisitedIntroBattle01a": 12,
+    "LevelFrozenLandsRevisitedIntroBattle01b": 29,
+    "LevelFrozenLandsRevisitedIntroBattle01c": 20,
+    "LevelFrozenLandsRevisitedIntroBattle01d": 11,
+    "LevelFrozenLandsRevisited01": 1,
+    "LevelFrozenLandsRevisited02a": 12,
+    "LevelFrozenLandsRevisited02b": 12,
+    "LevelFrozenLandsRevisited02c": 25,
+    "LevelVillageRaid01": 2,
+    "LevelVillageRaid01b": 30,
+    "LevelVillageRaid01c": 33,
+    "LevelVillageRaid02a": 2,
+    "LevelVillageRaid02b": 34,
+    "LevelVillageRaid02c": 15,
+    "LevelDefeat": 1
+  },
+  "title_and_description_entries": 2,
+  "dialogue_counts": {
+    "R00_BlackKnight_damage": 8,
+    "R00_BlackKnight_death": 2,
+    "R00_BlackKnight_turn": 10,
+    "R00_Zombie_death": 2,
+    "R01_Footman_damage": 4,
+    "R01_Footman_panic": 4,
+    "R02_Indulf_turn": 4,
+    "R02_Lexa_panic": 4,
+    "R02_Lexa_turn": 6,
+    "RXX_Sorodon_intro": 20
+  },
+  "commands": {
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-init": [
+      {
+        "command": "change-gui-style undead",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "set-val lexa-conversation-portrait ratmencampaign-lexa-young.png",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFrozenLandsRevisitedIntroBattle01b",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-2": [
+      {
+        "command": "set-val lexa-conversation-portrait ratmencampaign-lexa-young.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit blackknightindulf Indulf true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Gambler",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Duelist",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ColdBlood",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf QualityGreatSwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf RingOfStrengthItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf AmuletOfLifeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf HeroismPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Indulf 240",
+        "condition": null
+      },
+      {
+        "command": "give-unit witchyoung Lexa true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa CraftingIdentify",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa InvisibilitySpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa GiantSpiderBlackSelfPolymorphSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa FireWandItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa RingOfMagicItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa StudyBookItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa TribalNecklaceItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa MagicRegenerationPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa MagicPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Lexa 351",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1272 true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSorodonRatmen01a",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-22": [
+      {
+        "command": "give-gold 50000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameRoulette_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-23": [
+      {
+        "command": "give-gold 50000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameCards_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-24": [
+      {
+        "command": "give-gold 50000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameDice_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-25": [
+      {
+        "command": "give-gold 50000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameCups_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01b.on-exit": [
+      {
+        "command": "goto LevelFrozenLandsRevisitedIntroBattle01c",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01c.on-win": [
+      {
+        "command": "goto LevelFrozenLandsRevisitedIntroBattle01d",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01c.on-lose": [
+      {
+        "command": "goto LevelFrozenLandsRevisitedIntroBattle01d",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisitedIntroBattle01d.on-exit": [
+      {
+        "command": "give-gold -10000000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFrozenLandsRevisited01",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisited01.on-exit": [
+      {
+        "command": "unlock-level LevelFrozenLandsRevisited02a",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisited02a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit blackknightindulf Indulf true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Gambler",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf Duelist",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ColdBlood",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf QualityGreatSwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf RingOfStrengthItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf HeroismPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Indulf 155",
+        "condition": null
+      },
+      {
+        "command": "give-veteran skeletonrider",
+        "condition": null
+      },
+      {
+        "command": "give-regular skeletonwarrior",
+        "condition": null
+      },
+      {
+        "command": "give-regular skeletonwarrior",
+        "condition": null
+      },
+      {
+        "command": "give-regular skeletonarcher",
+        "condition": null
+      },
+      {
+        "command": "give-regular skeletonarcher",
+        "condition": null
+      },
+      {
+        "command": "give-unit skullcatapult",
+        "condition": null
+      },
+      {
+        "command": "goto LevelFrozenLandsRevisited02b",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisited02b.on-init": [
+      {
+        "command": "give-unit-attribute * PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisited02b.on-win": [
+      {
+        "command": "goto LevelFrozenLandsRevisited02c",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisited02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelFrozenLandsRevisited02c.on-exit": [
+      {
+        "command": "unlock-level LevelVillageRaid01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVillageRaid01b",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid01b.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,R02_Indulf_turn,4",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute * PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid01b.on-win": [
+      {
+        "command": "goto LevelVillageRaid01c",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid01b.on-lose": [
+      {
+        "command": "goto LevelVillageRaid01c",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid01c.on-exit": [
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute Indulf LifePotionItem",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute Indulf HeroismPotionItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf HeroismPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit witchyoung Lexa true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa CraftingIdentify",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa GiantSpiderBlackSelfPolymorphSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa FireWandItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa RingOfMagicItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa StudyBookItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa TribalNecklaceItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa MagicRegenerationPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-item MagicPotionItem 2 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Lexa 307",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelVillageRaid02a",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid02a.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVillageRaid02b",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid02b.on-init": [
+      {
+        "command": "give-unit-attribute Indulf PlotArmor,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa PlotArmor,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,R02_Lexa_turn,3",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid02b.on-win": [
+      {
+        "command": "goto LevelVillageRaid02c",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid02b.on-lose": [
+      {
+        "command": "goto LevelVillageRaid02c",
+        "condition": null
+      }
+    ],
+    "LevelVillageRaid02c.on-exit": [
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSorodon01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_Sorodon_intro",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BurnedVillageAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "change-gui-style undead",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play introduction (30-60 min)",
+      "description": "Begin story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "set-val lexa-conversation-portrait ratmencampaign-lexa-young.png",
+          "condition": null
+        },
+        {
+          "command": "goto LevelFrozenLandsRevisitedIntroBattle01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val lexa-conversation-portrait ratmencampaign-lexa-young.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit blackknightindulf Indulf true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Gambler",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Duelist",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ColdBlood",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf QualityGreatSwordItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf QualityArmorItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf RingOfStrengthItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf AmuletOfLifeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf HeroismPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Indulf 240",
+          "condition": null
+        },
+        {
+          "command": "give-unit witchyoung Lexa true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Hero,2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa CraftingIdentify",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa InvisibilitySpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa GiantSpiderBlackSelfPolymorphSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Greedy",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa FireWandItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa RingOfMagicItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa StudyBookItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa TribalNecklaceItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa MagicRegenerationPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa MagicPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Lexa 351",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1272 true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmen01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-22": {
+      "type": "on-select-22",
+      "text": "Debug: Play roulette.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameRoulette_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-23": {
+      "type": "on-select-23",
+      "text": "Debug: Play cards.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCards_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-24": {
+      "type": "on-select-24",
+      "text": "Debug: Play dices.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-25": {
+      "type": "on-select-25",
+      "text": "Debug: Play cups.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelFrozenLandsRevisitedIntroBattle01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelFrozenLandsRevisitedIntroBattle01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelFrozenLandsRevisitedIntroBattle01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01d.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-gold -10000000",
+          "condition": null
+        },
+        {
+          "command": "goto LevelFrozenLandsRevisited01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisited01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelFrozenLandsRevisited02a",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisited02a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "give-unit blackknightindulf Indulf true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Gambler",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Duelist",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ColdBlood",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf QualityGreatSwordItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf QualityArmorItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf RingOfStrengthItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf HeroismPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf DisableCapture",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Indulf 155",
+          "condition": null
+        },
+        {
+          "command": "give-veteran skeletonrider",
+          "condition": null
+        },
+        {
+          "command": "give-regular skeletonwarrior",
+          "condition": null
+        },
+        {
+          "command": "give-regular skeletonwarrior",
+          "condition": null
+        },
+        {
+          "command": "give-regular skeletonarcher",
+          "condition": null
+        },
+        {
+          "command": "give-regular skeletonarcher",
+          "condition": null
+        },
+        {
+          "command": "give-unit skullcatapult",
+          "condition": null
+        },
+        {
+          "command": "goto LevelFrozenLandsRevisited02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisited02b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute * PlotArmor",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisited02b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelFrozenLandsRevisited02c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisited02b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisited02c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelVillageRaid01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelVillageRaid01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid01b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,R02_Indulf_turn,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute * PlotArmor",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid01b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelVillageRaid01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid01b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelVillageRaid01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid01c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes *",
+          "condition": null
+        },
+        {
+          "command": "remove-unit-attribute Indulf LifePotionItem",
+          "condition": null
+        },
+        {
+          "command": "remove-unit-attribute Indulf HeroismPotionItem",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf HeroismPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit witchyoung Lexa true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Hero,2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa CraftingIdentify",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa GiantSpiderBlackSelfPolymorphSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Greedy",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa FireWandItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa RingOfMagicItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa StudyBookItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa TribalNecklaceItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa MagicRegenerationPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa DisableCapture",
+          "condition": null
+        },
+        {
+          "command": "give-item MagicPotionItem 2 true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Lexa 307",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelVillageRaid02a",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid02a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelVillageRaid02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid02b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf PlotArmor,true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa PlotArmor,true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,R02_Lexa_turn,3",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid02b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelVillageRaid02c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid02b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelVillageRaid02c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillageRaid02c.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "set-val tutorial",
+          "condition": null
+        },
+        {
+          "command": "remove-unit-attribute * DisableCapture",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSorodon01",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_Sorodon_intro",
+          "condition": null
+        },
+        {
+          "command": "unlock-achievement BurnedVillageAchievement",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDefeat.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation SXX_Defeat_difficulty",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDefeat.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-achievement BattleLostAchievement",
+          "condition": null
+        },
+        {
+          "command": "end-game",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play introduction (30-60 min)",
+      "description": "Begin story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "set-val lexa-conversation-portrait ratmencampaign-lexa-young.png",
+          "condition": null
+        },
+        {
+          "command": "goto LevelFrozenLandsRevisitedIntroBattle01b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val lexa-conversation-portrait ratmencampaign-lexa-young.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit blackknightindulf Indulf true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Gambler",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf Duelist",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ColdBlood",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf QualityGreatSwordItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf QualityArmorItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf RingOfStrengthItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf AmuletOfLifeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf HeroismPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Indulf 240",
+          "condition": null
+        },
+        {
+          "command": "give-unit witchyoung Lexa true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Hero,2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa CraftingIdentify",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa InvisibilitySpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa GiantSpiderBlackSelfPolymorphSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa Greedy",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa FireWandItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa RingOfMagicItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa StudyBookItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa TribalNecklaceItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa MagicRegenerationPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa MagicPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct Lexa 351",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1272 true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSorodonRatmen01a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-22": {
+      "type": "on-select-22",
+      "text": "Debug: Play roulette.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameRoulette_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-23": {
+      "type": "on-select-23",
+      "text": "Debug: Play cards.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCards_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-24": {
+      "type": "on-select-24",
+      "text": "Debug: Play dices.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelFrozenLandsRevisitedIntroBattle01a.on-select-25": {
+      "type": "on-select-25",
+      "text": "Debug: Play cups.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 50000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {},
+  "excluded_internal_fields": {
+    "LevelFrozenLandsRevisitedIntroBattle01c.text": "Intro battle Indulf vs. Sir Edward",
+    "LevelFrozenLandsRevisited02b.text": "Indulf (on foot) + weak Undead army VS weak Human army in snowy plain/forest",
+    "LevelVillageRaid01b.text": "Indulf vs. Lexa in village",
+    "LevelVillageRaid02b.text": "Indulf + Lexa VS militia"
+  },
+  "images": [
+    "RXX_Sorodon_intro.conversations.9"
+  ],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "R00_Frozen_Lands_intro.brd": {
+      "R00_Zombie_death": 1,
+      "R00_BlackKnight_death": 1,
+      "R00_BlackKnight_damage": 2,
+      "R00_BlackKnight_turn": 1
+    },
+    "R01_Cold_Blood.brd": {
+      "R01_Footman_damage": 3,
+      "R01_Footman_panic": 3
+    },
+    "R02_Burning_Love_I.brd": {
+      "R02_Lexa_panic": 1
+    },
+    "R02_Burning_Love_II.brd": {}
+  },
+  "explicit_dialogue_references": {
+    "SXX_GameRoulette_init_select": [
+      "LevelFrozenLandsRevisitedIntroBattle01a.on-select-22"
+    ],
+    "SXX_GameCards_init_select": [
+      "LevelFrozenLandsRevisitedIntroBattle01a.on-select-23"
+    ],
+    "SXX_GameDice_init_select": [
+      "LevelFrozenLandsRevisitedIntroBattle01a.on-select-24"
+    ],
+    "SXX_GameCups_init_select": [
+      "LevelFrozenLandsRevisitedIntroBattle01a.on-select-25"
+    ],
+    "R02_Indulf_turn": [
+      "LevelVillageRaid01b.on-init"
+    ],
+    "R02_Lexa_turn": [
+      "LevelVillageRaid02b.on-init"
+    ],
+    "RXX_Sorodon_intro": [
+      "LevelVillageRaid02c.on-exit"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ]
+  },
+  "follow_up_destinations": {
+    "LevelSorodonRatmen01a": [
+      "LevelFrozenLandsRevisitedIntroBattle01a.on-select-2"
+    ],
+    "LevelSorodon01": [
+      "LevelVillageRaid02c.on-exit"
+    ]
+  },
+  "dynamic_exits": {
+    "LevelFrozenLandsRevisited02b.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "source_only_keys_in_scope": [],
+  "new_content_entries": 305,
+  "source_main_level_entries": 2420,
+  "source_dialogue_entries": 1290,
+  "separate_expansion_level_entries": 616,
+  "limits": [
+    "Skip-intro destination and later Sorodon levels remain outside this batch.",
+    "Static commands and serialized names do not establish runtime triggers, rewards or layout.",
+    "Shared debug minigames retain their existing shared coverage; script-generated English is separate."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

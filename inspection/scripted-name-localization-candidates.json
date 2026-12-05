@@ -1,0 +1,1396 @@
+{
+  "date": "2026-12-01",
+  "basis": "Current independent dialogue XML speaker fields joined to current Chinese runtime keys; not obsolete English properties",
+  "candidate_only": true,
+  "not_loaded_by_build": true,
+  "entries": [
+    {
+      "source_name": "Angela",
+      "display_spelling": "Angela",
+      "current_dialogue_candidates": [
+        "安吉拉"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "安吉拉",
+          "key": "N01_AirElemental_death.conversations.1.name",
+          "archive": "aof4-newseapeople-dlc.zip",
+          "resource": "com/aof/resource/conversation/N01_AirElemental_death.xml"
+        },
+        {
+          "chinese": "安吉拉",
+          "key": "N01_WaterElemental_death.conversations.1.name",
+          "archive": "aof4-newseapeople-dlc.zip",
+          "resource": "com/aof/resource/conversation/N01_WaterElemental_death.xml"
+        },
+        {
+          "chinese": "安吉拉",
+          "key": "N02_FireElemental_damage.conversations.1.name",
+          "archive": "aof4-newseapeople-dlc.zip",
+          "resource": "com/aof/resource/conversation/N02_FireElemental_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Balvar",
+      "display_spelling": "Balvar",
+      "current_dialogue_candidates": [
+        "巴尔瓦"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "巴尔瓦",
+          "key": "F02_Announcer_damage.conversations.1.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F02_Announcer_damage.xml"
+        },
+        {
+          "chinese": "巴尔瓦",
+          "key": "F02_Announcer_damage.conversations.2.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F02_Announcer_damage.xml"
+        },
+        {
+          "chinese": "巴尔瓦",
+          "key": "F02_Announcer_death.conversations.1.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F02_Announcer_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Baol",
+      "display_spelling": "Baol",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Baron_Boris",
+      "display_spelling": "Baron Boris",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Bel'Kara",
+      "display_spelling": "Bel'Kara",
+      "current_dialogue_candidates": [
+        "贝尔卡拉"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "贝尔卡拉",
+          "key": "AOF2_Long_time_no_see.conversations.0.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF2_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "贝尔卡拉",
+          "key": "AOF2_Long_time_no_see.conversations.2.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF2_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "贝尔卡拉",
+          "key": "AOF2_Long_time_no_see.conversations.4.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF2_Long_time_no_see.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Bishop",
+      "display_spelling": "Bishop",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Carato",
+      "display_spelling": "Carato",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Clever_Cherry",
+      "display_spelling": "Clever Cherry",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Dan",
+      "display_spelling": "Dan",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Darius",
+      "display_spelling": "Darius",
+      "current_dialogue_candidates": [
+        "达里乌斯"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "达里乌斯",
+          "key": "SGE_BeastmasterAndBard.conversations.0.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_BeastmasterAndBard.xml"
+        },
+        {
+          "chinese": "达里乌斯",
+          "key": "SGE_BeastmasterAndBard.conversations.2.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_BeastmasterAndBard.xml"
+        },
+        {
+          "chinese": "达里乌斯",
+          "key": "SGE_BeastmasterAndBard.conversations.3.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_BeastmasterAndBard.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Den",
+      "display_spelling": "Den",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Dorin",
+      "display_spelling": "Dorin",
+      "current_dialogue_candidates": [
+        "多林"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "多林",
+          "key": "AOF3_Long_time_no_see.conversations.2.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF3_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "多林",
+          "key": "C09_Zellan_death.conversations.1.name",
+          "archive": "aof2-chaos.zip",
+          "resource": "com/aof/resource/conversation/C09_Zellan_death.xml"
+        },
+        {
+          "chinese": "多林",
+          "key": "D02_RatOrZombie_damage.conversations.4.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D02_RatOrZombie_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Edward",
+      "display_spelling": "Edward",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Erin",
+      "display_spelling": "Erin",
+      "current_dialogue_candidates": [
+        "埃林"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "埃林",
+          "key": "AOF3_Long_time_no_see.conversations.3.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF3_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "埃林",
+          "key": "D01_Rat_panic.conversations.2.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D01_Rat_panic.xml"
+        },
+        {
+          "chinese": "埃林",
+          "key": "D02_RatOrZombie_damage.conversations.5.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D02_RatOrZombie_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Felice",
+      "display_spelling": "Felice",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Fin",
+      "display_spelling": "Fin",
+      "current_dialogue_candidates": [
+        "芬"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "芬",
+          "key": "D03_Golem_damage.conversations.1.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D03_Golem_damage.xml"
+        },
+        {
+          "chinese": "芬",
+          "key": "D03_Golem_death.conversations.0.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D03_Golem_death.xml"
+        },
+        {
+          "chinese": "芬",
+          "key": "D03_Golem_death.conversations.1.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D03_Golem_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Franky",
+      "display_spelling": "Franky",
+      "current_dialogue_candidates": [
+        "弗兰基"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "弗兰基",
+          "key": "VXX_Franky_damage.conversations.0.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/VXX_Franky_damage.xml"
+        },
+        {
+          "chinese": "弗兰基",
+          "key": "VXX_Franky_damage.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/VXX_Franky_damage.xml"
+        },
+        {
+          "chinese": "弗兰基",
+          "key": "Z01_Franky_damage.conversations.0.name",
+          "archive": "aof4-zombiefranky-dlc.zip",
+          "resource": "com/aof/resource/conversation/Z01_Franky_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Gilrock",
+      "display_spelling": "Gilrock",
+      "current_dialogue_candidates": [
+        "吉尔洛克"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "吉尔洛克",
+          "key": "C09_Zellan_death.conversations.2.name",
+          "archive": "aof2-chaos.zip",
+          "resource": "com/aof/resource/conversation/C09_Zellan_death.xml"
+        },
+        {
+          "chinese": "吉尔洛克",
+          "key": "D04_ExplosiveBarrel_detonate.conversations.3.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D04_ExplosiveBarrel_detonate.xml"
+        },
+        {
+          "chinese": "吉尔洛克",
+          "key": "D04_Necromancer_death.conversations.1.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D04_Necromancer_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Gimli",
+      "display_spelling": "Gimli",
+      "current_dialogue_candidates": [
+        "吉姆利"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "吉姆利",
+          "key": "AOF3_Long_time_no_see.conversations.0.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF3_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "吉姆利",
+          "key": "AOF3_Long_time_no_see.conversations.1.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF3_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "吉姆利",
+          "key": "D01_Rat_panic.conversations.1.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D01_Rat_panic.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Grandpa",
+      "display_spelling": "Grandpa",
+      "current_dialogue_candidates": [
+        "爷爷"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "爷爷",
+          "key": "D14_DwarfMutant_death.conversations.0.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D14_DwarfMutant_death.xml"
+        },
+        {
+          "chinese": "爷爷",
+          "key": "D14_DwarfMutant_death.conversations.2.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D14_DwarfMutant_death.xml"
+        },
+        {
+          "chinese": "爷爷",
+          "key": "D15_AnimatedArmor_death.conversations.0.name",
+          "archive": "aof3-dwarves.zip",
+          "resource": "com/aof/resource/conversation/D15_AnimatedArmor_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Gunther",
+      "display_spelling": "Gunther",
+      "current_dialogue_candidates": [
+        "冈瑟"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "冈瑟",
+          "key": "W01_Knight_damage.conversations.1.name",
+          "archive": "aof3-werewolf-dlc.zip",
+          "resource": "com/aof/resource/conversation/W01_Knight_damage.xml"
+        },
+        {
+          "chinese": "冈瑟",
+          "key": "W02_Monk_damage.conversations.1.name",
+          "archive": "aof3-werewolf-dlc.zip",
+          "resource": "com/aof/resource/conversation/W02_Monk_damage.xml"
+        },
+        {
+          "chinese": "冈瑟",
+          "key": "W02_RoyalGuard_damage.conversations.1.name",
+          "archive": "aof3-werewolf-dlc.zip",
+          "resource": "com/aof/resource/conversation/W02_RoyalGuard_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Hazelburn",
+      "display_spelling": "Hazelburn",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Hurl",
+      "display_spelling": "Hurl",
+      "current_dialogue_candidates": [
+        "赫尔"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "赫尔",
+          "key": "G05_Dwarf_death.conversations.1.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G05_Dwarf_death.xml"
+        },
+        {
+          "chinese": "赫尔",
+          "key": "G06_Golem_damage.conversations.2.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G06_Golem_damage.xml"
+        },
+        {
+          "chinese": "赫尔",
+          "key": "G06_Skeleton_death.conversations.2.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G06_Skeleton_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Igelia",
+      "display_spelling": "Igelia",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Ikeus",
+      "display_spelling": "Ikeus",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Indulf",
+      "display_spelling": "Indulf",
+      "current_dialogue_candidates": [
+        "因杜尔夫"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "因杜尔夫",
+          "key": "AOF5_Long_time_no_see.conversations.1.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF5_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "因杜尔夫",
+          "key": "AOF5_Long_time_no_see.conversations.4.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF5_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "因杜尔夫",
+          "key": "AOF5_Long_time_no_see.conversations.5.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF5_Long_time_no_see.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Iron_Bark",
+      "display_spelling": "Iron Bark",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Iron_Claw",
+      "display_spelling": "Iron Claw",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Jacob",
+      "display_spelling": "Jacob",
+      "current_dialogue_candidates": [
+        "雅各布"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "雅各布",
+          "key": "H04_Orc_activation.conversations.0.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H04_Orc_activation.xml"
+        },
+        {
+          "chinese": "雅各布",
+          "key": "H04_Orc_activation.conversations.2.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H04_Orc_activation.xml"
+        },
+        {
+          "chinese": "雅各布",
+          "key": "H15_Abomination_damage.conversations.0.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H15_Abomination_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Juggernaut_Golem",
+      "display_spelling": "Juggernaut Golem",
+      "current_dialogue_candidates": [
+        "毁灭魔像"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "毁灭魔像",
+          "key": "V11_TeslaGunner_death2.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V11_TeslaGunner_death2.xml"
+        },
+        {
+          "chinese": "毁灭魔像",
+          "key": "V26_JuggernautGolem_death.conversations.0.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V26_JuggernautGolem_death.xml"
+        },
+        {
+          "chinese": "毁灭魔像",
+          "key": "V26_JuggernautGolem_death.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V26_JuggernautGolem_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Karli",
+      "display_spelling": "Karli",
+      "current_dialogue_candidates": [
+        "卡莉"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "卡莉",
+          "key": "F01_Dryad_damage.conversations.1.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F01_Dryad_damage.xml"
+        },
+        {
+          "chinese": "卡莉",
+          "key": "F01_Footman_panic.conversations.1.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F01_Footman_panic.xml"
+        },
+        {
+          "chinese": "卡莉",
+          "key": "F01_WaspNest_damage.conversations.0.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F01_WaspNest_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Katzok",
+      "display_spelling": "Katzok",
+      "current_dialogue_candidates": [
+        "卡佐克"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "卡佐克",
+          "key": "G01_Goblin_death.conversations.0.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G01_Goblin_death.xml"
+        },
+        {
+          "chinese": "卡佐克",
+          "key": "G01_Katzok_death.conversations.0.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G01_Katzok_death.xml"
+        },
+        {
+          "chinese": "卡佐克",
+          "key": "G01_Monk_damage.conversations.1.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G01_Monk_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "King",
+      "display_spelling": "King",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Knight",
+      "display_spelling": "Knight",
+      "current_dialogue_candidates": [
+        "骑士"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "骑士",
+          "key": "SXX_DarkCastle_Quest4.conversations.1.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DarkCastle_Quest4.xml"
+        },
+        {
+          "chinese": "骑士",
+          "key": "U05_Knight_raise.conversations.1.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U05_Knight_raise.xml"
+        },
+        {
+          "chinese": "骑士",
+          "key": "U05_Knight_raise.conversations.3.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U05_Knight_raise.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Krill",
+      "display_spelling": "Krill",
+      "current_dialogue_candidates": [
+        "克里尔"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "克里尔",
+          "key": "AXX_Undead_intro.conversations.1.name",
+          "archive": "aof-alchemist-dlc.zip",
+          "resource": "com/aof/resource/conversation/AXX_Undead_intro.xml"
+        },
+        {
+          "chinese": "克里尔",
+          "key": "AXX_Undead_intro.conversations.4.name",
+          "archive": "aof-alchemist-dlc.zip",
+          "resource": "com/aof/resource/conversation/AXX_Undead_intro.xml"
+        },
+        {
+          "chinese": "克里尔",
+          "key": "AXX_Undead_intro.conversations.6.name",
+          "archive": "aof-alchemist-dlc.zip",
+          "resource": "com/aof/resource/conversation/AXX_Undead_intro.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Lady_Sara",
+      "display_spelling": "Lady Sara",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Lady_Talomina",
+      "display_spelling": "Lady Talomina",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Les",
+      "display_spelling": "Les",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Lexa",
+      "display_spelling": "Lexa",
+      "current_dialogue_candidates": [
+        "莱克莎"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "莱克莎",
+          "key": "AOF5_Long_time_no_see.conversations.3.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF5_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "莱克莎",
+          "key": "AOF5_Long_time_no_see.conversations.7.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF5_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "莱克莎",
+          "key": "SGE_LovePotion_gain.conversations.0.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_LovePotion_gain.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Lucie",
+      "display_spelling": "Lucie",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Maple_Bark",
+      "display_spelling": "Maple Bark",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Marcos",
+      "display_spelling": "Marcos",
+      "current_dialogue_candidates": [
+        "马科斯"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "马科斯",
+          "key": "H09_PlayerUnit_control.conversations.1.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H09_PlayerUnit_control.xml"
+        },
+        {
+          "chinese": "马科斯",
+          "key": "H10_Orc_death.conversations.6.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H10_Orc_death.xml"
+        },
+        {
+          "chinese": "马科斯",
+          "key": "H11_Battle_prepare.conversations.0.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H11_Battle_prepare.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Naga",
+      "display_spelling": "Naga",
+      "current_dialogue_candidates": [
+        "娜迦"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "娜迦",
+          "key": "V01_Footman_damage.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V01_Footman_damage.xml"
+        },
+        {
+          "chinese": "娜迦",
+          "key": "V01_Peasant_death.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V01_Peasant_death.xml"
+        },
+        {
+          "chinese": "娜迦",
+          "key": "RGE_LexaAndNaga_jealousy.conversations.0.name",
+          "archive": "aof5-ratmen.zip",
+          "resource": "com/aof/resource/conversation/RGE_LexaAndNaga_jealousy.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Nairi",
+      "display_spelling": "Nairi",
+      "current_dialogue_candidates": [
+        "奈丽"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "奈丽",
+          "key": "F02_BalvarOrNairiOrHydra_death.conversations.0.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F02_BalvarOrNairiOrHydra_death.xml"
+        },
+        {
+          "chinese": "奈丽",
+          "key": "F02_BalvarOrNairiOrHydra_death.conversations.1.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F02_BalvarOrNairiOrHydra_death.xml"
+        },
+        {
+          "chinese": "奈丽",
+          "key": "F02_Balvar_panic.conversations.1.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F02_Balvar_panic.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Nazell",
+      "display_spelling": "Nazell",
+      "current_dialogue_candidates": [
+        "纳泽尔"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "纳泽尔",
+          "key": "V04_Wolf_death.conversations.2.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V04_Wolf_death.xml"
+        },
+        {
+          "chinese": "纳泽尔",
+          "key": "V05_Goblin_death.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V05_Goblin_death.xml"
+        },
+        {
+          "chinese": "纳泽尔",
+          "key": "V05_Orc_death.conversations.0.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V05_Orc_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Noea",
+      "display_spelling": "Noea",
+      "current_dialogue_candidates": [
+        "诺娅"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "诺娅",
+          "key": "U04_Banshee_damage.conversations.0.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U04_Banshee_damage.xml"
+        },
+        {
+          "chinese": "诺娅",
+          "key": "U04_Banshee_damage.conversations.2.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U04_Banshee_damage.xml"
+        },
+        {
+          "chinese": "诺娅",
+          "key": "U04_Banshee_damage.conversations.3.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U04_Banshee_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Pawn",
+      "display_spelling": "Pawn",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Queen",
+      "display_spelling": "Queen",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Rizza",
+      "display_spelling": "Rizza",
+      "current_dialogue_candidates": [
+        "莉扎"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "莉扎",
+          "key": "QXX_Rizza_join_select.conversations.0.name",
+          "archive": "aof5-quickfemaleassassin-dlc.zip",
+          "resource": "com/aof/resource/conversation/QXX_Rizza_join_select.xml"
+        },
+        {
+          "chinese": "莉扎",
+          "key": "QXX_Rizza_join_select.conversations.2.name",
+          "archive": "aof5-quickfemaleassassin-dlc.zip",
+          "resource": "com/aof/resource/conversation/QXX_Rizza_join_select.xml"
+        },
+        {
+          "chinese": "莉扎",
+          "key": "QXX_Rizza_join_select.conversations.4.name",
+          "archive": "aof5-quickfemaleassassin-dlc.zip",
+          "resource": "com/aof/resource/conversation/QXX_Rizza_join_select.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Rook",
+      "display_spelling": "Rook",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Royal_Guard",
+      "display_spelling": "Royal Guard",
+      "current_dialogue_candidates": [
+        "皇家卫士"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "皇家卫士",
+          "key": "H05_Zombie_death.conversations.0.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H05_Zombie_death.xml"
+        },
+        {
+          "chinese": "皇家卫士",
+          "key": "H05_Zombie_death.conversations.3.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H05_Zombie_death.xml"
+        },
+        {
+          "chinese": "皇家卫士",
+          "key": "H06_Goblin_activation.conversations.0.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/H06_Goblin_activation.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Scorchwood",
+      "display_spelling": "Scorchwood",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sea_Diver",
+      "display_spelling": "Sea Diver",
+      "current_dialogue_candidates": [
+        "潜海者"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "潜海者",
+          "key": "AOF4_Long_time_no_see.conversations.2.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF4_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "潜海者",
+          "key": "V01_Footman_death.conversations.1.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/V01_Footman_death.xml"
+        },
+        {
+          "chinese": "潜海者",
+          "key": "VXX_Clue_CrulIsland_info.conversations.10.name",
+          "archive": "aof4-vampirehunter.zip",
+          "resource": "com/aof/resource/conversation/VXX_Clue_CrulIsland_info.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sea_Diver_Fisher",
+      "display_spelling": "Sea Diver Fisher",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sir_Austin",
+      "display_spelling": "Sir Austin",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sir_Edward",
+      "display_spelling": "Sir Edward",
+      "current_dialogue_candidates": [
+        "爱德华爵士"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "爱德华爵士",
+          "key": "HXX_Please_review_us.conversations.0.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/HXX_Please_review_us.xml"
+        },
+        {
+          "chinese": "爱德华爵士",
+          "key": "HXX_Please_review_us.conversations.1.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/HXX_Please_review_us.xml"
+        },
+        {
+          "chinese": "爱德华爵士",
+          "key": "HXX_Please_review_us.conversations.2.name",
+          "archive": "aof-human.zip",
+          "resource": "com/aof/resource/conversation/HXX_Please_review_us.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sir_Gerry",
+      "display_spelling": "Sir Gerry",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sir_Lucan",
+      "display_spelling": "Sir Lucan",
+      "current_dialogue_candidates": [
+        "卢坎爵士"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "卢坎爵士",
+          "key": "U08_Krill_death.conversations.0.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U08_Krill_death.xml"
+        },
+        {
+          "chinese": "卢坎爵士",
+          "key": "U08_Krill_death.conversations.1.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U08_Krill_death.xml"
+        },
+        {
+          "chinese": "卢坎爵士",
+          "key": "U08_SirLucan_damage.conversations.0.name",
+          "archive": "aof-undead.zip",
+          "resource": "com/aof/resource/conversation/U08_SirLucan_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sir_Percival",
+      "display_spelling": "Sir Percival",
+      "current_dialogue_candidates": [
+        "珀西瓦尔爵士"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "珀西瓦尔爵士",
+          "key": "AOF2_Long_time_no_see.conversations.1.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF2_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "珀西瓦尔爵士",
+          "key": "AOF2_Long_time_no_see.conversations.3.name",
+          "archive": "aof.jar",
+          "resource": "com/aof/resource/conversation/AOF2_Long_time_no_see.xml"
+        },
+        {
+          "chinese": "珀西瓦尔爵士",
+          "key": "C04_Knight_damage.conversations.1.name",
+          "archive": "aof2-chaos.zip",
+          "resource": "com/aof/resource/conversation/C04_Knight_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Slurpy",
+      "display_spelling": "Slurpy",
+      "current_dialogue_candidates": [
+        "斯勒皮"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "斯勒皮",
+          "key": "FXX_Slurpy_death.conversations.0.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/FXX_Slurpy_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Sobor",
+      "display_spelling": "Sobor",
+      "current_dialogue_candidates": [
+        "索博尔"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "索博尔",
+          "key": "F16_Sobor_damage.conversations.0.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F16_Sobor_damage.xml"
+        },
+        {
+          "chinese": "索博尔",
+          "key": "F16_Sobor_damage.conversations.2.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F16_Sobor_damage.xml"
+        },
+        {
+          "chinese": "索博尔",
+          "key": "F16_Sobor_death.conversations.0.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F16_Sobor_death.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Talnes",
+      "display_spelling": "Talnes",
+      "current_dialogue_candidates": [
+        "塔尔尼斯"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "塔尔尼斯",
+          "key": "SXX_TransmuterLab_Talnes_leave.conversations.0.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_TransmuterLab_Talnes_leave.xml"
+        },
+        {
+          "chinese": "塔尔尼斯",
+          "key": "SXX_TransmuterLab_Talnes_leave.conversations.1.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_TransmuterLab_Talnes_leave.xml"
+        },
+        {
+          "chinese": "塔尔尼斯",
+          "key": "SXX_TransmuterLab_Talnes_leave.conversations.2.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_TransmuterLab_Talnes_leave.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Tayah",
+      "display_spelling": "Tayah",
+      "current_dialogue_candidates": [
+        "泰娅"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "泰娅",
+          "key": "SGE_BeastmasterAndBard.conversations.1.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_BeastmasterAndBard.xml"
+        },
+        {
+          "chinese": "泰娅",
+          "key": "SGE_BeastmasterAndBard.conversations.4.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_BeastmasterAndBard.xml"
+        },
+        {
+          "chinese": "泰娅",
+          "key": "SGE_BeastmasterAndBard.conversations.7.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SGE_BeastmasterAndBard.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Taz",
+      "display_spelling": "Taz",
+      "current_dialogue_candidates": [
+        "塔兹"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "塔兹",
+          "key": "SXX_Cow_death.conversations.1.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_Cow_death.xml"
+        },
+        {
+          "chinese": "塔兹",
+          "key": "SXX_Cow_death.conversations.2.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_Cow_death.xml"
+        },
+        {
+          "chinese": "塔兹",
+          "key": "G06_Minotaur_damage.conversations.0.name",
+          "archive": "aof2-greenskins.zip",
+          "resource": "com/aof/resource/conversation/G06_Minotaur_damage.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Teri",
+      "display_spelling": "Teri",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Tom",
+      "display_spelling": "Tom",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Turwick",
+      "display_spelling": "Turwick",
+      "current_dialogue_candidates": [],
+      "status": "needs_context_review",
+      "examples": [],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Vladamir",
+      "display_spelling": "Vladamir",
+      "current_dialogue_candidates": [
+        "弗拉达米尔"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "弗拉达米尔",
+          "key": "SXX_DarkCastle_Quest0.conversations.2.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DarkCastle_Quest0.xml"
+        },
+        {
+          "chinese": "弗拉达米尔",
+          "key": "SXX_DarkCastle_Quest0.conversations.4.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DarkCastle_Quest0.xml"
+        },
+        {
+          "chinese": "弗拉达米尔",
+          "key": "SXX_DarkCastle_Quest0.conversations.8.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DarkCastle_Quest0.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Zarah",
+      "display_spelling": "Zarah",
+      "current_dialogue_candidates": [
+        "扎拉"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "扎拉",
+          "key": "SXX_DancerQuest_join.conversations.0.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DancerQuest_join.xml"
+        },
+        {
+          "chinese": "扎拉",
+          "key": "SXX_DancerQuest_join.conversations.1.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DancerQuest_join.xml"
+        },
+        {
+          "chinese": "扎拉",
+          "key": "SXX_DancerQuest_join.conversations.2.name",
+          "archive": "aof-data.zip",
+          "resource": "com/aof/resource/conversation/SXX_DancerQuest_join.xml"
+        }
+      ],
+      "production_mapping": false
+    },
+    {
+      "source_name": "Zellan",
+      "display_spelling": "Zellan",
+      "current_dialogue_candidates": [
+        "泽兰"
+      ],
+      "status": "existing_dialogue_candidate",
+      "examples": [
+        {
+          "chinese": "泽兰",
+          "key": "C09_Zellan_death.conversations.0.name",
+          "archive": "aof2-chaos.zip",
+          "resource": "com/aof/resource/conversation/C09_Zellan_death.xml"
+        },
+        {
+          "chinese": "泽兰",
+          "key": "C10_Zellan_activation.conversations.0.name",
+          "archive": "aof2-chaos.zip",
+          "resource": "com/aof/resource/conversation/C10_Zellan_activation.xml"
+        },
+        {
+          "chinese": "泽兰",
+          "key": "F19_Azil_turn.conversations.0.name",
+          "archive": "aof3-forest.zip",
+          "resource": "com/aof/resource/conversation/F19_Azil_turn.xml"
+        }
+      ],
+      "production_mapping": false
+    }
+  ]
+}

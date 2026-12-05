@@ -1,0 +1,445 @@
+{
+  "game_version": "11.0.5",
+  "archive": "aof-data.zip",
+  "files": [
+    {
+      "source": "shared-game-cups.xml",
+      "sha256": "9ca6e15cbd138e915e5c1a6b2c0ba32c6234ce1066f26c0973fa8ee6bc5f22bc",
+      "rules": [
+        {
+          "variables": [
+            "game-cups-result"
+          ],
+          "old": "first",
+          "key": "CUP_FIRST",
+          "fragment": false,
+          "count": 3
+        },
+        {
+          "variables": [
+            "game-cups-result"
+          ],
+          "old": "second",
+          "key": "CUP_SECOND",
+          "fragment": false,
+          "count": 3
+        },
+        {
+          "variables": [
+            "game-cups-result"
+          ],
+          "old": "third",
+          "key": "CUP_THIRD",
+          "fragment": false,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "source": "shared-game-cards.xml",
+      "sha256": "e11420be9f609b435734078e160976dc1a28192339001b6ed6e2dde9ac02c4da",
+      "rules": [
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'ACE'",
+          "key": "CARD_ACE",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'KING'",
+          "key": "CARD_KING",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'QUEEN'",
+          "key": "CARD_QUEEN",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'JACK'",
+          "key": "CARD_JACK",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'NINE'",
+          "key": "CARD_NINE",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'EIGHT'",
+          "key": "CARD_EIGHT",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-player-card-label-A",
+            "game-cards-player-card-label-B",
+            "game-cards-player-card-label-C",
+            "game-cards-player-card-label-D",
+            "game-cards-cpu-hand-rank-card-label",
+            "game-cards-player-hand-label",
+            "game-cards-player-hand-rank-card-label"
+          ],
+          "old": "'SEVEN'",
+          "key": "CARD_SEVEN",
+          "fragment": true,
+          "count": 7
+        },
+        {
+          "variables": [
+            "game-cards-cpu-exchanges-count-label"
+          ],
+          "old": "Gambler_exchanged_no_cards",
+          "key": "EXCHANGE_0",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-cards-cpu-exchanges-count-label"
+          ],
+          "old": "one_card_(+50_gp)",
+          "key": "EXCHANGE_1",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-cards-cpu-exchanges-count-label"
+          ],
+          "old": "two_cards_(+100_gp)",
+          "key": "EXCHANGE_2",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-cards-cpu-exchanges-count-label"
+          ],
+          "old": "three_cards_(+150_gp)",
+          "key": "EXCHANGE_3",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-cards-cpu-exchanges-count-label"
+          ],
+          "old": "four_cards_(+200_gp)",
+          "key": "EXCHANGE_4",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-cards-cpu-hand-rank-label"
+          ],
+          "old": "'HIGHEST_CARD_'.concat(${game-cards-cpu-hand-rank-card-label})",
+          "key": "RANK_HIGHEST_CARD",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-cpu-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-cpu-hand-rank-label"
+          ],
+          "old": "'PAIR_OF_'.concat(${game-cards-cpu-hand-rank-card-label}).concat('S')",
+          "key": "RANK_PAIR_OF",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-cpu-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-cpu-hand-rank-label"
+          ],
+          "old": "'THREE_OF_'.concat(${game-cards-cpu-hand-rank-card-label}).concat('S')",
+          "key": "RANK_THREE_OF",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-cpu-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-cpu-hand-rank-label"
+          ],
+          "old": "'FOUR_OF_'.concat(${game-cards-cpu-hand-rank-card-label}).concat('S')",
+          "key": "RANK_FOUR_OF",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-cpu-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-player-hand-rank-label"
+          ],
+          "old": "'NO_CARD_'.concat(${game-cards-player-hand-rank-card-label})",
+          "key": "RANK_NO_CARD",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-player-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-player-hand-rank-label"
+          ],
+          "old": "'HIGHEST_CARD_'.concat(${game-cards-player-hand-rank-card-label})",
+          "key": "RANK_HIGHEST_CARD",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-player-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-player-hand-rank-label"
+          ],
+          "old": "'PAIR_OF_'.concat(${game-cards-player-hand-rank-card-label}).concat('S')",
+          "key": "RANK_PAIR_OF",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-player-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-player-hand-rank-label"
+          ],
+          "old": "'THREE_OF_'.concat(${game-cards-player-hand-rank-card-label}).concat('S')",
+          "key": "RANK_THREE_OF",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-player-hand-rank-card-label"
+        },
+        {
+          "variables": [
+            "game-cards-player-hand-rank-label"
+          ],
+          "old": "'FOUR_OF_'.concat(${game-cards-player-hand-rank-card-label}).concat('S')",
+          "key": "RANK_FOUR_OF",
+          "fragment": false,
+          "count": 1,
+          "argument": "game-cards-player-hand-rank-card-label"
+        }
+      ]
+    },
+    {
+      "source": "shared-game-roulette.xml",
+      "sha256": "ea8bfc72713a34c5ec002c8be4568f4b728dbf0e274df0773b6588b44b126276",
+      "rules": [
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "1,_2_or_3",
+          "key": "ROULETTE_1_3",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "4,_5_or_6",
+          "key": "ROULETTE_4_6",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "7,_8_or_9",
+          "key": "ROULETTE_7_9",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "10,_11_or_12",
+          "key": "ROULETTE_10_12",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "13,_14_or_15",
+          "key": "ROULETTE_13_15",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "16,_17_or_18",
+          "key": "ROULETTE_16_18",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "19,_20_or_21",
+          "key": "ROULETTE_19_21",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "22,_23_or_24",
+          "key": "ROULETTE_22_24",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "25,_26_or_27",
+          "key": "ROULETTE_25_27",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "28,_29_or_30",
+          "key": "ROULETTE_28_30",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "31,_32_or_33",
+          "key": "ROULETTE_31_33",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "34,_35_or_36",
+          "key": "ROULETTE_34_36",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "Red_(odd_numbers)",
+          "key": "ROULETTE_RED",
+          "fragment": false,
+          "count": 1
+        },
+        {
+          "variables": [
+            "game-roulette-select-numbers-A",
+            "game-roulette-select-numbers-B",
+            "game-roulette-select-numbers-C"
+          ],
+          "old": "Black_(even_numbers)",
+          "key": "ROULETTE_BLACK",
+          "fragment": false,
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "content_entries": {
+    "Level09a": 2,
+    "Level09b": 0,
+    "Level10": 12,
+    "Level11": 1,
+    "H03_Warg_death": 4
+  },
+  "total_added_content_entries": 19,
+  "excluded_internal_xml_fields": [
+    "Level10.text"
+  ],
+  "dialogue_flags_preserved": [
+    "Level10.conversations.1.ignore-focus",
+    "Level10.conversations.3.ignore-focus"
+  ],
+  "reviewed_commands": {
+    "Level09a.on-exit": [
+      "lock-level *",
+      "goto Level09b"
+    ],
+    "Level09b.on-exit": [
+      "goto Level10"
+    ],
+    "Level10.on-init": [
+      "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+      "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+      "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+      "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+      "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,16",
+      "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,16",
+      "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage"
+    ],
+    "Level10.on-win": [
+      "give-unit-experience * 50",
+      "goto Level11"
+    ],
+    "Level10.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "Level10.on-battle-task-1": [
+      "give-item QualityArmorItem"
+    ],
+    "Level10.on-battle-task-2": [
+      "give-gold 200"
+    ],
+    "Level11.on-exit": [
+      "unlock-achievement WolfsProblemAchievement",
+      "give-unit footman Jacob",
+      "give-unit-attribute Jacob Loyal",
+      "give-unit-experience Jacob 278",
+      "goto-world-map"
+    ]
+  },
+  "reviewed_conditions": {
+    "Level10.on-battle-task-1": "(${battle-enemy-race-Wolves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "Level10.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')"
+  },
+  "serialized_board_references": {
+    "H03_Warg_death": 1
+  },
+  "optional_location_checked": true,
+  "text_free_shop_inventory_checked": true,
+  "limits": [
+    "Deadline includes turn ten by script; reward triggers not runtime-tested.",
+    "Dynamic defeat variable remains unchanged; LevelDefeat already translated.",
+    "Seven HXX init dependencies already translated; init references do not establish character availability.",
+    "Recruitment and in-game layout untested."
+  ]
+}

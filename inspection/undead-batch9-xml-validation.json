@@ -1,0 +1,103 @@
+{
+  "level_content_entries": {
+    "Level30": 2,
+    "Level31": 9,
+    "Level32": 1,
+    "Level30b": 0
+  },
+  "dialogue_content_entries": {
+    "U09_Footman_activation": 6,
+    "U09_Paladin_death": 6
+  },
+  "total_added_content_entries": 24,
+  "image_only_indices_preserved": [
+    "Level31.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level31.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_reference_counts": {
+    "U09_Footman_activation": 2,
+    "U09_Paladin_death": 1
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Krill_impatient",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death"
+  ],
+  "reviewed_commands": {
+    "Level30.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 750",
+        null
+      ],
+      [
+        "goto Level30b",
+        null
+      ]
+    ],
+    "Level31.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,24",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level31.on-win": [
+      [
+        "give-unit-experience * 100",
+        null
+      ],
+      [
+        "goto Level32",
+        null
+      ]
+    ],
+    "Level31.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level31.on-battle-task-1": [
+      [
+        "give-item MagicRegenerationPotionItem",
+        null
+      ]
+    ],
+    "Level32.on-exit": [
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level30b.on-exit": [
+      [
+        "goto Level31",
+        null
+      ]
+    ]
+  },
+  "runtime_trigger_behavior": "Not tested; dynamic defeat target preserved."
+}
