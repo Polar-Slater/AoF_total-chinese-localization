@@ -1,0 +1,195 @@
+{
+  "level_content_entries": {
+    "Level35a": 2,
+    "Level36": 10,
+    "Level37": 1,
+    "Level37b": 8,
+    "Level39": 2,
+    "Level35b": 0,
+    "Level38": 0
+  },
+  "dialogue_content_entries": {
+    "U10_Knight_damage": 4,
+    "U10_Knight_death": 4,
+    "U10_Mage_death": 4,
+    "U10_RoyalGuard_death": 6,
+    "UXX_Vision_4": 8
+  },
+  "total_added_content_entries": 49,
+  "image_only_indices_preserved": [
+    "UXX_Vision_4.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level36.text: internal battle summary absent from English properties",
+    "Level37b.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_reference_counts": {
+    "U10_Attack_on_Northfay": {
+      "U10_Knight_damage": 2,
+      "U10_Mage_death": 2,
+      "U10_RoyalGuard_death": 3
+    },
+    "U10_Black_Knights": {
+      "U10_Knight_death": 1
+    }
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Krill_impatient",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death",
+    "UXX_Vision_4"
+  ],
+  "reviewed_commands": {
+    "Level35a.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 1000",
+        null
+      ],
+      [
+        "goto Level35b",
+        null
+      ]
+    ],
+    "Level36.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnTurn,UXX_Krill_impatient,28",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level36.on-win": [
+      [
+        "give-unit-experience * 150",
+        null
+      ],
+      [
+        "goto Level37",
+        null
+      ]
+    ],
+    "Level36.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level36.on-battle-task-1": [
+      [
+        "give-item MagicalHourglassItem",
+        null
+      ]
+    ],
+    "Level36.on-battle-task-2": [
+      [
+        "give-gold 1000",
+        null
+      ]
+    ],
+    "Level37.on-exit": [
+      [
+        "goto Level37b",
+        null
+      ]
+    ],
+    "Level37b.on-win": [
+      [
+        "unlock-level Level39",
+        null
+      ],
+      [
+        "unlock-level Level45",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_4",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level37b.on-lose": [
+      [
+        "unlock-level Level39",
+        null
+      ],
+      [
+        "unlock-level Level45",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_4",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level39.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-veteran blackknight Baron_Boris",
+        null
+      ],
+      [
+        "give-regular blackknight Sir_Austin",
+        null
+      ],
+      [
+        "give-regular blackknight Sir_Gerry",
+        null
+      ],
+      [
+        "unlock-level Level41",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level35b.on-exit": [
+      [
+        "goto Level36",
+        null
+      ]
+    ],
+    "Level38.on-exit": [
+      [
+        "goto Level39",
+        null
+      ]
+    ]
+  },
+  "reviewed_task_conditions": {
+    "on-battle-task-1": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_20)",
+    "on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_20)"
+  },
+  "runtime_trigger_behavior": "Not tested; optional recruitment, conditional vision and dynamic defeat target preserved."
+}

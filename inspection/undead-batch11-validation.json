@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-26",
+  "added_content_entries": 49,
+  "added_by_resource": {
+    "undeadcampaign": 23,
+    "undeadcampaign-conversations": 26
+  },
+  "campaign_content_entries": 502,
+  "campaign_source_content_entries": 732,
+  "campaign_percent": 68.6,
+  "remaining_campaign_entries": 230,
+  "complete_new_level_groups": 5,
+  "complete_new_dialogue_groups": 5,
+  "image_only_indices_preserved": [
+    "UXX_Vision_4.conversations.0"
+  ],
+  "previous_campaign_content_entries_preserved": 453,
+  "other_editable_properties_files_preserved": 84,
+  "other_runtime_properties_files_preserved": 16,
+  "java_decoded_entries": 10315,
+  "english_fallback_entries_checked": 1987,
+  "fallback_by_resource": {
+    "undeadcampaign": 120,
+    "undeadcampaign-conversations": 110,
+    "vampirehuntercampaign-conversations": 1757
+  },
+  "four_font_styles_and_engine_symbols_passed": true,
+  "inventory_fixture_required_height": 497,
+  "inventory_fixture_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "description_utf8_bytes_trimmed": 3803,
+  "description_tables_balanced": true,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false,
+  "shop_transitions_tasks_vision_and_optional_recruitment_checked": true,
+  "serialized_dialogue_name_references_checked": 8
+}

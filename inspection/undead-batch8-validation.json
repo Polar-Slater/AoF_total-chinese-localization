@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-26",
+  "added_content_entries": 28,
+  "added_by_resource": {
+    "undeadcampaign": 12,
+    "undeadcampaign-conversations": 16
+  },
+  "campaign_content_entries": 421,
+  "campaign_source_content_entries": 732,
+  "campaign_percent": 57.5,
+  "remaining_campaign_entries": 311,
+  "complete_new_level_groups": 4,
+  "complete_new_dialogue_groups": 3,
+  "textless_shop_checked": "Level25; actual Level24 route bypasses this definition",
+  "image_only_indices_preserved": [
+    "Level27.conversations.0",
+    "UXX_Vision_3.conversations.0"
+  ],
+  "board_dialogue_references_checked": 2,
+  "observer_battle_identical_win_loss_routes_checked": true,
+  "ask_for_review_command_preserved": true,
+  "previous_campaign_content_entries_preserved": 393,
+  "other_editable_properties_files_preserved": 84,
+  "other_runtime_properties_files_preserved": 16,
+  "java_decoded_entries": 10234,
+  "english_fallback_entries_checked": 2068,
+  "fallback_by_resource": {
+    "undeadcampaign": 157,
+    "undeadcampaign-conversations": 154,
+    "vampirehuntercampaign-conversations": 1757
+  },
+  "four_font_styles_and_engine_symbols_passed": true,
+  "inventory_fixture_required_height": 497,
+  "inventory_fixture_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "description_utf8_bytes_trimmed": 3803,
+  "description_tables_balanced": true,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false
+}

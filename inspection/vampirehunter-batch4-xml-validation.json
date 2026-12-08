@@ -1,0 +1,1125 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 541,
+  "new_level_entries": 325,
+  "new_dialogue_entries": 216,
+  "existing_entries_in_checked_groups": 34,
+  "level_counts": {
+    "LevelGroganRoadBandits01": 8,
+    "LevelGroganRoadBandits02": 21,
+    "LevelGroganRoadBandits03": 5,
+    "LevelGroganTavernRogues01": 26,
+    "LevelGroganTavernRogues02": 18,
+    "LevelGrogan01": 16,
+    "LevelGrogan02": 24,
+    "LevelGrogan03": 37,
+    "LevelGrogan04": 1,
+    "LevelGrogan05": 16,
+    "LevelGrogan06": 1,
+    "LevelGroganFortress01": 25,
+    "LevelGroganFortress02": 9,
+    "LevelGroganFortress03": 6,
+    "LevelGroganFortress04": 9,
+    "LevelGroganFortress05": 7,
+    "LevelGroganFortress05b": 1,
+    "LevelGroganFortress06": 1,
+    "LevelGroganFortress08": 27,
+    "LevelBlacksmithGilrock01": 28,
+    "LevelBlacksmithGilrock02": 6,
+    "LevelBlacksmithGilrock03": 31,
+    "LevelBlacksmithGilrock04": 1,
+    "LevelDefeatGrogan": 1
+  },
+  "dialogue_counts": {
+    "V06_DwarvenRogue_damage": 6,
+    "V06_DwarvenRogue_death": 6,
+    "V06_DwarvenRogue_turn": 4,
+    "V06_DwarvenWarrior_damage": 4,
+    "V11_DwarfMine_activation": 8,
+    "V11_DwarfWarrior_damage": 12,
+    "V11_DwarfWarrior_death": 8,
+    "V11_Gunner_death": 4,
+    "V11_TeslaGunner_death": 4,
+    "V12_Angela_damage": 4,
+    "V12_ElderFungusoid_death": 8,
+    "V12_Fungusoid_damage": 6,
+    "V12_Fungusoid_death": 10,
+    "V12_Slime_death": 6,
+    "V13_Grogan_death": 10,
+    "V13_IronGolem_death": 4,
+    "V13_IronGolem_turn": 2,
+    "V13_Nazell_damage": 8,
+    "V14_Angela_damage": 4,
+    "V14_InsectoidBrute_death": 6,
+    "V14_InsectoidHunter_damage": 8,
+    "V14_Insectoid_death": 4,
+    "V22_Angela_damage": 8,
+    "V22_Gilrock_damage": 4,
+    "V22_Gilrock_turn": 12,
+    "V22_Nazell_damage": 6,
+    "VXX_Angela_damage": 4,
+    "VXX_Angela_damage2": 6,
+    "VXX_Angela_impatient": 6,
+    "VXX_Clue_gain": 2,
+    "VXX_Franky_damage": 4,
+    "VXX_Gilrock_Gunther_welcome": 32,
+    "VXX_GroganFortress_earthquake": 6,
+    "VXX_GroganFortress_wounds": 2,
+    "VXX_IronGolem_damage": 4,
+    "VXX_Nazell_damage": 4,
+    "VXX_Nazell_damage2": 4,
+    "VXX_NextClue_info": 10
+  },
+  "text_free_levels": [],
+  "triggers": {
+    "LevelGroganRoadBandits01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganRoadBandits02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganRoadBandits02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,20",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganRoadBandits02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 40",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganRoadBandits03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganRoadBandits02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganRoadBandits02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Essence of Life: All Dwarves are dead before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganRoadBandits03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganTavernRogues01.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganTavernRogues01.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganTavernRogues02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganTavernRogues01.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganTavernRogues01.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "1000 gp: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganTavernRogues02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-grogan-state 2",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGrogan02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGrogan03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatGrogan",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Fire Rune Stone: Eliminate all Tesla Gunners before turn ten",
+      "condition": "(${battle-enemy-type-dwarfteslagunner-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "1000 gp: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelGrogan04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan04.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelGrogan05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V12_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,20",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGrogan06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatGrogan",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Helmet of Haste: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item HelmetOfHasteItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Armour of Haste: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item ArmorOfHasteItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan06.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelGroganFortress01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelKnightInDistress01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganFortress02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,V13_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,32",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganFortress03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatGrogan",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation VXX_GroganFortress_earthquake",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Escape out the main entrance!",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress08",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-2": {
+      "type": "on-select-2",
+      "executions-limit": "1",
+      "text": "Search the lower keep for clues.",
+      "icon-attribute": "claustrophobia.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-3": {
+      "type": "on-select-3",
+      "executions-limit": "1",
+      "text": "Search the middle keep for clues.",
+      "icon-attribute": "claustrophobia.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-4": {
+      "type": "on-select-4",
+      "executions-limit": "1",
+      "text": "Search the upper keep for clues.",
+      "icon-attribute": "claustrophobia.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress04.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-item MechanicHeartItem",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-MechanicHeart-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganFortress03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress05b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V14_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress05b.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganFortress03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress05b.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatGrogan",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress05b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Ruby: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress06.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-unit-permanent-wound * 3",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_GroganFortress_wounds",
+          "condition": null
+        },
+        {
+          "command": "goto LevelGroganFortress03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress08.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level LevelGroganTavernRogues01",
+          "condition": null
+        },
+        {
+          "command": "lock-level LevelGroganRoadBandits01",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-grogan-state 9",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_NextClue_info",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "add-units-cache A * true",
+          "condition": null
+        },
+        {
+          "command": "remove-units-but-heroes * false",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBlacksmithGilrock02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V22_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,V22_Nazell_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBlacksmithGilrock03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "give-unit-experience * 100",
+          "condition": null
+        },
+        {
+          "command": "retrieve-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "clear-units-cache A",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBlacksmithGilrock03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Gold Bar: Win battle before turn eight",
+      "condition": "(${battle-enemy-type-dwarflord-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem GoldBarItem GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Hammer of Strength: Destroy Anvil before turn four",
+      "condition": "(${battle-enemy-type-anvil-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct HammerOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelBlacksmithGilrock04",
+          "condition": null
+        },
+        {
+          "command": "give-item HandCannonPistolItem",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock04.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation VXX_Gilrock_Gunther_welcome",
+          "condition": "(${hero-Angela-type}!='')AND(${hero-Gunther-type}!='')"
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock04.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDefeatGrogan.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-achievement BattleLostAchievement",
+          "condition": null
+        },
+        {
+          "command": "end-game",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelGroganFortress03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Escape out the main entrance!",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress08",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-2": {
+      "type": "on-select-2",
+      "executions-limit": "1",
+      "text": "Search the lower keep for clues.",
+      "icon-attribute": "claustrophobia.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-3": {
+      "type": "on-select-3",
+      "executions-limit": "1",
+      "text": "Search the middle keep for clues.",
+      "icon-attribute": "claustrophobia.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress03.on-select-4": {
+      "type": "on-select-4",
+      "executions-limit": "1",
+      "text": "Search the upper keep for clues.",
+      "icon-attribute": "claustrophobia.png",
+      "commands": [
+        {
+          "command": "goto LevelGroganFortress06",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelGroganRoadBandits02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Essence of Life: All Dwarves are dead before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganTavernRogues01.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "1000 gp: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Fire Rune Stone: Eliminate all Tesla Gunners before turn ten",
+      "condition": "(${battle-enemy-type-dwarfteslagunner-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "1000 gp: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Helmet of Haste: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item HelmetOfHasteItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGrogan05.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Armour of Haste: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-item ArmorOfHasteItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-item DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGroganFortress05b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Ruby: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Gold Bar: Win battle before turn eight",
+      "condition": "(${battle-enemy-type-dwarflord-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem GoldBarItem GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBlacksmithGilrock02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Hammer of Strength: Destroy Anvil before turn four",
+      "condition": "(${battle-enemy-type-anvil-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct HammerOfStrengthItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {},
+  "board_dialogue_name_occurrences": {
+    "V06_Road_Bandits_I.brd": {
+      "V06_DwarvenRogue_damage": 1,
+      "V06_DwarvenRogue_death": 1,
+      "V06_DwarvenRogue_turn": 1,
+      "V06_DwarvenWarrior_damage": 1
+    },
+    "V06_Road_Bandits_II.brd": {
+      "V06_DwarvenRogue_damage": 1,
+      "V06_DwarvenRogue_death": 1,
+      "V06_DwarvenWarrior_damage": 1
+    },
+    "V11_Mine_Entrance_I.brd": {
+      "V11_TeslaGunner_death": 2,
+      "V11_DwarfWarrior_damage": 2,
+      "V11_DwarfWarrior_death": 3,
+      "V11_DwarfMine_activation": 9,
+      "V11_Gunner_death": 2
+    },
+    "V12_Fungusoids_Tunnel.brd": {
+      "V12_Slime_death": 1,
+      "V12_ElderFungusoid_death": 1,
+      "V12_Fungusoid_death": 2,
+      "V12_Fungusoid_damage": 2
+    },
+    "V13_Grogan_Fight.brd": {
+      "VXX_IronGolem_damage": 2,
+      "V13_IronGolem_turn": 6,
+      "V13_Grogan_death": 1,
+      "V13_IronGolem_death": 6
+    },
+    "V14_Mine_Escape.brd": {
+      "V14_Insectoid_death": 4,
+      "V14_InsectoidHunter_damage": 2,
+      "V14_InsectoidBrute_death": 2
+    },
+    "V22_Gilrock_Workshop.brd": {
+      "V22_Gilrock_turn": 1,
+      "V22_Gilrock_damage": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "VXX_Angela_damage": [
+      "LevelGroganRoadBandits02.on-init",
+      "LevelGroganTavernRogues01.on-init"
+    ],
+    "VXX_Nazell_damage": [
+      "LevelGroganRoadBandits02.on-init",
+      "LevelGroganTavernRogues01.on-init",
+      "LevelGrogan02.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelGroganRoadBandits02.on-init",
+      "LevelGroganTavernRogues01.on-init",
+      "LevelGrogan02.on-init",
+      "LevelGrogan05.on-init",
+      "LevelGroganFortress02.on-init",
+      "LevelGroganFortress05b.on-init",
+      "LevelBlacksmithGilrock02.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelGroganRoadBandits02.on-init",
+      "LevelGroganTavernRogues01.on-init",
+      "LevelGrogan02.on-init",
+      "LevelGrogan05.on-init",
+      "LevelGroganFortress02.on-init",
+      "LevelGroganFortress05b.on-init",
+      "LevelBlacksmithGilrock02.on-init"
+    ],
+    "VXX_Angela_damage2": [
+      "LevelGrogan02.on-init",
+      "LevelGroganFortress02.on-init"
+    ],
+    "V12_Angela_damage": [
+      "LevelGrogan05.on-init"
+    ],
+    "VXX_Nazell_damage2": [
+      "LevelGrogan05.on-init",
+      "LevelGroganFortress05b.on-init"
+    ],
+    "V13_Nazell_damage": [
+      "LevelGroganFortress02.on-init"
+    ],
+    "VXX_GroganFortress_earthquake": [
+      "LevelGroganFortress03.on-init"
+    ],
+    "VXX_Clue_gain": [
+      "LevelGroganFortress04.on-exit"
+    ],
+    "V14_Angela_damage": [
+      "LevelGroganFortress05b.on-init"
+    ],
+    "VXX_GroganFortress_wounds": [
+      "LevelGroganFortress06.on-exit"
+    ],
+    "VXX_NextClue_info": [
+      "LevelGroganFortress08.on-exit"
+    ],
+    "V22_Angela_damage": [
+      "LevelBlacksmithGilrock02.on-init"
+    ],
+    "V22_Nazell_damage": [
+      "LevelBlacksmithGilrock02.on-init"
+    ],
+    "VXX_Gilrock_Gunther_welcome": [
+      "LevelBlacksmithGilrock04.on-init"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {
+    "LevelKnightInDistress01": [
+      "LevelGrogan06.on-exit"
+    ]
+  },
+  "dynamic_exits": {
+    "LevelGroganRoadBandits02.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelGroganTavernRogues01.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "images": [],
+  "flags": [
+    "V13_Grogan_death.conversations.1.ignore-dead",
+    "V13_Grogan_death.conversations.2.ignore-dead",
+    "V13_Grogan_death.conversations.4.ignore-dead",
+    "V13_IronGolem_death.conversations.1.ignore-dead",
+    "V13_Nazell_damage.conversations.2.ignore-dead",
+    "V22_Angela_damage.conversations.2.ignore-dead",
+    "V22_Angela_damage.conversations.3.ignore-dead",
+    "V22_Nazell_damage.conversations.1.ignore-dead",
+    "V22_Nazell_damage.conversations.2.ignore-dead"
+  ],
+  "excluded_internal_fields": [
+    "LevelGroganRoadBandits02.text",
+    "LevelGroganTavernRogues01.text",
+    "LevelGrogan02.text",
+    "LevelGrogan05.text",
+    "LevelGroganFortress02.text",
+    "LevelGroganFortress05b.text",
+    "LevelBlacksmithGilrock02.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "The newly unlocked Knight in Distress storyline remains outside this batch.",
+    "The blacksmith victory and defeat exits are identical; fixed aftermath prose is preserved.",
+    "Road-bandit task text says all Dwarves; the condition tests battle-over. Blacksmith task 1 tests the enemy dwarf-lord count.",
+    "The upper-fortress wound command is recorded without assuming target selection or injury multiplicity at runtime.",
+    "Static checks do not establish runtime battle outcomes, task timing or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

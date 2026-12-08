@@ -1,0 +1,647 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "new_content_entries": 265,
+  "new_level_entries": 185,
+  "new_dialogue_entries": 80,
+  "existing_entries_in_checked_groups": 32,
+  "existing_prelude_entries_checked": 51,
+  "existing_level_entries_checked": 2,
+  "prelude_commands": {
+    "on-init": [
+      {
+        "command": "play-conversation VXX_Tavern_enter",
+        "condition": null
+      },
+      {
+        "command": "play-conversation VXX_Tavern_Balbus_warning",
+        "condition": "(${vampirehunter-campaign-quest-balbus-state}=='1')AND(${vampirehunter-campaign-quest-yazgut-state}=='9')AND(${vampirehunter-campaign-quest-grogan-state}=='9')"
+      },
+      {
+        "command": "set-val vampirehunter-campaign-quest-balbus-state 2",
+        "condition": "(${vampirehunter-campaign-quest-balbus-state}=='1')AND(${vampirehunter-campaign-quest-yazgut-state}=='9')AND(${vampirehunter-campaign-quest-grogan-state}=='9')"
+      }
+    ],
+    "on-day": [
+      {
+        "command": "play-conversation VXX_Tavern_Balbus_capture_select true",
+        "condition": null
+      }
+    ],
+    "on-select-14": [
+      {
+        "command": "play-conversation VXX_Tavern_Balbus_info true",
+        "condition": null
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ]
+  },
+  "level_counts": {
+    "LevelBalbus01": 2,
+    "LevelBalbus02": 25,
+    "LevelBalbus03": 15,
+    "LevelBalbus03b": 0,
+    "LevelBalbus04": 2,
+    "LevelBalbus05": 18,
+    "LevelBalbusHarpy01": 12,
+    "LevelBalbusHarpy02": 2,
+    "LevelBalbusHarpy03": 35,
+    "LevelBalbusHarpy04": 8,
+    "LevelBalbusHarpy05": 40,
+    "LevelBalbusButterportBeach01": 27,
+    "LevelDefeatBalbus": 1
+  },
+  "dialogue_counts": {
+    "V15_Balbus_damage": 6,
+    "V15_Clodius_death": 8,
+    "V15_Cyclops_activation": 4,
+    "V15_Items_unequipped": 2,
+    "V15_Nonus_damage": 6,
+    "V15_Ursus_death": 10,
+    "V16_Balbus_damage": 4,
+    "V16_Fury_death": 4,
+    "V16_Harpy_death": 6,
+    "V17_Angela_damage": 4,
+    "V17_Balbus_damage": 10,
+    "V17_BlackDragon_damage": 16,
+    "VXX_Angela_damage2": 6,
+    "VXX_Angela_impatient": 6,
+    "VXX_Clue_gain": 2,
+    "VXX_Franky_damage": 4,
+    "VXX_Nazell_damage2": 4,
+    "VXX_NextClue_info": 10,
+    "VXX_Tavern_Balbus_info": 14,
+    "VXX_Tavern_Balbus_warning": 26,
+    "VXX_Tavern_Balbus_capture_select": 11
+  },
+  "text_free_levels": [
+    "LevelBalbus03b"
+  ],
+  "triggers": {
+    "LevelBalbus01.on-select-1": {
+      "type": "on-select-1",
+      "text": "(Your sleeping party is captured by a Cyclops gang!)",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Debug: skip",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus02.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "change-gui-style seapeople",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBalbus03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus03.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unequip-items *",
+          "condition": null
+        },
+        {
+          "command": "give-item LifePotionItem 3 true",
+          "condition": null
+        },
+        {
+          "command": "give-item MagicPotionItem 2 true",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBalbus03b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus03b.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "play-conversation V15_Items_unequipped true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus03b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelBalbus04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus04.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus04.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "change-gui-style",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 80",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBalbus05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus04.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "change-gui-style",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDefeatBalbus",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Assassin's Armour and Helmet: Eliminate Balbus before turn eight",
+      "condition": "(${battle-enemy-type-cyclopswar-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct AssassinArmorItem AssassinHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Invulnerability Formula: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item InvulnerabilityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelBalbusHarpy01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBalbusHarpy02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,24",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 60",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBalbusHarpy03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "1000 gp: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Balbus isn't worth it, let's leave.",
+      "description": "Go back to the World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Save his skin, he might know something!",
+      "description": "Follow Balbus into the dark cave.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbusHarpy04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy04.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Angela ConversationOnDamage,V17_Angela_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,40",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy04.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "give-unit-experience * 200",
+          "condition": null
+        },
+        {
+          "command": "give-item DragonScalesItem 3",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBalbusHarpy05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy04.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto LevelDefeatBalbus",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy05.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelBalbusButterportBeach01",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-quest-balbus-state 9",
+          "condition": null
+        },
+        {
+          "command": "give-item SniperPistolItem",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_NextClue_info",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusButterportBeach01.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "set-val vampirehunter-campaign-clue-CrulIsland-counter 1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation VXX_Clue_gain true",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDefeatBalbus.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-achievement BattleLostAchievement",
+          "condition": null
+        },
+        {
+          "command": "end-game",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "choices": {
+    "LevelBalbus01.on-select-1": {
+      "type": "on-select-1",
+      "text": "(Your sleeping party is captured by a Cyclops gang!)",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Debug: skip",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbus02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Balbus isn't worth it, let's leave.",
+      "description": "Go back to the World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Save his skin, he might know something!",
+      "description": "Follow Balbus into the dark cave.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelBalbusHarpy04",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelBalbus04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Assassin's Armour and Helmet: Eliminate Balbus before turn eight",
+      "condition": "(${battle-enemy-type-cyclopswar-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct AssassinArmorItem AssassinHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbus04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Invulnerability Formula: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-item InvulnerabilityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "1000 gp: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBalbusHarpy02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "dialogue_trigger_references": {
+    "VXX_Tavern_Balbus_capture_select.0": {
+      "type": "on-select-1",
+      "level": "LevelBalbus01"
+    },
+    "VXX_Tavern_Balbus_capture_select.1": {
+      "type": "on-select-2",
+      "level": "LevelBalbus01"
+    }
+  },
+  "board_dialogue_name_occurrences": {
+    "V15_Balbus_Ambush.brd": {
+      "V15_Clodius_death": 1,
+      "V15_Ursus_death": 1,
+      "V15_Nonus_damage": 1,
+      "V15_Cyclops_activation": 1,
+      "V15_Balbus_damage": 1
+    },
+    "V16_Harpy_Den.brd": {
+      "V16_Harpy_death": 3,
+      "V16_Fury_death": 3,
+      "V16_Balbus_damage": 1
+    },
+    "V17_Dragon_Cave.brd": {
+      "V17_BlackDragon_damage": 1,
+      "V17_Balbus_damage": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "V15_Items_unequipped": [
+      "LevelBalbus03b.on-init"
+    ],
+    "VXX_Angela_damage2": [
+      "LevelBalbus04.on-init",
+      "LevelBalbusHarpy02.on-init"
+    ],
+    "VXX_Nazell_damage2": [
+      "LevelBalbus04.on-init",
+      "LevelBalbusHarpy02.on-init",
+      "LevelBalbusHarpy04.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelBalbus04.on-init",
+      "LevelBalbusHarpy02.on-init",
+      "LevelBalbusHarpy04.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelBalbus04.on-init",
+      "LevelBalbusHarpy02.on-init",
+      "LevelBalbusHarpy04.on-init"
+    ],
+    "V17_Angela_damage": [
+      "LevelBalbusHarpy04.on-init"
+    ],
+    "VXX_NextClue_info": [
+      "LevelBalbusHarpy05.on-exit"
+    ],
+    "VXX_Clue_gain": [
+      "LevelBalbusButterportBeach01.on-exit"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {},
+  "dynamic_exits": {
+    "LevelBalbusHarpy02.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "images": [
+    "VXX_Tavern_Balbus_capture_select.conversations.0",
+    "VXX_Tavern_Balbus_capture_select.conversations.6"
+  ],
+  "flags": [
+    "V15_Nonus_damage.conversations.2.ignore-dead",
+    "V15_Ursus_death.conversations.1.ignore-dead",
+    "V15_Ursus_death.conversations.3.ignore-dead",
+    "V15_Ursus_death.conversations.4.ignore-dead",
+    "V17_Balbus_damage.conversations.4.ignore-dead",
+    "V17_BlackDragon_damage.conversations.5.ignore-dead"
+  ],
+  "excluded_internal_fields": [
+    "LevelBalbus04.text",
+    "LevelBalbusHarpy02.text",
+    "LevelBalbusHarpy04.text"
+  ],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "The first camp task checks the enemy cyclopswar count; the source label names Balbus.",
+    "The dragon loss routes to the Balbus gang defeat narrative (REP-017); scripts and source meaning are preserved.",
+    "The equipment prompt is translated; unequip target scope and item restoration at runtime are not established.",
+    "The two Harpy task thresholds may both be satisfied by an early win; reward accumulation is runtime-untested.",
+    "Static checks do not establish capture timing, battle outcomes, branch return behavior or layout."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

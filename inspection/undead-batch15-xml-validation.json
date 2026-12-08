@@ -1,0 +1,153 @@
+{
+  "level_content_entries": {
+    "Level52b": 18,
+    "Level53": 21,
+    "Level54": 1,
+    "Level55": 9,
+    "Level56": 2,
+    "Level52c": 0
+  },
+  "dialogue_content_entries": {
+    "U14_Fiend_death": 4,
+    "U14_Fiend_turn": 8,
+    "U14_UndeadKing_death": 14,
+    "U14_Vampire_death": 14
+  },
+  "total_added_content_entries": 91,
+  "image_only_indices_preserved": [
+    "Level55.conversations.0",
+    "Level56.conversations.0"
+  ],
+  "excluded_xml_fields": [
+    "Level53.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_reference_counts": {
+    "U14_Undead_King": {
+      "U14_Fiend_death": 1,
+      "U14_Fiend_turn": 1,
+      "U14_UndeadKing_death": 1,
+      "U14_Vampire_death": 4
+    }
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death"
+  ],
+  "reviewed_commands": {
+    "Level52b.on-select-1": [
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level52b.on-select-2": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "goto Level52c",
+        null
+      ]
+    ],
+    "Level53.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level53.on-win": [
+      [
+        "goto Level54",
+        null
+      ]
+    ],
+    "Level53.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level53.on-battle-task-1": [
+      [
+        "noop",
+        null
+      ]
+    ],
+    "Level54.on-exit": [
+      [
+        "unlock-achievement MarchOfTheDeadAchievement",
+        null
+      ],
+      [
+        "upgrade-unit [+Hero]Krill undeadking",
+        null
+      ],
+      [
+        "set-val krill-conversation-portrait undeadcampaign-undeadking.png",
+        null
+      ],
+      [
+        "goto Level55",
+        null
+      ]
+    ],
+    "Level55.on-exit": [
+      [
+        "set-val show-visions-enabled no",
+        null
+      ],
+      [
+        "give-unit-attribute Krill UndeadCrownItem",
+        null
+      ],
+      [
+        "goto Level56",
+        null
+      ]
+    ],
+    "Level56.on-exit": [
+      [
+        "ask-for-review",
+        null
+      ],
+      [
+        "win-game false",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level52c.on-exit": [
+      [
+        "goto Level53",
+        null
+      ]
+    ]
+  },
+  "reviewed_task_conditions": {
+    "on-battle-task-1": "(${battle-enemy-type-undeadking-count}=='0')"
+  },
+  "ignore_dead_indices_preserved": [
+    "U14_Fiend_turn.conversations.0",
+    "U14_Fiend_turn.conversations.2",
+    "U14_Vampire_death.conversations.0"
+  ],
+  "runtime_trigger_behavior": "Not tested; exploration and final-chapter choices, dynamic defeat target, ending commands and ask-for-review preserved."
+}

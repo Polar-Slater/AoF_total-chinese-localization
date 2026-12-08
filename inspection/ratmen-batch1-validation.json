@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "translated_content_entries": 305,
+  "source_main_campaign_entries": 3710,
+  "progress_percent": 8.2,
+  "level_entries": 241,
+  "source_main_level_entries": 2420,
+  "source_raw_level_entries": 3036,
+  "separate_expansion_level_entries": 616,
+  "dialogue_entries": 64,
+  "source_dialogue_entries": 1290,
+  "complete_dialogue_groups": 10,
+  "xml_nodes_checked": 15,
+  "choices_checked": 6,
+  "battle_tasks": 0,
+  "boards_checked": 4,
+  "serialized_dialogue_name_occurrences": 12,
+  "image_only_indices": 1,
+  "excluded_internal_fields": {
+    "LevelFrozenLandsRevisitedIntroBattle01c.text": "Intro battle Indulf vs. Sir Edward",
+    "LevelFrozenLandsRevisited02b.text": "Indulf (on foot) + weak Undead army VS weak Human army in snowy plain/forest",
+    "LevelVillageRaid01b.text": "Indulf vs. Lexa in village",
+    "LevelVillageRaid02b.text": "Indulf + Lexa VS militia"
+  },
+  "follow_up_destinations_outside_batch": [
+    "LevelSorodonRatmen01a",
+    "LevelSorodon01"
+  ],
+  "previous_editable_properties_byte_identical": 97,
+  "previous_runtime_properties_byte_identical": 29,
+  "runtime_files": 31,
+  "runtime_entries_including_metadata": 20923,
+  "remaining_main_campaign_entries": 3405,
+  "four_font_styles_and_engine_symbols_passed": true,
+  "inventory_fixtures_passed": 3,
+  "inventory_required_height": 497,
+  "inventory_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "description_utf8_bytes": 3353,
+  "campaign_progress_percentage_only": true,
+  "git_diff_check_passed": true,
+  "new_file_whitespace_passed": true,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false,
+  "current_installed_runtime_files": 29,
+  "current_installed_runtime_entries": 20614
+}

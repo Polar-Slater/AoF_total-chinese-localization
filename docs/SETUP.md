@@ -36,6 +36,10 @@ Edit `translation/`, not generated files in `pilot-mod/`. Register main/shared b
 
 ## Prepare a local Workshop package
 
+The minigame batch also needs local XML references. Run `setup_local.py --game 'C:\path\to\AOFTOTAL'` before building after an update. It extracts three hash-checked minigame sources; `build_translation.py` generates the matching XML overrides under `pilot-mod/com/aof/resource/campaign/level/shared/`. These generated files are excluded from Git and must be rebuilt from the user's own installation. Source-version mismatches stop the build for review.
+
+Package the generated XML together with `minigames-en.properties`, `minigames-zh.properties` and the updated shared conversation resource. The English file supplies fallback labels when Chinese is not selected. Copying only Chinese properties will not localize the original script literals.
+
 Create a local item in Workshop Manager first. Use its directory and the actual `owner-user-id` from its `config.xml`:
 
 ```powershell

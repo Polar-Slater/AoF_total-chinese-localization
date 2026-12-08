@@ -1,0 +1,37 @@
+{
+  "level_content_entries": {
+    "Level33": 2
+  },
+  "dialogue_content_entries": {
+    "UXX_Vision_3a": 6
+  },
+  "total_added_content_entries": 8,
+  "image_only_indices_preserved": [
+    "UXX_Vision_3a.conversations.0"
+  ],
+  "excluded_xml_fields": [],
+  "explicit_dialogue_dependencies": [
+    "UXX_Vision_3a"
+  ],
+  "reviewed_commands": {
+    "Level33.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "unlock-level Level35a",
+        null
+      ],
+      [
+        "play-conversation UXX_Vision_3a",
+        "${show-visions-enabled}=='yes'"
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ]
+  },
+  "runtime_trigger_behavior": "Not tested; conditional vision and world-map return preserved."
+}

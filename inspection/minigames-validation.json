@@ -1,0 +1,42 @@
+{
+  "scope": "Script-generated labels, separate from main/shared/campaign entry totals",
+  "translated_labels": 34,
+  "files": [
+    {
+      "source": "shared-game-cups.xml",
+      "source_sha256": "9ca6e15cbd138e915e5c1a6b2c0ba32c6234ce1066f26c0973fa8ee6bc5f22bc",
+      "changed_display_commands": 9,
+      "added_display_lookup_commands": 0,
+      "replaced_literals": 9,
+      "output_sha256": "7eb3ce6f16279b11884701e681cdde6494238272c64caf09abaaf173385f8545"
+    },
+    {
+      "source": "shared-game-cards.xml",
+      "source_sha256": "e11420be9f609b435734078e160976dc1a28192339001b6ed6e2dde9ac02c4da",
+      "changed_display_commands": 21,
+      "added_display_lookup_commands": 30,
+      "replaced_literals": 63,
+      "output_sha256": "1a9bd3ef85f68ace08d726e4d5788ce965f1f565805889e5827849042487d87e"
+    },
+    {
+      "source": "shared-game-roulette.xml",
+      "source_sha256": "ea8bfc72713a34c5ec002c8be4568f4b728dbf0e274df0773b6588b44b126276",
+      "changed_display_commands": 14,
+      "added_display_lookup_commands": 0,
+      "replaced_literals": 14,
+      "output_sha256": "585213d2f3d0bf182a85b3fb76305e5f1d16c697071b55de3b58b2fb5606bfb1"
+    }
+  ],
+  "changed_display_commands": 44,
+  "added_display_lookup_commands": 30,
+  "checks": [
+    "source hashes pinned",
+    "exact replacement counts",
+    "original XML nodes and conditions preserved",
+    "non-display commands unchanged",
+    "all labels used",
+    "matching English fallback and Chinese keys"
+  ],
+  "deployment": "Build does not install; see the latest installation-validation record",
+  "in_game_test": "Deferred; resource precedence and save/resume behavior untested"
+}

@@ -1,0 +1,235 @@
+{
+  "level_content_entries": {
+    "LevelArena01": 8,
+    "LevelArena02": 1,
+    "LevelArena03": 16,
+    "LevelArena04": 6,
+    "LevelTower01": 1,
+    "LevelTower02": 10,
+    "LevelTunnels01": 1,
+    "LevelTunnels02": 6,
+    "LevelTunnels03": 1,
+    "LevelPortal02": 6,
+    "LevelPortal03": 1,
+    "LevelHumanRealm01": 2,
+    "LevelHumanRealm02": 1,
+    "LevelDefeat": 1
+  },
+  "title_and_description_entries": 2,
+  "dialogue_content_entries": {
+    "C01_Yagon_damaged": 6,
+    "C01_Yagon_death": 4,
+    "C02_Slime_damage": 4,
+    "C03_Berserker_damage": 2,
+    "C03_Demonologist_damage": 4
+  },
+  "new_content_entries": 83,
+  "source_content_entries": 889,
+  "excluded_internal_fields": [
+    "LevelArena03.text",
+    "LevelPortal02.text",
+    "LevelTower02.text",
+    "LevelTunnels02.text"
+  ],
+  "choices": {
+    "LevelArena01.on-select-1": [
+      "set-val tutorial yes",
+      "give-unit succubus Bel'Kara true",
+      "give-unit-attribute BelKara Hero,1",
+      "give-unit-attribute BelKara SeductionSpell",
+      "give-unit-attribute BelKara Unbreakable",
+      "give-unit-attribute BelKara FireStarter",
+      "give-unit-attribute BelKara DisableCapture",
+      "give-veteran berserker Carato true",
+      "remove-unit-attribute Carato Berserker",
+      "give-unit-attribute Carato CampaignBonusMaxHitPoints,3",
+      "give-unit-attribute Carato ChaosCorrupted",
+      "give-veteran berserker Turwick true",
+      "remove-unit-attribute Turwick Berserker",
+      "give-unit-attribute Turwick CampaignBonusMaxHitPoints,3",
+      "give-unit-attribute Turwick ChaosChosen",
+      "goto LevelArena02"
+    ],
+    "LevelArena01.on-select-2": [
+      "set-val tutorial yes",
+      "give-unit succubus Bel'Kara true",
+      "give-unit-attribute BelKara Hero,1",
+      "give-unit-attribute BelKara SeductionSpell",
+      "give-unit-attribute BelKara Unbreakable",
+      "give-unit-attribute BelKara FireStarter",
+      "give-unit-experience-direct * 357",
+      "unlock-level LevelHumanRealm01",
+      "goto-world-map"
+    ],
+    "LevelArena04.on-select-1": [
+      "remove-units-but-heroes *",
+      "give-unit-attribute BelKara NestingDollItem",
+      "give-regular chaosspawngreater",
+      "give-regular berserker",
+      "give-regular berserker",
+      "give-regular chaosspawngreater",
+      "give-regular chaosspawngreater",
+      "give-veteran imp",
+      "give-veteran imp",
+      "goto LevelTunnels01"
+    ],
+    "LevelArena04.on-select-2": [
+      "remove-units-but-heroes *",
+      "give-unit-attribute BelKara NestingDollItem",
+      "give-regular berserker",
+      "give-regular chaosspawngreater",
+      "give-regular berserker",
+      "give-regular chaosspawngreater",
+      "give-regular chaosspawngreater",
+      "give-veteran imp",
+      "give-veteran imp",
+      "goto LevelTower01"
+    ]
+  },
+  "checked_commands": {
+    "LevelArena01.on-select-1": [
+      "set-val tutorial yes",
+      "give-unit succubus Bel'Kara true",
+      "give-unit-attribute BelKara Hero,1",
+      "give-unit-attribute BelKara SeductionSpell",
+      "give-unit-attribute BelKara Unbreakable",
+      "give-unit-attribute BelKara FireStarter",
+      "give-unit-attribute BelKara DisableCapture",
+      "give-veteran berserker Carato true",
+      "remove-unit-attribute Carato Berserker",
+      "give-unit-attribute Carato CampaignBonusMaxHitPoints,3",
+      "give-unit-attribute Carato ChaosCorrupted",
+      "give-veteran berserker Turwick true",
+      "remove-unit-attribute Turwick Berserker",
+      "give-unit-attribute Turwick CampaignBonusMaxHitPoints,3",
+      "give-unit-attribute Turwick ChaosChosen",
+      "goto LevelArena02"
+    ],
+    "LevelArena01.on-select-2": [
+      "set-val tutorial yes",
+      "give-unit succubus Bel'Kara true",
+      "give-unit-attribute BelKara Hero,1",
+      "give-unit-attribute BelKara SeductionSpell",
+      "give-unit-attribute BelKara Unbreakable",
+      "give-unit-attribute BelKara FireStarter",
+      "give-unit-experience-direct * 357",
+      "unlock-level LevelHumanRealm01",
+      "goto-world-map"
+    ],
+    "LevelArena02.on-exit": [
+      "goto LevelArena03"
+    ],
+    "LevelArena03.on-win": [
+      "remove-units [+New]Xar'Yagon false",
+      "remove-units-but-heroes *",
+      "give-unit-experience * 25",
+      "goto LevelArena04"
+    ],
+    "LevelArena03.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelArena04.on-select-1": [
+      "remove-units-but-heroes *",
+      "give-unit-attribute BelKara NestingDollItem",
+      "give-regular chaosspawngreater",
+      "give-regular berserker",
+      "give-regular berserker",
+      "give-regular chaosspawngreater",
+      "give-regular chaosspawngreater",
+      "give-veteran imp",
+      "give-veteran imp",
+      "goto LevelTunnels01"
+    ],
+    "LevelArena04.on-select-2": [
+      "remove-units-but-heroes *",
+      "give-unit-attribute BelKara NestingDollItem",
+      "give-regular berserker",
+      "give-regular chaosspawngreater",
+      "give-regular berserker",
+      "give-regular chaosspawngreater",
+      "give-regular chaosspawngreater",
+      "give-veteran imp",
+      "give-veteran imp",
+      "goto LevelTower01"
+    ],
+    "LevelTower01.on-exit": [
+      "goto LevelTower02"
+    ],
+    "LevelTower02.on-win": [
+      "give-unit-attribute BelKara RingOfMagicItem",
+      "give-unit-experience * 100",
+      "goto LevelPortal03"
+    ],
+    "LevelTower02.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelTunnels01.on-exit": [
+      "goto LevelTunnels02"
+    ],
+    "LevelTunnels02.on-win": [
+      "give-unit-experience * 25",
+      "goto LevelTunnels03"
+    ],
+    "LevelTunnels02.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelTunnels03.on-exit": [
+      "goto LevelPortal02"
+    ],
+    "LevelPortal02.on-init": [
+      "give-unit-attribute Berserker ConversationOnDamage,C03_Berserker_damage"
+    ],
+    "LevelPortal02.on-win": [
+      "give-unit-experience * 25",
+      "goto LevelPortal03"
+    ],
+    "LevelPortal02.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelPortal03.on-exit": [
+      "unlock-achievement FromHellWithLoveAchievement",
+      "give-unit-experience * 50",
+      "remove-units-but-heroes *",
+      "unlock-level LevelHumanRealm01",
+      "goto-world-map"
+    ],
+    "LevelHumanRealm01.on-exit": [
+      "lock-level *",
+      "give-gold 1500 true",
+      "goto LevelHumanRealm02"
+    ],
+    "LevelHumanRealm02.on-exit": [
+      "give-unit-attribute BelKara TribalNecklaceItem true",
+      "unlock-level LevelKnightPercival01",
+      "goto-world-map"
+    ],
+    "LevelDefeat.on-init": [
+      "play-conversation SXX_Defeat_difficulty"
+    ],
+    "LevelDefeat.on-exit": [
+      "unlock-achievement BattleLostAchievement",
+      "end-game"
+    ]
+  },
+  "board_dialogue_name_occurrences": {
+    "C01_Hellish_Arena": {
+      "C01_Yagon_damaged": 1,
+      "C01_Yagon_death": 1
+    },
+    "C02_Underworld_Tunnels": {
+      "C02_Slime_damage": 2
+    },
+    "C03_Portal_I": {
+      "C03_Demonologist_damage": 1
+    },
+    "C03_Portal_II": {}
+  },
+  "shared_defeat_dependency_keys": 2,
+  "defeat_destination": "Dynamic ${defeat-level-name}; LevelDefeat translated, runtime destination unverified",
+  "original_spell_retained": [
+    "LevelArena02.text (embedded incantation)",
+    "LevelArena03.conversations.1.text"
+  ],
+  "installed": false,
+  "in_game_test": false
+}

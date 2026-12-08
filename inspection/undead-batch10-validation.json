@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-26",
+  "added_content_entries": 8,
+  "added_by_resource": {
+    "undeadcampaign": 2,
+    "undeadcampaign-conversations": 6
+  },
+  "campaign_content_entries": 453,
+  "campaign_source_content_entries": 732,
+  "campaign_percent": 61.9,
+  "remaining_campaign_entries": 279,
+  "complete_new_level_groups": 1,
+  "complete_new_dialogue_groups": 1,
+  "image_only_indices_preserved": [
+    "UXX_Vision_3a.conversations.0"
+  ],
+  "conditional_vision_and_level35a_unlock_checked": true,
+  "previous_campaign_content_entries_preserved": 445,
+  "other_editable_properties_files_preserved": 84,
+  "other_runtime_properties_files_preserved": 16,
+  "java_decoded_entries": 10266,
+  "english_fallback_entries_checked": 2036,
+  "fallback_by_resource": {
+    "undeadcampaign": 143,
+    "undeadcampaign-conversations": 136,
+    "vampirehuntercampaign-conversations": 1757
+  },
+  "four_font_styles_and_engine_symbols_passed": true,
+  "inventory_fixture_required_height": 497,
+  "inventory_fixture_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "description_utf8_bytes_trimmed": 3803,
+  "description_tables_balanced": true,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false
+}

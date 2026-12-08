@@ -1,0 +1,26 @@
+{
+  "fixture_cases": 2709,
+  "all_four_card_hands": 2401,
+  "files": [
+    {
+      "file": "shared-game-cups.xml",
+      "changed_display_commands": 9
+    },
+    {
+      "file": "shared-game-cards.xml",
+      "changed_display_commands": 21
+    },
+    {
+      "file": "shared-game-roulette.xml",
+      "changed_display_commands": 14
+    }
+  ],
+  "checks": [
+    "current archive hashes",
+    "all non-display XML unchanged",
+    "original variable references preserved",
+    "seven ranks and all four-card hands"
+  ],
+  "java_execution": "Run CheckMinigameScripts.java separately",
+  "in_game_test": "Deferred"
+}

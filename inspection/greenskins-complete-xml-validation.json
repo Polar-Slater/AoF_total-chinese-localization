@@ -1,0 +1,3656 @@
+{
+  "source_sha256": {
+    "greenskinscampaign-en.properties": "98494928474f9f9793f7bcf38a5e630b26b50199f43b046cfdd7f4f05843997f",
+    "greenskinscampaign-conversations-en.properties": "7ace310d0fe5936268b0bac20d0ce83660bb7eeb9e3ef668887c66fa73b14ca8"
+  },
+  "level_content_entries": 383,
+  "dialogue_content_entries": 241,
+  "total_content_entries": 624,
+  "level_group_counts": {
+    "LevelVillage01": 8,
+    "LevelVillage02": 17,
+    "LevelCaravan01a": 1,
+    "LevelCaravan01b": 2,
+    "LevelCaravan02": 0,
+    "LevelCaravan03": 8,
+    "LevelCaravan04": 1,
+    "LevelCaravan05": 0,
+    "LevelUndeadNight01": 2,
+    "LevelUndeadNight02a": 0,
+    "LevelUndeadNight02b": 12,
+    "LevelUndeadNight03": 1,
+    "LevelUndeadNight04": 0,
+    "LevelClan01": 2,
+    "LevelClan02a": 0,
+    "LevelClan02b": 14,
+    "LevelClan03": 1,
+    "LevelClan04": 2,
+    "LevelDwarvenMines01": 2,
+    "LevelDwarvenMines02": 0,
+    "LevelDwarvenMines03": 14,
+    "LevelDwarvenMines04": 1,
+    "LevelDwarvenMines05": 1,
+    "LevelLabyrinth01": 3,
+    "LevelLabyrinth02": 0,
+    "LevelLabyrinth02b": 5,
+    "LevelLabyrinth02c": 1,
+    "LevelLabyrinth03": 5,
+    "LevelLabyrinth04a": 1,
+    "LevelLabyrinth04b": 11,
+    "LevelLabyrinth05": 6,
+    "LevelLabyrinth06": 4,
+    "LevelLabyrinth07": 6,
+    "LevelLabyrinth08": 4,
+    "LevelLabyrinth09a": 1,
+    "LevelLabyrinth09b": 10,
+    "LevelLabyrinth10": 1,
+    "LevelLabyrinth11": 4,
+    "LevelLabyrinth12": 5,
+    "LevelLabyrinth13a": 1,
+    "LevelLabyrinth13b": 9,
+    "LevelLabyrinth14": 1,
+    "LevelLabyrinthExit": 1,
+    "LevelDwarvenMines06": 0,
+    "LevelMagesAndDemons01": 2,
+    "LevelMagesAndDemons02": 1,
+    "LevelMagesAndDemons03a": 0,
+    "LevelMagesAndDemons03b": 8,
+    "LevelMagesAndDemons04": 1,
+    "LevelGoblinAssassins01": 2,
+    "LevelGoblinAssassins02": 0,
+    "LevelGoblinAssassins03": 11,
+    "LevelGoblinAssassins04": 15,
+    "LevelSwampWitch01": 19,
+    "LevelGoblinAssassins05": 0,
+    "LevelUndeadServants01": 2,
+    "LevelUndeadServants02": 1,
+    "LevelUndeadServants03a": 0,
+    "LevelUndeadServants03b": 8,
+    "LevelUndeadServants04": 1,
+    "LevelChieftain01": 2,
+    "LevelChieftain02": 0,
+    "LevelChieftain03": 1,
+    "LevelChieftain04": 12,
+    "LevelChieftain05": 1,
+    "LevelWyverncastle01": 2,
+    "LevelWyverncastle02": 0,
+    "LevelWyverncastle03": 6,
+    "LevelWyverncastle04": 8,
+    "LevelWyverncastle04b": 4,
+    "LevelWyverncastle05": 6,
+    "LevelWyverncastle06": 8,
+    "LevelWyverncastle07": 1,
+    "LevelWyverncastle08": 1,
+    "LevelDemonsInvasion01": 2,
+    "LevelDemonsInvasion02": 0,
+    "LevelDemonsInvasion03": 1,
+    "LevelDemonsInvasion04": 8,
+    "LevelDemonsInvasion05": 1,
+    "LevelIceland01": 2,
+    "LevelIceland02": 0,
+    "LevelIceland03": 10,
+    "LevelIceland04": 1,
+    "LevelDragonCave01": 9,
+    "LevelDragonCave02": 1,
+    "LevelDragonCave02b": 0,
+    "LevelDragonCave03": 3,
+    "LevelDragonCave04": 1,
+    "LevelDragonCave05": 0,
+    "LevelDragonCave06": 2,
+    "LevelDragonCave07": 15,
+    "LevelTheEnd01": 1,
+    "LevelTheEnd02": 20,
+    "LevelTheEnd03": 2,
+    "LevelSecretDwarvenTavern01": 1,
+    "LevelSecretDwarvenTavern02": 4,
+    "LevelSecretNuclearGoblinSappers01": 1,
+    "LevelSecretNuclearGoblinSappers02": 0,
+    "LevelSecretChessboard01": 1,
+    "LevelSecretChessboard02": 0,
+    "LevelSecretWyverncastleNinja01": 1,
+    "LevelSecretWyverncastleNinja02": 1,
+    "LevelSecretWyverncastleNinja03": 1,
+    "LevelDefeat": 1
+  },
+  "dialogue_group_counts": {
+    "G01_Katzok_death": 2,
+    "G01_Goblin_death": 2,
+    "G01_Monk_damage": 8,
+    "G01_Peasant_panic": 4,
+    "G01_Pig_death": 4,
+    "G02_Knight_death": 4,
+    "G02_TreasureChest_death": 4,
+    "G03_Abomination_damage": 6,
+    "G03_Skeleton_damage": 2,
+    "G03_Zombie_damage": 6,
+    "G04_Katzok_damage": 10,
+    "G04_Razhir_damage": 2,
+    "G05_Dwarf_damage": 6,
+    "G05_Dwarf_death": 4,
+    "G06_Golem_damage": 8,
+    "G06_Minotaur_damage": 2,
+    "G06_Skeleton_death": 6,
+    "G06_Slime_death": 6,
+    "G07_Fiend_death": 4,
+    "G07_Succubus_damage": 10,
+    "G08_Knight_death": 2,
+    "G09_DispelMagic_hint": 2,
+    "G09_Lich_death": 8,
+    "G10_Razhir_death": 8,
+    "G11_Knight_damage": 4,
+    "G13_Berserker_death": 4,
+    "G13_EvilEyes_damage": 4,
+    "G14_Lich_death": 12,
+    "G15_Dragon_activation": 6,
+    "G15_Dragon_death": 2,
+    "G15_Katzok_impatient": 4,
+    "G16_KingWilliam_damage": 4,
+    "G16_KingWilliam_death": 8,
+    "G16_SirThomas_death": 4,
+    "GXX_Base_unlocked": 16,
+    "GXX_BrawlArena_battle": 2,
+    "GXX_DragonCave_enter": 2,
+    "GXX_GoblinSapper_detonate": 8,
+    "GXX_Hurl_damage": 8,
+    "GXX_Katzok_damage": 8,
+    "GXX_Katzok_impatient": 4,
+    "GXX_Labyrinth_enter": 2,
+    "GXX_Please_review_us": 16,
+    "GXX_SlaveMarket_gain": 2,
+    "GXX_SlaveMarket_select": 1
+  },
+  "text_free_levels": {
+    "LevelCaravan02": "shop",
+    "LevelCaravan05": "shop",
+    "LevelUndeadNight02a": "shop",
+    "LevelUndeadNight04": "shop",
+    "LevelClan02a": "shop",
+    "LevelDwarvenMines02": "shop",
+    "LevelLabyrinth02": "shop",
+    "LevelDwarvenMines06": "shop",
+    "LevelMagesAndDemons03a": "shop",
+    "LevelGoblinAssassins02": "shop",
+    "LevelGoblinAssassins05": "shop",
+    "LevelUndeadServants03a": "shop",
+    "LevelChieftain02": "shop",
+    "LevelWyverncastle02": "shop",
+    "LevelDemonsInvasion02": "shop",
+    "LevelIceland02": "shop",
+    "LevelDragonCave02b": "shop",
+    "LevelDragonCave05": "shop",
+    "LevelSecretNuclearGoblinSappers02": "battle",
+    "LevelSecretChessboard02": "battle"
+  },
+  "excluded_internal_xml_fields": [
+    "LevelCaravan03.text",
+    "LevelChieftain04.text",
+    "LevelClan02b.text",
+    "LevelDemonsInvasion04.text",
+    "LevelDragonCave03.text",
+    "LevelDragonCave06.text",
+    "LevelDragonCave07.text",
+    "LevelDwarvenMines03.text",
+    "LevelGoblinAssassins03.text",
+    "LevelIceland03.text",
+    "LevelLabyrinth04b.text",
+    "LevelLabyrinth09b.text",
+    "LevelLabyrinth13b.text",
+    "LevelMagesAndDemons03b.text",
+    "LevelSecretChessboard02.text",
+    "LevelSecretDwarvenTavern02.text",
+    "LevelSecretNuclearGoblinSappers02.text",
+    "LevelSecretWyverncastleNinja03.text",
+    "LevelUndeadNight02b.text",
+    "LevelUndeadServants03b.text",
+    "LevelVillage02.text",
+    "LevelWyverncastle04.text",
+    "LevelWyverncastle04b.text",
+    "LevelWyverncastle06.text"
+  ],
+  "source_only_keys": [],
+  "source_xml_differences": {},
+  "image_only_indices": [
+    "LevelTheEnd03.conversations.0",
+    "GXX_Base_unlocked.conversations.7",
+    "GXX_BrawlArena_battle.conversations.0",
+    "GXX_SlaveMarket_gain.conversations.0",
+    "GXX_SlaveMarket_select.conversations.0"
+  ],
+  "dialogue_flags": [
+    "GXX_GoblinSapper_detonate.conversations.0.ignore-focus",
+    "GXX_GoblinSapper_detonate.conversations.1.ignore-dead",
+    "GXX_GoblinSapper_detonate.conversations.2.ignore-dead"
+  ],
+  "serialized_board_references": {
+    "G01_Harvest_Festival.brd": {
+      "G01_Monk_damage": 1,
+      "G01_Peasant_panic": 4,
+      "G01_Pig_death": 6
+    },
+    "G02_Caravan_Ambush.brd": {
+      "G02_Knight_death": 1,
+      "G02_TreasureChest_death": 1
+    },
+    "G03_Night_Terrors.brd": {
+      "G03_Abomination_damage": 1,
+      "G03_Skeleton_damage": 1,
+      "G03_Zombie_damage": 2
+    },
+    "G04_Welcome_Home.brd": {},
+    "G05_Dwarven_Mines.brd": {
+      "G05_Dwarf_damage": 4,
+      "G05_Dwarf_death": 3
+    },
+    "G06_Labyrinth_I.brd": {
+      "G06_Skeleton_death": 3
+    },
+    "G06_Labyrinth_II.brd": {
+      "G06_Golem_damage": 3,
+      "G06_Slime_death": 4
+    },
+    "G06_Labyrinth_III.brd": {
+      "G06_Minotaur_damage": 1
+    },
+    "G07_Failed_Ritual.brd": {
+      "G07_Fiend_death": 1,
+      "G07_Succubus_damage": 1
+    },
+    "G08_Night_Operations.brd": {
+      "G08_Knight_death": 2
+    },
+    "G09_Undead_Servants.brd": {
+      "G09_Lich_death": 1
+    },
+    "G10_Chieftain.brd": {
+      "GXX_GoblinSapper_detonate": 3
+    },
+    "G11_Siege_of_Wyverncastle_I.brd": {
+      "G11_Knight_damage": 2
+    },
+    "G11_Siege_of_Wyverncastle_II.brd": {},
+    "G12_Dungeons_of_Wyverncastle.brd": {},
+    "G13_Demonic_Trespassers.brd": {
+      "G13_Berserker_death": 5,
+      "G13_EvilEyes_damage": 3
+    },
+    "G14_One_of_Three.brd": {
+      "G14_Lich_death": 1
+    },
+    "G15_Dragon_Cave.brd": {
+      "G15_Dragon_activation": 1,
+      "G15_Dragon_death": 2
+    },
+    "G16_True_Peace_I.brd": {},
+    "G16_True_Peace_II.brd": {
+      "G16_KingWilliam_damage": 1,
+      "G16_KingWilliam_death": 1,
+      "G16_SirThomas_death": 1
+    },
+    "G17S_Dwarven_Tavern.brd": {},
+    "G18S_Vasa_III.brd": {},
+    "G11_Siege_of_Wyverncastle_III.brd": {}
+  },
+  "explicit_dialogue_references": {
+    "G01_Katzok_death": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "G01_Goblin_death": [
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_Katzok_impatient": [
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "G04_Katzok_damage": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_Hurl_damage": [
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_Katzok_damage": [
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_GoblinSapper_detonate": [
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml",
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_Labyrinth_enter": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "G09_DispelMagic_hint": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_Base_unlocked": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_DragonCave_enter": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "G15_Katzok_impatient": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "SXX_Defeat_difficulty": [
+      "com/aof/resource/campaign/greenskinscampaign.xml"
+    ],
+    "GXX_BrawlArena_battle": [
+      "com/aof/resource/campaign/level/shared/greenskins-base.xml",
+      "com/aof/resource/campaign/level/shared/greenskins-base.xml"
+    ],
+    "GXX_SlaveMarket_select": [
+      "com/aof/resource/campaign/level/shared/greenskins-base.xml"
+    ]
+  },
+  "groups_without_verified_explicit_reference": [
+    "G04_Razhir_damage",
+    "G10_Razhir_death",
+    "GXX_Please_review_us",
+    "GXX_SlaveMarket_gain"
+  ],
+  "shared_campaign_calls": {
+    "com/aof/resource/campaign/level/shared/greenskins-base.xml": [
+      {
+        "command": "goto-random-battle plains greenskins,greenskins,greenskins 500**** * * GXX_BrawlArena_battle LevelGreenskinsPlayerBase02 LevelDefeat false",
+        "condition": null
+      },
+      {
+        "command": "goto-random-battle plains greenskins,greenskins,greenskins 1500****** * * GXX_BrawlArena_battle LevelGreenskinsPlayerBase03 LevelDefeat false",
+        "condition": null
+      },
+      {
+        "command": "play-conversation GXX_SlaveMarket_select true",
+        "condition": "${selected-unit-price}!=''"
+      }
+    ]
+  },
+  "dialogue_trigger_refs": [
+    {
+      "group": "GXX_SlaveMarket_select",
+      "type": "on-select-1",
+      "level": "LevelGreenskinsPlayerBase03SlaveMarketHidden"
+    },
+    {
+      "group": "GXX_SlaveMarket_select",
+      "type": "on-select-2",
+      "level": "LevelGreenskinsPlayerBase03SlaveMarketHidden"
+    },
+    {
+      "group": "GXX_SlaveMarket_select",
+      "type": "on-select-3",
+      "level": "LevelGreenskinsPlayerBase03SlaveMarketHidden"
+    }
+  ],
+  "shared_choices": {
+    "LevelGreenskinsPlayerBase03SlaveMarketHidden.on-select-1": {
+      "type": "on-select-1",
+      "text": "Sell ${selected-unit-name}!",
+      "description": "Unit will be sold.",
+      "icon-menu": "coins.png",
+      "commands": [
+        "remove-units-but-heroes ${selected-unit-id} true",
+        "give-gold (parseInt(${greenskinscampaign-slave-market-price})||0) true",
+        "goto LevelGreenskinsPlayerBase03SlaveMarket"
+      ]
+    },
+    "LevelGreenskinsPlayerBase03SlaveMarketHidden.on-select-2": {
+      "type": "on-select-2",
+      "text": "No, I'm not selling.",
+      "description": "Select another slave.",
+      "icon-menu": "decline.png",
+      "commands": [
+        "exec-trigger LevelGreenskinsPlayerBase03SlaveMarket/on-exit"
+      ]
+    },
+    "LevelGreenskinsPlayerBase03SlaveMarketHidden.on-select-3": {
+      "type": "on-select-3",
+      "text": "Let's go back.",
+      "description": "Go back to village.",
+      "icon-menu": "exit.png",
+      "commands": [
+        "goto LevelGreenskinsPlayerBase03"
+      ]
+    }
+  },
+  "commented_out_calls": [
+    "play-conversation GXX_SlaveMarket_gain true"
+  ],
+  "choices": {
+    "LevelVillage01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit orc Katzok true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Strong",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Savage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Regular true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok QualityAxeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok DisableCapture",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 104",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok ConversationOnDeath,G01_Katzok_death",
+          "condition": null
+        },
+        {
+          "command": "give-unit orc",
+          "condition": null
+        },
+        {
+          "command": "give-unit orc",
+          "condition": null
+        },
+        {
+          "command": "give-unit orc",
+          "condition": null
+        },
+        {
+          "command": "give-unit goblincatcher",
+          "condition": null
+        },
+        {
+          "command": "give-unit goblincatcher",
+          "condition": null
+        },
+        {
+          "command": "give-unit goblinarcher",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute goblincatcher ConversationOnDeath,G01_Goblin_death",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute goblinarcher ConversationOnDeath,G01_Goblin_death",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelVillage02",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVillage01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit orc Katzok true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Strong",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Savage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok Veteran true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok QualityAxeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Katzok AmuletOfLifeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 147",
+          "condition": null
+        },
+        {
+          "command": "give-regular orc",
+          "condition": null
+        },
+        {
+          "command": "give-regular orc",
+          "condition": null
+        },
+        {
+          "command": "give-regular goblincatcher",
+          "condition": null
+        },
+        {
+          "command": "give-regular goblinarcher",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 100",
+          "condition": null
+        },
+        {
+          "command": "give-gold 2100 true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelClan01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth02b.on-select-1": {
+      "type": "on-select-1",
+      "text": "Walk into Northern exit",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth02c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth02b.on-select-2": {
+      "type": "on-select-2",
+      "text": "Walk into Eastern exit",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth03",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth02b.on-select-5": {
+      "type": "on-select-5",
+      "text": "Exit to the surface",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinthExit",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back to the entry hall",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Take stairs down",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth03.on-select-5": {
+      "type": "on-select-5",
+      "text": "Exit to the surface",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinthExit",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth05.on-select-1": {
+      "type": "on-select-1",
+      "text": "Take left exit",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth05.on-select-2": {
+      "type": "on-select-2",
+      "text": "Take middle exit",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth05.on-select-3": {
+      "type": "on-select-3",
+      "text": "Take right exit",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto *",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth05.on-select-5": {
+      "type": "on-select-5",
+      "text": "Exit to the surface",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinthExit",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth06.on-select-1": {
+      "type": "on-select-1",
+      "text": "Continue exploring",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth06.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go back to the previous room",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth07.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go into second cave",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth08",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth07.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go into Western passage",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth09a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth07.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go back to the ruined cellar",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth07.on-select-5": {
+      "type": "on-select-5",
+      "text": "Exit to the surface",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinthExit",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth08.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back to the cave",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth08.on-select-5": {
+      "type": "on-select-5",
+      "text": "Exit to the surface",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinthExit",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth11.on-select-1": {
+      "type": "on-select-1",
+      "text": "Take left door",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth12",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth11.on-select-2": {
+      "type": "on-select-2",
+      "text": "Take right door",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth12",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth12.on-select-1": {
+      "type": "on-select-1",
+      "text": "Go back into two doors room",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth11",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth12.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go through large door",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinth13a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth12.on-select-5": {
+      "type": "on-select-5",
+      "text": "Destroy the wall and exit temple",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelLabyrinthExit",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Katzok do not fear!",
+      "description": "Fight day battle and plunder castle's dungeons.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelWyverncastle04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Orcs will kill in dark.",
+      "description": "Fight night battle and burn down the castle.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelWyverncastle04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle05.on-select-1": {
+      "type": "on-select-1",
+      "text": "All humans die!",
+      "description": "Fight dungeon battle.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelWyverncastle06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle05.on-select-2": {
+      "type": "on-select-2",
+      "text": "Katzok need no more gold.",
+      "description": "Skip dungeon battle.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelWyverncastle08",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's explore more.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Katzok kills Dragon!",
+      "description": "Begin the final chapter.",
+      "icon-attribute": "blackdragonheaditem.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDragonCave02",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "LevelDwarvenMines03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Gold Bar: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDwarvenMines03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Essence of Life: Kill enemy Hero before turn six",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth04b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Radagast's Isolator: Eliminate Skeleton Mages before turn five",
+      "condition": "(${battle-enemy-type-skeletonmage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicImmunityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth04b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Healing Brew: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth04b.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "200 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 200",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth09b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Advanced Antidote: Eliminate Slimes before turn eight",
+      "condition": "(${battle-enemy-type-slime-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct AdvancedAntidotePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth09b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Protection: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfProtectionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelLabyrinth13b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Win battle before turn five",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesAndDemons03b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Hellish Candle: Win battle before turn nine",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-items-direct HellishCandleItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesAndDemons03b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring Of Magic: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelGoblinAssassins03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Armour and Helmet of Haste: Kill all Priests before turn eight",
+      "condition": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct ArmorOfHasteItem HelmetOfHasteItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadServants03b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Amulet Of Courage: Kill the Necromancer before turn eight",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct AmuletOfCourageItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadServants03b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Power Concentrate: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct MagicRegenerationPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelChieftain04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Amulet of Destruction: Kill Razhir before turn five",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct AmuletOfDestructionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelChieftain04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ruby: Eliminate all Ogres before turn eight",
+      "condition": "(${battle-enemy-race-Ogres-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Purified Mana: Kill all Mages before turn six",
+      "condition": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedMagicPotionItem ImprovedMagicPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Diamond: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle04b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Divine Cross: Kill the Priest before turn three",
+      "condition": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+      "commands": [
+        {
+          "command": "give-items-direct DivineCrossItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle04b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Burning Axe: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct FlameAxeItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Kill the Necromancer before turn eight",
+      "condition": "(${battle-enemy-type-necromancer-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWyverncastle06.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Essence of Life: Win battle before turn eleven",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_11)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDemonsInvasion04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Barbarian Armor and Helmet: Kill all Hellblazers before turn eight",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct BarbarianArmorItem BarbarianHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDemonsInvasion04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Archmage Robe: Kill all Mages before turn twelve",
+      "condition": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct ArchmageRobeItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelIceland03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Bone Candle: Kill the Necromancer before turn ten",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct BoneCandleItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelIceland03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Diamond: Kill all Priests before turn ten",
+      "condition": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Dragon Teeth Sword: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct DragonTeethItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "AntiMagic Shield: Destroy catapult before turn four",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct AntiMagicShieldItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave06.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Earrings of the Viper: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct EarringsOfViperItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave07.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Death's Warrior Armour and Helmet: Kill King William before turn five",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct DeathWarriorArmorItem DeathWarriorHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSecretWyverncastleNinja03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "1000 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "inclusive_deadline_keys": [
+    "LevelDwarvenMines03.on-battle-task-1",
+    "LevelDwarvenMines03.on-battle-task-2",
+    "LevelLabyrinth04b.on-battle-task-1",
+    "LevelLabyrinth04b.on-battle-task-2",
+    "LevelLabyrinth09b.on-battle-task-1",
+    "LevelLabyrinth13b.on-battle-task-1",
+    "LevelMagesAndDemons03b.on-battle-task-1",
+    "LevelGoblinAssassins03.on-battle-task-1",
+    "LevelUndeadServants03b.on-battle-task-1",
+    "LevelChieftain04.on-battle-task-1",
+    "LevelChieftain04.on-battle-task-2",
+    "LevelWyverncastle04.on-battle-task-1",
+    "LevelWyverncastle04.on-battle-task-2",
+    "LevelWyverncastle04b.on-battle-task-1",
+    "LevelWyverncastle04b.on-battle-task-2",
+    "LevelWyverncastle06.on-battle-task-1",
+    "LevelWyverncastle06.on-battle-task-2",
+    "LevelDemonsInvasion04.on-battle-task-1",
+    "LevelDemonsInvasion04.on-battle-task-2",
+    "LevelIceland03.on-battle-task-1",
+    "LevelIceland03.on-battle-task-2",
+    "LevelDragonCave06.on-battle-task-1",
+    "LevelDragonCave06.on-battle-task-2",
+    "LevelDragonCave07.on-battle-task-1"
+  ],
+  "script_based_label_corrections": {
+    "LevelDwarvenMines03.on-battle-task-1": {
+      "command": "give-items-direct GoldBarItem",
+      "translation": "1块金锭：第8回合结束前赢得战斗"
+    },
+    "LevelUndeadServants03b.on-battle-task-1": {
+      "command": "give-items-direct AmuletOfCourageItem",
+      "translation": "勇气护符：第10回合结束前杀死死灵法师"
+    },
+    "LevelDragonCave03.on-battle-task-1": {
+      "command": "give-items-direct DragonTeethItem",
+      "translation": "龙牙：不损失任何单位"
+    }
+  },
+  "commands": {
+    "LevelVillage01.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc Katzok true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Savage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Regular true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok QualityAxeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 104",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDeath,G01_Katzok_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblincatcher",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblincatcher",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblinarcher",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute goblincatcher ConversationOnDeath,G01_Goblin_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute goblinarcher ConversationOnDeath,G01_Goblin_death",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelVillage02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVillage01.on-select-2": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc Katzok true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Savage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Veteran true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok QualityAxeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok AmuletOfLifeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 147",
+        "condition": null
+      },
+      {
+        "command": "give-regular orc",
+        "condition": null
+      },
+      {
+        "command": "give-regular orc",
+        "condition": null
+      },
+      {
+        "command": "give-regular goblincatcher",
+        "condition": null
+      },
+      {
+        "command": "give-regular goblinarcher",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 2100 true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelClan01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVillage02.on-init": [
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,10",
+        "condition": null
+      }
+    ],
+    "LevelVillage02.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCaravan01a",
+        "condition": null
+      }
+    ],
+    "LevelVillage02.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretChessboard01",
+        "condition": null
+      }
+    ],
+    "LevelCaravan01a.on-exit": [
+      {
+        "command": "unlock-level LevelCaravan01b",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCaravan01b.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCaravan02",
+        "condition": null
+      }
+    ],
+    "LevelCaravan02.on-exit": [
+      {
+        "command": "goto LevelCaravan03",
+        "condition": null
+      }
+    ],
+    "LevelCaravan03.on-init": [
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,10",
+        "condition": null
+      }
+    ],
+    "LevelCaravan03.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCaravan04",
+        "condition": null
+      }
+    ],
+    "LevelCaravan03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelCaravan04.on-exit": [
+      {
+        "command": "give-unit-attribute Katzok AmuletOfLifeItem",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelUndeadNight01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCaravan05.on-exit": [
+      {
+        "command": "goto LevelUndeadNight01",
+        "condition": null
+      }
+    ],
+    "LevelUndeadNight01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadNight02a",
+        "condition": null
+      }
+    ],
+    "LevelUndeadNight02a.on-exit": [
+      {
+        "command": "goto LevelUndeadNight02b",
+        "condition": null
+      }
+    ],
+    "LevelUndeadNight02b.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 300",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadNight03",
+        "condition": null
+      }
+    ],
+    "LevelUndeadNight02b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelUndeadNight03.on-exit": [
+      {
+        "command": "unlock-level LevelClan01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndeadNight04.on-exit": [
+      {
+        "command": "goto LevelClan01",
+        "condition": null
+      }
+    ],
+    "LevelClan01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelClan02a",
+        "condition": null
+      }
+    ],
+    "LevelClan02a.on-exit": [
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelClan02b",
+        "condition": null
+      }
+    ],
+    "LevelClan02b.on-init": [
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,G04_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,10",
+        "condition": null
+      }
+    ],
+    "LevelClan02b.on-win": [
+      {
+        "command": "remove-units [+New]Razhir false",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache EXTRA",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes [-New]* false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelClan03",
+        "condition": null
+      }
+    ],
+    "LevelClan02b.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Razhir false",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache EXTRA",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes [-New]* false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelClan03",
+        "condition": null
+      }
+    ],
+    "LevelClan03.on-exit": [
+      {
+        "command": "unlock-level LevelClan04",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelClan04.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit warlock Hurl true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Hurl Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Hurl WildMage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Hurl DispelMagicSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Hurl TribalNecklaceItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Hurl LuckyRabbitFootItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Hurl 210",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDwarvenMines01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelGoblinAssassins01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvenMines02",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines02.on-exit": [
+      {
+        "command": "goto LevelDwarvenMines03",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines03.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,14",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines03.on-win": [
+      {
+        "command": "give-unit-experience * 75",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvenMines04",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines03.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretDwarvenTavern01",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines03.on-battle-task-1": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines03.on-battle-task-2": [
+      {
+        "command": "give-items-direct ImprovedLifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines04.on-exit": [
+      {
+        "command": "give-gold 1250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvenMines05",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines05.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth01.on-init": [
+      {
+        "command": "play-conversation GXX_Labyrinth_enter true",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelLabyrinth02",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth02.on-exit": [
+      {
+        "command": "goto LevelLabyrinth02b",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth02b.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth02c",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth02b.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth03",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth02b.on-select-5": [
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth02c.on-exit": [
+      {
+        "command": "goto LevelLabyrinth02b",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth03.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth02b",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth03.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth04a",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth03.on-select-5": [
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04a.on-exit": [
+      {
+        "command": "goto LevelLabyrinth04b",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04b.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,12",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04b.on-win": [
+      {
+        "command": "give-unit-experience * 20",
+        "condition": null
+      },
+      {
+        "command": "goto LevelLabyrinth05",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04b.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicImmunityPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04b.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth04b.on-battle-task-3": [
+      {
+        "command": "give-gold 200",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth05.on-select-1": [
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth05.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth06",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth05.on-select-3": [
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth05.on-select-5": [
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth06.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth07",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth06.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth05",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth07.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth08",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth07.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth09a",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth07.on-select-3": [
+      {
+        "command": "goto LevelLabyrinth06",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth07.on-select-5": [
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth08.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth07",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth08.on-select-5": [
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth09a.on-exit": [
+      {
+        "command": "goto LevelLabyrinth09b",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth09b.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,16",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth09b.on-win": [
+      {
+        "command": "give-unit-experience * 20",
+        "condition": null
+      },
+      {
+        "command": "goto LevelLabyrinth10",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth09b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth09b.on-battle-task-1": [
+      {
+        "command": "give-items-direct AdvancedAntidotePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth09b.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfProtectionItem",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth10.on-exit": [
+      {
+        "command": "goto LevelLabyrinth11",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth11.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth12",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth11.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth12",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth12.on-select-1": [
+      {
+        "command": "goto LevelLabyrinth11",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth12.on-select-2": [
+      {
+        "command": "goto LevelLabyrinth13a",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth12.on-select-5": [
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth13a.on-exit": [
+      {
+        "command": "goto LevelLabyrinth13b",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth13b.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,16",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth13b.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "goto LevelLabyrinth14",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth13b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth13b.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinth14.on-exit": [
+      {
+        "command": "remove-units [+New]Taz false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok RingOfSpeedItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit minotaur Taz",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Hero,3,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz BattleRuneAxeItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz DoubleAttack",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Taz 287",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement RageOfTheCowAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelLabyrinthExit",
+        "condition": null
+      }
+    ],
+    "LevelLabyrinthExit.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvenMines06.on-exit": [
+      {
+        "command": "goto LevelMagesAndDemons01",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMagesAndDemons02",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons02.on-exit": [
+      {
+        "command": "goto LevelMagesAndDemons03a",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons03a.on-exit": [
+      {
+        "command": "goto LevelMagesAndDemons03b",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons03b.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,18",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons03b.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMagesAndDemons04",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons03b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons03b.on-battle-task-1": [
+      {
+        "command": "give-items-direct HellishCandleItem",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons03b.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfMagicItem",
+        "condition": null
+      }
+    ],
+    "LevelMagesAndDemons04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelGoblinAssassins02",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins02.on-exit": [
+      {
+        "command": "goto LevelGoblinAssassins03",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins03.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "goto LevelGoblinAssassins04",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins03.on-battle-task-1": [
+      {
+        "command": "give-items-direct ArmorOfHasteItem HelmetOfHasteItem",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins04.on-exit": [
+      {
+        "command": "unlock-level LevelMagesAndDemons01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelUndeadServants01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSwampWitch01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwampWitch01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok PoisonSkinItem",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelGoblinAssassins05.on-exit": [
+      {
+        "command": "goto LevelUndeadServants01",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadServants02",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants02.on-exit": [
+      {
+        "command": "play-conversation G09_DispelMagic_hint",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadServants03a",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants03a.on-exit": [
+      {
+        "command": "goto LevelUndeadServants03b",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants03b.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants03b.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Hurl MagicCrystalItem",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadServants04",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants03b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants03b.on-battle-task-1": [
+      {
+        "command": "give-items-direct AmuletOfCourageItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants03b.on-battle-task-2": [
+      {
+        "command": "give-items-direct MagicRegenerationPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadServants04.on-exit": [
+      {
+        "command": "unlock-level LevelChieftain01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelLabyrinth01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelChieftain01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 2000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelChieftain02",
+        "condition": null
+      }
+    ],
+    "LevelChieftain02.on-exit": [
+      {
+        "command": "goto LevelChieftain03",
+        "condition": null
+      }
+    ],
+    "LevelChieftain03.on-exit": [
+      {
+        "command": "goto LevelChieftain04",
+        "condition": null
+      }
+    ],
+    "LevelChieftain04.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,20",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Berserker,Razhir",
+        "condition": null
+      }
+    ],
+    "LevelChieftain04.on-win": [
+      {
+        "command": "remove-units [+New]Razhir false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto LevelChieftain05",
+        "condition": null
+      }
+    ],
+    "LevelChieftain04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelChieftain04.on-battle-task-1": [
+      {
+        "command": "give-items-direct AmuletOfDestructionItem",
+        "condition": null
+      }
+    ],
+    "LevelChieftain04.on-battle-task-2": [
+      {
+        "command": "give-items-direct RubyItem",
+        "condition": null
+      }
+    ],
+    "LevelChieftain05.on-exit": [
+      {
+        "command": "give-unit-attribute Katzok BloodyAxeItem",
+        "condition": null
+      },
+      {
+        "command": "upgrade-unit [+Hero]Katzok chieftain",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelWyverncastle01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDemonsInvasion01",
+        "condition": null
+      },
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelGreenskinsPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation GXX_Base_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWyverncastle02",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle02.on-exit": [
+      {
+        "command": "goto LevelWyverncastle03",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle03.on-select-1": [
+      {
+        "command": "goto LevelWyverncastle04",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle03.on-select-2": [
+      {
+        "command": "goto LevelWyverncastle04b",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04.on-win": [
+      {
+        "command": "give-unit-experience * 175",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWyverncastle05",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04.on-battle-task-1": [
+      {
+        "command": "give-items-direct ImprovedMagicPotionItem ImprovedMagicPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04.on-battle-task-2": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04b.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04b.on-win": [
+      {
+        "command": "give-unit-experience * 175",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWyverncastle08",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04b.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretWyverncastleNinja01",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04b.on-battle-task-1": [
+      {
+        "command": "give-items-direct DivineCrossItem",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle04b.on-battle-task-2": [
+      {
+        "command": "give-items-direct FlameAxeItem",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle05.on-select-1": [
+      {
+        "command": "goto LevelWyverncastle06",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle05.on-select-2": [
+      {
+        "command": "goto LevelWyverncastle08",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle06.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle06.on-win": [
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWyverncastle07",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle06.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle06.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle06.on-battle-task-2": [
+      {
+        "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle07.on-exit": [
+      {
+        "command": "give-unit warogre Baol",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Baol Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Baol 790",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWyverncastle08",
+        "condition": null
+      }
+    ],
+    "LevelWyverncastle08.on-exit": [
+      {
+        "command": "give-gold 2000",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDemonsInvasion02",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion02.on-exit": [
+      {
+        "command": "goto LevelDemonsInvasion03",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion03.on-exit": [
+      {
+        "command": "goto LevelDemonsInvasion04",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion04.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,24",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion04.on-win": [
+      {
+        "command": "give-item DemonHeartItem",
+        "condition": "${item-DemonHeartItem-count}=='0'"
+      },
+      {
+        "command": "give-unit-experience * 250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDemonsInvasion05",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion04.on-battle-task-1": [
+      {
+        "command": "give-items-direct BarbarianArmorItem BarbarianHelmetItem",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion04.on-battle-task-2": [
+      {
+        "command": "give-items-direct ArchmageRobeItem",
+        "condition": null
+      }
+    ],
+    "LevelDemonsInvasion05.on-exit": [
+      {
+        "command": "unlock-level LevelIceland01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelIceland01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelIceland02",
+        "condition": null
+      }
+    ],
+    "LevelIceland02.on-exit": [
+      {
+        "command": "goto LevelIceland03",
+        "condition": null
+      }
+    ],
+    "LevelIceland03.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,28",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelIceland03.on-win": [
+      {
+        "command": "give-unit-experience * 250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelIceland04",
+        "condition": null
+      }
+    ],
+    "LevelIceland03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelIceland03.on-battle-task-1": [
+      {
+        "command": "give-items-direct BoneCandleItem",
+        "condition": null
+      }
+    ],
+    "LevelIceland03.on-battle-task-2": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelIceland04.on-exit": [
+      {
+        "command": "unlock-level LevelDragonCave01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave01.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDragonCave02",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave02.on-exit": [
+      {
+        "command": "remove-unit-permanent-wounds *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache B Hurl false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Hurl false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache B shaman false",
+        "condition": null
+      },
+      {
+        "command": "remove-units shaman false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache B warlock false",
+        "condition": null
+      },
+      {
+        "command": "remove-units warlock false",
+        "condition": null
+      },
+      {
+        "command": "play-conversation GXX_DragonCave_enter",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDragonCave02b",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave02b.on-exit": [
+      {
+        "command": "goto LevelDragonCave03",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-init": [
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,G15_Katzok_impatient,2",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-win": [
+      {
+        "command": "give-unit-experience * 250",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-permanent-wounds *",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute Katzok Slayer",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok Slayer,Dragons",
+        "condition": null
+      },
+      {
+        "command": "give-item DragonScalesItem 4",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDragonCave04",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-battle-task-1": [
+      {
+        "command": "give-items-direct DragonTeethItem",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave04.on-exit": [
+      {
+        "command": "goto LevelDragonCave05",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave05.on-exit": [
+      {
+        "command": "goto LevelDragonCave06",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave06.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,28",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave06.on-win": [
+      {
+        "command": "give-unit-experience * 120",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDragonCave07",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave06.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretNuclearGoblinSappers01",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave06.on-battle-task-1": [
+      {
+        "command": "give-items-direct AntiMagicShieldItem",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave06.on-battle-task-2": [
+      {
+        "command": "give-items-direct EarringsOfViperItem",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave07.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave07.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd01",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave07.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave07.on-battle-task-1": [
+      {
+        "command": "give-items-direct DeathWarriorArmorItem DeathWarriorHelmetItem",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd01.on-exit": [
+      {
+        "command": "unlock-achievement WarbossAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd02",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd02.on-exit": [
+      {
+        "command": "unlock-achievement WarbossAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd03",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd03.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretDwarvenTavern01.on-exit": [
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc",
+        "condition": null
+      },
+      {
+        "command": "give-unit orc",
+        "condition": null
+      },
+      {
+        "command": "give-unit troll",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblincatcher",
+        "condition": null
+      },
+      {
+        "command": "give-unit troll",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretDwarvenTavern02",
+        "condition": null
+      }
+    ],
+    "LevelSecretDwarvenTavern02.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,12",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelSecretDwarvenTavern02.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvenMines05",
+        "condition": null
+      }
+    ],
+    "LevelSecretDwarvenTavern02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSecretNuclearGoblinSappers01.on-exit": [
+      {
+        "command": "remove-units *",
+        "condition": null
+      },
+      {
+        "command": "give-unit nucleargoblinsapper",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblinsapper",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblinsapper",
+        "condition": null
+      },
+      {
+        "command": "give-unit nucleargoblinsapper",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblinsapper",
+        "condition": null
+      },
+      {
+        "command": "give-unit nucleargoblinsapper",
+        "condition": null
+      },
+      {
+        "command": "give-unit goblinsapper",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretNuclearGoblinSappers02",
+        "condition": null
+      }
+    ],
+    "LevelSecretNuclearGoblinSappers02.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,28",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelSecretNuclearGoblinSappers02.on-win": [
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd01",
+        "condition": null
+      }
+    ],
+    "LevelSecretNuclearGoblinSappers02.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 125",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd01",
+        "condition": null
+      }
+    ],
+    "LevelSecretChessboard01.on-exit": [
+      {
+        "command": "remove-units *",
+        "condition": null
+      },
+      {
+        "command": "give-hero paladin King true",
+        "condition": null
+      },
+      {
+        "command": "give-unit oracle Queen true",
+        "condition": null
+      },
+      {
+        "command": "give-unit knight Knight true",
+        "condition": null
+      },
+      {
+        "command": "give-unit knight Knight true",
+        "condition": null
+      },
+      {
+        "command": "give-unit ballista Rook true",
+        "condition": null
+      },
+      {
+        "command": "give-unit ballista Rook true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit pikeman Pawn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit highpriest Bishop true",
+        "condition": null
+      },
+      {
+        "command": "give-unit highpriest Bishop true",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement ChessMasterAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretChessboard02",
+        "condition": null
+      }
+    ],
+    "LevelSecretChessboard02.on-win": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVillage01",
+        "condition": null
+      }
+    ],
+    "LevelSecretChessboard02.on-lose": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVillage01",
+        "condition": null
+      }
+    ],
+    "LevelSecretWyverncastleNinja01.on-exit": [
+      {
+        "command": "goto LevelSecretWyverncastleNinja02",
+        "condition": null
+      }
+    ],
+    "LevelSecretWyverncastleNinja02.on-exit": [
+      {
+        "command": "goto LevelSecretWyverncastleNinja03",
+        "condition": null
+      }
+    ],
+    "LevelSecretWyverncastleNinja03.on-init": [
+      {
+        "command": "give-unit-attribute Hurl ConversationOnDamage,GXX_Hurl_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnDamage,GXX_Katzok_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Katzok ConversationOnTurn,GXX_Katzok_impatient,28",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Goblin_Sapper ConversationOnDetonate,GXX_GoblinSapper_detonate",
+        "condition": null
+      }
+    ],
+    "LevelSecretWyverncastleNinja03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BlackOpsAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWyverncastle08",
+        "condition": null
+      }
+    ],
+    "LevelSecretWyverncastleNinja03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSecretWyverncastleNinja03.on-battle-task-1": [
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "trigger_conditions": {
+    "LevelDwarvenMines03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelDwarvenMines03.on-battle-task-2": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelLabyrinth04b.on-battle-task-1": "(${battle-enemy-type-skeletonmage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelLabyrinth04b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelLabyrinth04b.on-battle-task-3": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelLabyrinth09b.on-battle-task-1": "(${battle-enemy-type-slime-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelLabyrinth09b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelLabyrinth13b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelMagesAndDemons03b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelMagesAndDemons03b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelGoblinAssassins03.on-battle-task-1": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelUndeadServants03b.on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelUndeadServants03b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelChieftain04.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelChieftain04.on-battle-task-2": "(${battle-enemy-race-Ogres-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelWyverncastle04.on-battle-task-1": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelWyverncastle04.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelWyverncastle04b.on-battle-task-1": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+    "LevelWyverncastle04b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelWyverncastle06.on-battle-task-1": "(${battle-enemy-type-necromancer-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelWyverncastle06.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_11)",
+    "LevelDemonsInvasion04.on-battle-task-1": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelDemonsInvasion04.on-battle-task-2": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelIceland03.on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelIceland03.on-battle-task-2": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelDragonCave03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelDragonCave06.on-battle-task-1": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelDragonCave06.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelDragonCave07.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelSecretWyverncastleNinja03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')"
+  },
+  "limits": [
+    "Resource entry coverage does not establish whole-game localization or resource precedence.",
+    "Serialized names and parsed XML commands do not prove runtime triggering.",
+    "Shared base content remains counted in shared resources, not in these campaign totals.",
+    "Original story discrepancies and hidden outcome routes are retained; gameplay scripts are unchanged."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-26",
+  "translated_content_entries": 18,
+  "complete_dialogue_groups": 4,
+  "source_dialogue_content_entries": 1775,
+  "remaining_dialogue_content_entries": 1757,
+  "battle_reference_levels": 8,
+  "battle_initialization_commands_checked": 32,
+  "xml_fields_and_original_archive_checked": true,
+  "previous_editable_properties_preserved": 85,
+  "previous_runtime_properties_preserved": 17,
+  "total_runtime_files": 18,
+  "java_decoded_entries": 10064,
+  "checked_english_fallback_entries": 2238,
+  "fallback_by_resource": {
+    "vampirehuntercampaign-conversations": 1757,
+    "undeadcampaign": 235,
+    "undeadcampaign-conversations": 246
+  },
+  "four_font_styles_and_engine_symbols_passed": true,
+  "inventory_fixture_required_height": 497,
+  "inventory_fixture_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "existing_expansion_xml_checks_passed": true,
+  "description_utf8_bytes": 3804,
+  "description_tables_balanced": true,
+  "bilingual_campaign_names_preserved": true,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false
+}

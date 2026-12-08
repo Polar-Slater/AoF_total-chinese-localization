@@ -54,7 +54,11 @@ public class CheckPilot {
             for (Path file : files.filter(p -> p.toString().endsWith(".properties")).sorted().toList()) {
                 Properties props = new Properties();
                 try (InputStream input = Files.newInputStream(file)) { props.load(input); }
-                if (!"zh".equals(props.getProperty("LOCALE"))) throw new Exception("Wrong locale in " + file);
+                boolean minigameFallback = file.getFileName().toString().equals("minigames-en.properties")
+                    && "en".equals(props.getProperty("LOCALE"))
+                    && "aofzhminigames".equals(props.getProperty("CAMPAIGN"));
+                if (!"zh".equals(props.getProperty("LOCALE")) && !minigameFallback)
+                    throw new Exception("Wrong locale in " + file);
                 for (String key : props.stringPropertyNames()) {
                     for (Font font : styles) checkGlyphs(font, props.getProperty(key), file.getFileName() + ":" + key);
                 }

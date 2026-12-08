@@ -1,0 +1,4966 @@
+{
+  "source_sha256": {
+    "forestcampaign-en.properties": "3c608738a9c19dba0c6ec4beaae79d563ad94af549c2d412bd6f6e9c3822b663",
+    "forestcampaign-conversations-en.properties": "d26d1fc5610df0a953af9adb073f959d070c88ea12d110e959193e331b8fedb4"
+  },
+  "content_entries": 2086,
+  "source_content_entries": 2086,
+  "level_counts": {
+    "LevelElementalist01": 11,
+    "LevelWerewolf01": 11,
+    "LevelWorldMapEventsForestCampaign": 0,
+    "LevelForest01": 8,
+    "LevelForest02": 11,
+    "LevelForest03": 1,
+    "LevelArena01": 1,
+    "LevelArena02": 18,
+    "LevelArena03": 21,
+    "LevelArena04": 12,
+    "LevelArena05": 1,
+    "LevelArena06": 23,
+    "LevelArena07": 1,
+    "LevelArena08": 12,
+    "LevelEscape01": 1,
+    "LevelEscape02": 8,
+    "LevelEscape03": 0,
+    "LevelEscape04": 17,
+    "LevelEscape05": 12,
+    "LevelEscape06": 1,
+    "LevelEscape07": 10,
+    "LevelPlains01": 16,
+    "LevelPlains02": 0,
+    "LevelPlains03": 7,
+    "LevelPlains04": 11,
+    "LevelPlains05": 7,
+    "LevelPlains06a": 0,
+    "LevelPlains06b": 0,
+    "LevelPlains07a": 10,
+    "LevelPlains07b": 10,
+    "LevelPlains08a": 9,
+    "LevelPlains08b": 11,
+    "LevelSwamp01": 2,
+    "LevelSwamp02": 0,
+    "LevelSwamp03": 20,
+    "LevelSwamp04": 1,
+    "LevelUndeadAltar01": 10,
+    "LevelUndeadAltar02": 0,
+    "LevelUndeadAltar03": 12,
+    "LevelSwamp06": 2,
+    "LevelSwamp07": 0,
+    "LevelSwamp08": 28,
+    "LevelSwamp09": 25,
+    "LevelDwarvesMines01": 2,
+    "LevelDwarvesMines02": 0,
+    "LevelDwarvesMines03": 14,
+    "LevelDwarvesMines04": 9,
+    "LevelUnderground01": 14,
+    "LevelUnderground02": 13,
+    "LevelUnderground03": 0,
+    "LevelUnderground04": 14,
+    "LevelUnderground05": 1,
+    "LevelDemonTemple01": 18,
+    "LevelDemonTemple02": 0,
+    "LevelDemonTemple03": 24,
+    "LevelDemonTemple04": 21,
+    "LevelInsectoidTunnels01": 16,
+    "LevelInsectoidTunnels02": 0,
+    "LevelInsectoidTunnels03": 10,
+    "LevelInsectoidTunnels04": 22,
+    "LevelInsectoidTunnels05a": 0,
+    "LevelInsectoidTunnels05b": 0,
+    "LevelInsectoidTunnels05c": 0,
+    "LevelInsectoidTunnels06a": 16,
+    "LevelInsectoidTunnels06b": 16,
+    "LevelInsectoidTunnels06c": 16,
+    "LevelInsectoidTunnels07": 1,
+    "LevelUndergroundLake01": 12,
+    "LevelUndergroundLake02": 0,
+    "LevelUndergroundLake03": 12,
+    "LevelUndeadCrypt01": 26,
+    "LevelUndeadCrypt02": 0,
+    "LevelUndeadCrypt03": 16,
+    "LevelUndeadCrypt04": 8,
+    "LevelCorruptedForest01": 24,
+    "LevelCorruptedForest02": 0,
+    "LevelCorruptedForest03": 17,
+    "LevelCorruptedForest04": 12,
+    "LevelStonehenge01": 30,
+    "LevelStonehenge02": 1,
+    "LevelBloodMoon01": 2,
+    "LevelBloodMoon02": 0,
+    "LevelBloodMoon03": 30,
+    "LevelCity01": 31,
+    "LevelCity02a": 0,
+    "LevelCity02b": 0,
+    "LevelCity03a": 14,
+    "LevelCity03b": 14,
+    "LevelCity04": 1,
+    "LevelMagesGuild01": 11,
+    "LevelMagesGuild02": 0,
+    "LevelMagesGuild03": 14,
+    "LevelMagesGuild04": 51,
+    "LevelMagesGuild05": 24,
+    "LevelTheGoodEnd01": 12,
+    "LevelTheGoodEnd02": 11,
+    "LevelTheGoodEnd03": 2,
+    "LevelZellanLab01": 7,
+    "LevelZellanLab02": 0,
+    "LevelZellanLab03": 29,
+    "LevelZellanLab04": 20,
+    "LevelTheBadEnd01": 1,
+    "LevelTheBadEnd02": 31,
+    "LevelTheBadEnd03": 2,
+    "LevelSecretSwamp01": 32,
+    "LevelSecretSwamp02": 2,
+    "LevelArenaExtra01": 12,
+    "LevelArenaExtra02": 8,
+    "LevelArenaExtra03": 7,
+    "LevelArenaExtra04": 5,
+    "LevelArenaExtra05": 9,
+    "LevelArenaExtra06": 11,
+    "LevelArenaExtra06b": 38,
+    "LevelVolcano01": 24,
+    "LevelVolcano02": 0,
+    "LevelVolcano03": 6,
+    "LevelVolcano04": 20,
+    "LevelSecretBlackMonolith01": 29,
+    "LevelDefeatForest": 1,
+    "LevelDefeatArena": 1,
+    "LevelDefeatEscape": 1,
+    "LevelDefeat": 1,
+    "LevelDefeatUndeadAltar": 1,
+    "LevelDefeatUnderground": 1,
+    "LevelDefeatCity": 1,
+    "LevelDefeatZellanLab": 1
+  },
+  "title_and_description_entries": 2,
+  "dialogue_counts": {
+    "F01_Dryad_damage": 4,
+    "F01_Footman_panic": 4,
+    "F01_Knight_damage": 4,
+    "F01_WaspNest_damage": 2,
+    "F02_Announcer_damage": 6,
+    "F02_Announcer_death": 8,
+    "F02_Arena_hint1": 6,
+    "F02_Arena_hint2": 8,
+    "F02_Azil_damage": 4,
+    "F02_Azil_death": 4,
+    "F02_Azil_panic": 4,
+    "F02_BalvarOrNairiOrHydra_death": 6,
+    "F02_Balvar_damage": 4,
+    "F02_Balvar_panic": 4,
+    "F02_Barbarian_death": 4,
+    "F02_Hydra_damage": 4,
+    "F02_Ogre_control": 6,
+    "F02_Ogre_death": 6,
+    "F02_Troll_damage": 6,
+    "F03_Footman_damage": 2,
+    "F04_CarnivorousIvy_death": 2,
+    "F04_Mandragora_damage": 8,
+    "F04_Mandragora_detonate": 6,
+    "F05_Anvil_damage": 2,
+    "F05_OrcOrEnt_damage": 12,
+    "F05_OrcOrEnt_death": 2,
+    "F06_Balvar_damage": 10,
+    "F06_FireWand_gain": 16,
+    "F06_Fungusoid_death": 6,
+    "F07_Noea_death": 8,
+    "F07_Skeleton_death": 4,
+    "F07_UndeadAltar_death": 10,
+    "F07_Zombie_damage": 2,
+    "F07_Zombie_death": 4,
+    "F08_Harpy_death": 6,
+    "F08_Lexa_damage": 6,
+    "F09_DwarfLord_damage": 6,
+    "F09_Dwarf_damage": 10,
+    "F09_Dwarf_death": 8,
+    "F09_Golem_activation": 10,
+    "F10_Bear_death": 10,
+    "F10_EvilEyes_damage": 6,
+    "F10_EvilEyes_death": 8,
+    "F10_Slime_damage": 10,
+    "F10_WyvernEggs_damage": 6,
+    "F11_Fiend_death": 12,
+    "F11_Shop_enter": 2,
+    "F12_Insectoid_damage": 6,
+    "F12_Insectoid_death": 10,
+    "F13_InsectoidLarva_death": 12,
+    "F13_Insectoid_damage": 6,
+    "F13_Insectoid_death": 8,
+    "F14_DragonStatue_damage": 2,
+    "F14_EarthElemental_activation": 12,
+    "F14_EarthElemental_death": 10,
+    "F14_Hydra_death": 10,
+    "F14_Warlock_activation": 14,
+    "F14_WaterElemental_activation": 14,
+    "F15_GhostDragon_damage": 10,
+    "F15_GhostDragon_death": 24,
+    "F16_Abomination_death": 8,
+    "F16_Golem_death": 8,
+    "F16_Sobor_damage": 8,
+    "F16_Sobor_death": 8,
+    "F16_Spider_damage": 10,
+    "F17_Ballista_death": 4,
+    "F17_Blademaster_damage": 4,
+    "F17_Knight_activation": 12,
+    "F17_Knight_death": 4,
+    "F17_Ranger_damage": 8,
+    "F18_Blademaster_damage": 8,
+    "F18_Mage_control": 10,
+    "F18_Mage_death": 6,
+    "F19_Azil_turn": 8,
+    "F19_Zellan_control": 14,
+    "F19_Zellan_damage": 10,
+    "F19_Zellan_death": 14,
+    "F19_Zellan_panic": 6,
+    "F19_Zellan_turn": 10,
+    "F20_Bouser_death": 2,
+    "F20_Xella_death": 2,
+    "F21_Balvar_damage": 8,
+    "F21_Balvar_death": 8,
+    "F21_FungusoidVampiric_activation": 2,
+    "F21_Fungusoid_activation": 2,
+    "F21_Items_unequipped": 2,
+    "F21_Lexa_activation": 2,
+    "F21_Nairi_death": 8,
+    "F22_Blademaster_death": 6,
+    "FXX_Balvar_panic": 2,
+    "FXX_Base_unlocked": 12,
+    "FXX_Lexa_rose": 10,
+    "FXX_MagesBazaar_enter": 12,
+    "FXX_Nairi_rose": 10,
+    "FXX_NatureSpring_heal": 2,
+    "FXX_Please_review_us": 20,
+    "FXX_ShadowRealm_enter": 16,
+    "FXX_Slurpy_death": 8,
+    "FXX_SoulsWell_sacrifice": 16,
+    "FXX_SwampWillow_activation": 12,
+    "FXX_Ted_Zellan_lab": 14,
+    "FXX_Ted_death": 10,
+    "FXX_TransmuterLab_enter": 20,
+    "FXX_Unicorn_exist": 28
+  },
+  "commands": {
+    "LevelElementalist01.on-select-1": [
+      {
+        "command": "open-page https://store.steampowered.com/app/688460/Age_of_Fear_3_The_Elementalist_Expansion/",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelElementalist01.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWerewolf01.on-select-1": [
+      {
+        "command": "open-page https://store.steampowered.com/app/791580/Age_of_Fear_3_The_Blood_and_Moon_Expansion/",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWerewolf01.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWorldMapEventsForestCampaign.on-day": [
+      {
+        "command": "play-conversation FXX_Unicorn_exist",
+        "condition": null
+      }
+    ],
+    "LevelForest01.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-regular dryadsorceress Karli true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli NatureWisdom",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli PigPolymorphSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli ChainLightingSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli BeesSwarmSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Karli MagicPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit direbear Iron_Claw true",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Felice true",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Lucie true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Scorchwood true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Maple_Bark true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Clever_Cherry true",
+        "condition": null
+      },
+      {
+        "command": "give-unit entsaproling Hazelburn true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Felice ConversationOnDamage,F01_Dryad_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lucie ConversationOnDamage,F01_Dryad_damage",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForest02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest01.on-select-2": [
+      {
+        "command": "give-unit drider Balvar true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Madness",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityAxeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityShieldItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 121",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Nairi true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi BeesSwarmSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Loyal",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi RingOfScholarItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi AmuletOfLifeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 273",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1500 true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelPlains01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest02.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold -999999",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement GreenpeaceAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest03",
+        "condition": null
+      }
+    ],
+    "LevelForest02.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest03",
+        "condition": null
+      }
+    ],
+    "LevelForest03.on-exit": [
+      {
+        "command": "goto LevelArena01",
+        "condition": null
+      }
+    ],
+    "LevelArena01.on-exit": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "give-unit drider Balvar true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Madness",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityAxeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar QualityShieldItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryad Nairi true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi BeesSwarmSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Loyal",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi RingOfScholarItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi AmuletOfLifeItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDamage,F02_Balvar_damage",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena02",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-win": [
+      {
+        "command": "unlock-level LevelArena03",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArena02.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArena03.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena04",
+        "condition": null
+      }
+    ],
+    "LevelArena03.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-win": [
+      {
+        "command": "goto LevelArena05",
+        "condition": null
+      }
+    ],
+    "LevelArena04.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArena05.on-exit": [
+      {
+        "command": "goto LevelArena06",
+        "condition": null
+      }
+    ],
+    "LevelArena06.on-select-1": [
+      {
+        "command": "goto LevelArena07",
+        "condition": null
+      }
+    ],
+    "LevelArena06.on-select-2": [
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelArena07.on-exit": [
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDamage,F02_Balvar_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,F02_Balvar_panic",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDeath,F02_BalvarOrNairiOrHydra_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi ConversationOnDeath,F02_BalvarOrNairiOrHydra_death",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArena08",
+        "condition": null
+      }
+    ],
+    "LevelArena08.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelArena08.on-win": [
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelArena08.on-lose": [
+      {
+        "command": "goto LevelEscape01",
+        "condition": null
+      }
+    ],
+    "LevelEscape01.on-exit": [
+      {
+        "command": "unlock-level LevelEscape02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelEscape02.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelEscape03",
+        "condition": null
+      }
+    ],
+    "LevelEscape03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelEscape03.on-win": [
+      {
+        "command": "goto LevelEscape04",
+        "condition": null
+      }
+    ],
+    "LevelEscape03.on-lose": [
+      {
+        "command": "goto LevelDefeatEscape",
+        "condition": null
+      }
+    ],
+    "LevelEscape04.on-select-1": [
+      {
+        "command": "goto LevelEscape05",
+        "condition": null
+      }
+    ],
+    "LevelEscape04.on-select-2": [
+      {
+        "command": "goto LevelEscape07",
+        "condition": null
+      }
+    ],
+    "LevelEscape05.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelEscape05.on-win": [
+      {
+        "command": "goto LevelEscape06",
+        "condition": null
+      }
+    ],
+    "LevelEscape05.on-lose": [
+      {
+        "command": "goto LevelDefeatEscape",
+        "condition": null
+      }
+    ],
+    "LevelEscape06.on-exit": [
+      {
+        "command": "goto LevelEscape07",
+        "condition": null
+      }
+    ],
+    "LevelEscape07.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelEscape07.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement FreedomAchievement",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelPlains01",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelEscape07.on-lose": [
+      {
+        "command": "goto LevelDefeatEscape",
+        "condition": null
+      }
+    ],
+    "LevelEscape07.on-battle-task-1": [
+      {
+        "command": "give-item LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelEscape07.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelPlains01.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit carnivorousivymutated Slurpy true",
+        "condition": null
+      },
+      {
+        "command": "give-unit carnivorousivy * true",
+        "condition": null
+      },
+      {
+        "command": "give-unit carnivorousivy * true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPlains02",
+        "condition": null
+      }
+    ],
+    "LevelPlains02.on-exit": [
+      {
+        "command": "goto LevelPlains03",
+        "condition": null
+      }
+    ],
+    "LevelPlains03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelPlains03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPlains04",
+        "condition": null
+      }
+    ],
+    "LevelPlains03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelPlains03.on-battle-task-1": [
+      {
+        "command": "give-items-direct SilverBarItem",
+        "condition": null
+      }
+    ],
+    "LevelPlains04.on-exit": [
+      {
+        "command": "unlock-level LevelPlains05",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelStonehenge01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelPlains05.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPlains06b",
+        "condition": null
+      }
+    ],
+    "LevelPlains05.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPlains06a",
+        "condition": null
+      }
+    ],
+    "LevelPlains06a.on-exit": [
+      {
+        "command": "goto LevelPlains07a",
+        "condition": null
+      }
+    ],
+    "LevelPlains06b.on-exit": [
+      {
+        "command": "goto LevelPlains07b",
+        "condition": null
+      }
+    ],
+    "LevelPlains07a.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelPlains07a.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPlains08a",
+        "condition": null
+      }
+    ],
+    "LevelPlains07a.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelPlains07a.on-battle-task-1": [
+      {
+        "command": "give-items-direct QualityHelmetItem",
+        "condition": null
+      }
+    ],
+    "LevelPlains07a.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelPlains07b.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelPlains07b.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelPlains08b",
+        "condition": null
+      }
+    ],
+    "LevelPlains07b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelPlains07b.on-battle-task-1": [
+      {
+        "command": "give-items-direct QualityHelmetItem",
+        "condition": null
+      }
+    ],
+    "LevelPlains07b.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelPlains08a.on-init": [
+      {
+        "command": "give-unit-attribute Balvar FlameAxeItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar RingOfAntiMagicItem",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi PhasingCapeItem",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelPlains08a.on-exit": [
+      {
+        "command": "unlock-level LevelSwamp01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelPlains08b.on-init": [
+      {
+        "command": "give-unit ent Iron_Bark",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelPlains08b.on-exit": [
+      {
+        "command": "unlock-level LevelSwamp01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSwamp01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamp02",
+        "condition": null
+      }
+    ],
+    "LevelSwamp02.on-init": [
+      {
+        "command": "play-conversation F06_FireWand_gain",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi FireWandItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamp02.on-exit": [
+      {
+        "command": "give-unit-attribute Balvar ConversationOnDamage,F06_Balvar_damage",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamp03",
+        "condition": null
+      }
+    ],
+    "LevelSwamp03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelSwamp03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamp04",
+        "condition": null
+      }
+    ],
+    "LevelSwamp03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSwamp03.on-battle-task-1": [
+      {
+        "command": "give-items-direct SapphireItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamp03.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfProtectionItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamp04.on-exit": [
+      {
+        "command": "unlock-level LevelSwamp06",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelUndeadAltar01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelArenaExtra01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadAltar02",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar02.on-exit": [
+      {
+        "command": "goto LevelUndeadAltar03",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi UndeadCrownItem",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement CrownOfUndeadAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar03.on-lose": [
+      {
+        "command": "goto LevelDefeatUndeadAltar",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar03.on-battle-task-1": [
+      {
+        "command": "give-items-direct HolyPendantItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadAltar03.on-battle-task-2": [
+      {
+        "command": "give-items-direct SapphireItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamp06.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamp07",
+        "condition": null
+      }
+    ],
+    "LevelSwamp07.on-exit": [
+      {
+        "command": "goto LevelSwamp08",
+        "condition": null
+      }
+    ],
+    "LevelSwamp08.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelSwamp08.on-win": [
+      {
+        "command": "remove-units [+New]Lexa false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretSwamp01",
+        "condition": null
+      }
+    ],
+    "LevelSwamp08.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Lexa false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 40",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretSwamp01",
+        "condition": null
+      }
+    ],
+    "LevelSwamp08.on-battle-task-1": [
+      {
+        "command": "give-items-direct RingOfMagicItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamp08.on-battle-task-2": [
+      {
+        "command": "give-items-direct MagicPotionItem MagicPotionItem MagicPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSwamp09.on-init": [
+      {
+        "command": "give-gold 600 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit witch Lexa",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Hero,3,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa BrokenHeart",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa SphereOfMagicItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa RingOfAgilityItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa TribalNecklaceItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Lexa 332",
+        "condition": null
+      }
+    ],
+    "LevelSwamp09.on-exit": [
+      {
+        "command": "unlock-level LevelDwarvesMines01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelUnderground01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvesMines02",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines02.on-exit": [
+      {
+        "command": "goto LevelDwarvesMines03",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvesMines04",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines03.on-battle-task-1": [
+      {
+        "command": "give-items-direct FireStoneItem",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines03.on-battle-task-2": [
+      {
+        "command": "give-items-direct RubyItem",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesMines04.on-exit": [
+      {
+        "command": "give-gold 800",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUnderground01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUnderground02",
+        "condition": null
+      }
+    ],
+    "LevelUnderground02.on-exit": [
+      {
+        "command": "goto LevelUnderground03",
+        "condition": null
+      }
+    ],
+    "LevelUnderground03.on-exit": [
+      {
+        "command": "give-unit-attribute Balvar Berserker,Dire_Bear",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUnderground04",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUnderground05",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-battle-task-1": [
+      {
+        "command": "give-items-direct WarhornItem",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-battle-task-2": [
+      {
+        "command": "give-items-direct SilverBarItem SilverBarItem",
+        "condition": null
+      }
+    ],
+    "LevelUnderground05.on-exit": [
+      {
+        "command": "unlock-level LevelDemonTemple01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelInsectoidTunnels01",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDemonTemple02",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple02.on-init": [
+      {
+        "command": "play-conversation F11_Shop_enter",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple02.on-exit": [
+      {
+        "command": "goto LevelDemonTemple03",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDemonTemple04",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple03.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple03.on-battle-task-1": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple03.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple04.on-select-1": [
+      {
+        "command": "upgrade-unit [+Hero]Balvar driderwarrior",
+        "condition": null
+      },
+      {
+        "command": "give-item DemonHeartItem",
+        "condition": "${item-DemonHeartItem-count}=='0'"
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDemonTemple04.on-select-2": [
+      {
+        "command": "upgrade-unit [+Hero]Balvar driderbloodmage",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BloodMagicAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-item DemonHeartItem",
+        "condition": "${item-DemonHeartItem-count}=='0'"
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelInsectoidTunnels02",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels02.on-exit": [
+      {
+        "command": "goto LevelInsectoidTunnels03",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelInsectoidTunnels04",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels03.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels03.on-battle-task-1": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels03.on-battle-task-2": [
+      {
+        "command": "give-items-direct ThornBraceletItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels04.on-select-1": [
+      {
+        "command": "goto LevelInsectoidTunnels05b",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels04.on-select-2": [
+      {
+        "command": "goto LevelInsectoidTunnels05a",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels04.on-select-3": [
+      {
+        "command": "goto LevelInsectoidTunnels05c",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels05a.on-exit": [
+      {
+        "command": "goto LevelInsectoidTunnels06a",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels05b.on-exit": [
+      {
+        "command": "goto LevelInsectoidTunnels06b",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels05c.on-exit": [
+      {
+        "command": "goto LevelInsectoidTunnels06c",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06a.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06a.on-win": [
+      {
+        "command": "give-unit-attribute Ted Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Ted MeatDiet",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Ted 151",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelInsectoidTunnels07",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06a.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06a.on-battle-task-1": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06a.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfMagicItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06b.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06b.on-win": [
+      {
+        "command": "give-unit-attribute Ted Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Ted MeatDiet",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Ted 151",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelInsectoidTunnels07",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06b.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06b.on-battle-task-1": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06b.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfMagicItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06c.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06c.on-win": [
+      {
+        "command": "give-unit-attribute Ted Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Ted MeatDiet",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Ted 151",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelInsectoidTunnels07",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06c.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06c.on-battle-task-1": [
+      {
+        "command": "give-items-direct GoldBarItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels06c.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfMagicItem",
+        "condition": null
+      }
+    ],
+    "LevelInsectoidTunnels07.on-exit": [
+      {
+        "command": "unlock-level LevelUndergroundLake01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelUndeadCrypt01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelCorruptedForest01",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndergroundLake02",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake02.on-exit": [
+      {
+        "command": "goto LevelUndergroundLake03",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake03.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake03.on-lose": [
+      {
+        "command": "goto LevelDefeatUnderground",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake03.on-battle-task-1": [
+      {
+        "command": "give-items-direct BattleMaskItem",
+        "condition": null
+      }
+    ],
+    "LevelUndergroundLake03.on-battle-task-2": [
+      {
+        "command": "give-items-direct SapphireItem SapphireItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadCrypt01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadCrypt02",
+        "condition": null
+      }
+    ],
+    "LevelUndeadCrypt02.on-exit": [
+      {
+        "command": "goto LevelUndeadCrypt03",
+        "condition": null
+      }
+    ],
+    "LevelUndeadCrypt03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelUndeadCrypt03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndeadCrypt03.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadCrypt04",
+        "condition": null
+      }
+    ],
+    "LevelUndeadCrypt04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "upgrade-unit [+Hero]Nairi dryadsorceress",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 120",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCorruptedForest02",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest02.on-exit": [
+      {
+        "command": "goto LevelCorruptedForest03",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest03.on-exit": [
+      {
+        "command": "goto LevelCorruptedForest04",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest04.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest04.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelBloodMoon01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelCity01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelVolcano01",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest04.on-lose": [
+      {
+        "command": "goto LevelDefeatCity",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest04.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicPotionItem MagicPotionItem MagicPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelCorruptedForest04.on-battle-task-2": [
+      {
+        "command": "give-items-direct SacrificialMaskItem",
+        "condition": null
+      }
+    ],
+    "LevelStonehenge01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-regular dryadhuntress Igelia",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Igelia 38",
+        "condition": null
+      },
+      {
+        "command": "give-unit dryadhuntress Teri",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Teri 121",
+        "condition": null
+      },
+      {
+        "command": "goto LevelStonehenge02",
+        "condition": null
+      }
+    ],
+    "LevelStonehenge02.on-exit": [
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForestPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation FXX_Base_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelBloodMoon02",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon02.on-exit": [
+      {
+        "command": "goto LevelBloodMoon03",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon03.on-win": [
+      {
+        "command": "unlock-level LevelSecretBlackMonolith01",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon03.on-lose": [
+      {
+        "command": "goto LevelDefeatCity",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon03.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelBloodMoon03.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfPoisonResistanceItem",
+        "condition": null
+      }
+    ],
+    "LevelCity01.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCity02a",
+        "condition": null
+      }
+    ],
+    "LevelCity01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCity02b",
+        "condition": null
+      }
+    ],
+    "LevelCity02a.on-exit": [
+      {
+        "command": "goto LevelCity03a",
+        "condition": null
+      }
+    ],
+    "LevelCity02b.on-exit": [
+      {
+        "command": "goto LevelCity03b",
+        "condition": null
+      }
+    ],
+    "LevelCity03a.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelCity03a.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCity04",
+        "condition": null
+      }
+    ],
+    "LevelCity03a.on-lose": [
+      {
+        "command": "goto LevelDefeatCity",
+        "condition": null
+      }
+    ],
+    "LevelCity03a.on-battle-task-1": [
+      {
+        "command": "give-items-direct AmuletOfDestructionItem",
+        "condition": null
+      }
+    ],
+    "LevelCity03a.on-battle-task-2": [
+      {
+        "command": "give-items-direct RubyItem RubyItem",
+        "condition": null
+      }
+    ],
+    "LevelCity03b.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelCity03b.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCity04",
+        "condition": null
+      }
+    ],
+    "LevelCity03b.on-lose": [
+      {
+        "command": "goto LevelDefeatCity",
+        "condition": null
+      }
+    ],
+    "LevelCity03b.on-battle-task-1": [
+      {
+        "command": "give-items-direct AmuletOfDestructionItem",
+        "condition": null
+      }
+    ],
+    "LevelCity03b.on-battle-task-2": [
+      {
+        "command": "give-items-direct RubyItem RubyItem",
+        "condition": null
+      }
+    ],
+    "LevelCity04.on-exit": [
+      {
+        "command": "unlock-level LevelMagesGuild01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild01.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMagesGuild02",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild02.on-exit": [
+      {
+        "command": "goto LevelMagesGuild03",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild03.on-init": [
+      {
+        "command": "set-val forestcampaign-cathedral-available no",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild03.on-win": [
+      {
+        "command": "give-unit-experience * 120",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMagesGuild04",
+        "condition": "${forestcampaign-cathedral-available}!='no'"
+      },
+      {
+        "command": "goto LevelMagesGuild05",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild03.on-lose": [
+      {
+        "command": "goto LevelDefeatCity",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild03.on-battle-task-1": [
+      {
+        "command": "give-items-direct ArchmageHoodItem",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild03.on-battle-task-2": [
+      {
+        "command": "give-items-direct ShimmerItem",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild04.on-select-1": [
+      {
+        "command": "goto LevelZellanLab01",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild04.on-select-2": [
+      {
+        "command": "goto LevelTheGoodEnd01",
+        "condition": null
+      }
+    ],
+    "LevelMagesGuild05.on-exit": [
+      {
+        "command": "goto LevelZellanLab01",
+        "condition": null
+      }
+    ],
+    "LevelTheGoodEnd01.on-exit": [
+      {
+        "command": "goto LevelTheGoodEnd02",
+        "condition": null
+      }
+    ],
+    "LevelTheGoodEnd02.on-exit": [
+      {
+        "command": "unlock-achievement HumanAgainAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheGoodEnd03",
+        "condition": null
+      }
+    ],
+    "LevelTheGoodEnd03.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab01.on-exit": [
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache B Ted false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache B Azil false",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "remove-units Nairi false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache B",
+        "condition": null
+      },
+      {
+        "command": "goto LevelZellanLab02",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab02.on-init": [
+      {
+        "command": "select-unit Ted true",
+        "condition": null
+      },
+      {
+        "command": "play-conversation FXX_Ted_Zellan_lab",
+        "condition": "${selected-unit-id}!=''"
+      }
+    ],
+    "LevelZellanLab02.on-exit": [
+      {
+        "command": "goto LevelZellanLab03",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab03.on-init": [
+      {
+        "command": "remove-unit-attribute Ted ConversationOnDeath",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Azil ConversationOnTurn,F19_Azil_turn,2",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab03.on-win": [
+      {
+        "command": "remove-units [+New]Zellan false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "goto LevelZellanLab04",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab03.on-lose": [
+      {
+        "command": "goto LevelDefeatZellanLab",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab03.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelZellanLab04.on-exit": [
+      {
+        "command": "goto LevelTheBadEnd01",
+        "condition": null
+      }
+    ],
+    "LevelTheBadEnd01.on-exit": [
+      {
+        "command": "unlock-achievement MonsterForeverAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheBadEnd02",
+        "condition": null
+      }
+    ],
+    "LevelTheBadEnd02.on-exit": [
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "remove-units Lexa",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelDwarvesMines01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelDemonTemple01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelUndergroundLake01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelBloodMoon01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelVolcano01",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelSecretBlackMonolith01",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheBadEnd03",
+        "condition": null
+      }
+    ],
+    "LevelTheBadEnd03.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretSwamp01.on-exit": [
+      {
+        "command": "unequip-items *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A Balvar false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Balvar false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * true",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nairi ConversationOnDeath,F21_Nairi_death",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretSwamp02",
+        "condition": null
+      }
+    ],
+    "LevelSecretSwamp02.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Balvar ConversationOnPanic,FXX_Balvar_panic",
+        "condition": null
+      }
+    ],
+    "LevelSecretSwamp02.on-win": [
+      {
+        "command": "remove-units [+New]Lexa false",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement LoversSpatAchievement",
+        "condition": null
+      },
+      {
+        "command": "play-conversation F21_Items_unequipped",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamp09",
+        "condition": null
+      }
+    ],
+    "LevelSecretSwamp02.on-lose": [
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement LoversSpatAchievement",
+        "condition": null
+      },
+      {
+        "command": "play-conversation F21_Items_unequipped",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSwamp09",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArenaExtra02",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra02.on-init": [
+      {
+        "command": "add-units-cache C Balvar false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Balvar false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra02.on-win": [
+      {
+        "command": "give-unit-experience * 40",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelArenaExtra03",
+        "condition": null
+      },
+      {
+        "command": "play-conversation F02_Arena_hint1",
+        "condition": "(${hero-Lexa-type}!='')"
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra02.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra03.on-init": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache C Balvar false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Balvar false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra03.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "give-gold 200",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelArenaExtra04",
+        "condition": null
+      },
+      {
+        "command": "play-conversation F02_Arena_hint2",
+        "condition": "(${hero-Lexa-type}!='')"
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra03.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra04.on-init": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache C Balvar false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Balvar false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra04.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "give-gold 250",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelArenaExtra05",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra04.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra05.on-init": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache C Balvar false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Balvar false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra05.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelArenaExtra06",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra05.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra06.on-init": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache C Balvar false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Balvar false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra06.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelArenaExtra06b",
+        "condition": "${unit-type-dwarflord-count}!='0'"
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra06.on-lose": [
+      {
+        "command": "goto LevelDefeatArena",
+        "condition": null
+      }
+    ],
+    "LevelArenaExtra06b.on-exit": [
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "give-item EndlessPurseItem",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVolcano01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVolcano02",
+        "condition": null
+      }
+    ],
+    "LevelVolcano02.on-exit": [
+      {
+        "command": "goto LevelVolcano03",
+        "condition": null
+      }
+    ],
+    "LevelVolcano03.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      }
+    ],
+    "LevelVolcano03.on-win": [
+      {
+        "command": "remove-units [+New]Bel'Xella false",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Bouser false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVolcano04",
+        "condition": null
+      }
+    ],
+    "LevelVolcano03.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Bel'Xella false",
+        "condition": null
+      },
+      {
+        "command": "remove-units [+New]Bouser false",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVolcano04",
+        "condition": null
+      }
+    ],
+    "LevelVolcano03.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelVolcano03.on-battle-task-2": [
+      {
+        "command": "give-items-direct RingOfLightingItem",
+        "condition": null
+      }
+    ],
+    "LevelVolcano04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretBlackMonolith01.on-init": [
+      {
+        "command": "give-unit-attribute Ted ConversationOnDeath,FXX_Ted_death",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Slurpy ConversationOnDeath,FXX_Slurpy_death",
+        "condition": null
+      }
+    ],
+    "LevelSecretBlackMonolith01.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretBlackMonolith01.on-lose": [
+      {
+        "command": "goto LevelDefeatForest",
+        "condition": null
+      }
+    ],
+    "LevelSecretBlackMonolith01.on-battle-task-1": [
+      {
+        "command": "give-items-direct InvulnerabilityPotionItem InvulnerabilityPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelSecretBlackMonolith01.on-battle-task-2": [
+      {
+        "command": "give-items-direct SapphireItem SapphireItem",
+        "condition": null
+      }
+    ],
+    "LevelDefeatForest.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatArena.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatEscape.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatUndeadAltar.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatUnderground.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatCity.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatZellanLab.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "conditions": {
+    "LevelWorldMapEventsForestCampaign.on-day": "(${unit-type-unicorn-count}!='0')AND(${hero-Lexa-type}!='')",
+    "LevelEscape07.on-battle-task-1": "(${battle-enemy-race-Beasts-count}=='0')AND(${battle-enemy-race-Spiders-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelEscape07.on-battle-task-2": "(${battle-enemy-race-Soldiers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelPlains03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelPlains07a.on-battle-task-1": "(${battle-enemy-race-Wolves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelPlains07a.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelPlains07b.on-battle-task-1": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelPlains07b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelSwamp03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelSwamp03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}LESS_EQUAL_1)",
+    "LevelUndeadAltar03.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+    "LevelUndeadAltar03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelSwamp08.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelSwamp08.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelDwarvesMines03.on-battle-task-1": "(${battle-enemy-type-dwarfflamethrower-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelDwarvesMines03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelUnderground04.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+    "LevelUnderground04.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelDemonTemple03.on-battle-task-1": "(${battle-enemy-type-fiend-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelDemonTemple03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelInsectoidTunnels03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelInsectoidTunnels03.on-battle-task-2": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelInsectoidTunnels06a.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelInsectoidTunnels06a.on-battle-task-2": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelInsectoidTunnels06b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelInsectoidTunnels06b.on-battle-task-2": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelInsectoidTunnels06c.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelInsectoidTunnels06c.on-battle-task-2": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelUndergroundLake03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelUndergroundLake03.on-battle-task-2": "(${battle-enemy-race-Hydras-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelCorruptedForest04.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelCorruptedForest04.on-battle-task-2": "(${battle-enemy-type-skeletonmage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelBloodMoon03.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelBloodMoon03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelCity03a.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+    "LevelCity03a.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "LevelCity03b.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+    "LevelCity03b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+    "LevelMagesGuild03.on-battle-task-1": "(${battle-enemy-type-mage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+    "LevelMagesGuild03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_15)",
+    "LevelZellanLab03.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelVolcano03.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelVolcano03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelSecretBlackMonolith01.on-battle-task-1": "(${battle-enemy-type-skeletonmage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelSecretBlackMonolith01.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)"
+  },
+  "choices": {
+    "LevelElementalist01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open Age of Fear 3: The Elementalist Expansion",
+      "description": "Open website.",
+      "icon-menu": "www.png",
+      "commands": [
+        {
+          "command": "open-page https://store.steampowered.com/app/688460/Age_of_Fear_3_The_Elementalist_Expansion/",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelElementalist01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWerewolf01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open Age of Fear 3: The Blood and Moon Expansion",
+      "description": "Open website.",
+      "icon-menu": "www.png",
+      "commands": [
+        {
+          "command": "open-page https://store.steampowered.com/app/791580/Age_of_Fear_3_The_Blood_and_Moon_Expansion/",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWerewolf01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-regular dryadsorceress Karli true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Karli Veteran",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Karli NatureWisdom",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Karli PigPolymorphSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Karli ChainLightingSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Karli BeesSwarmSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Karli MagicPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit direbear Iron_Claw true",
+          "condition": null
+        },
+        {
+          "command": "give-unit dryad Felice true",
+          "condition": null
+        },
+        {
+          "command": "give-unit dryad Lucie true",
+          "condition": null
+        },
+        {
+          "command": "give-unit entsaproling Scorchwood true",
+          "condition": null
+        },
+        {
+          "command": "give-unit entsaproling Maple_Bark true",
+          "condition": null
+        },
+        {
+          "command": "give-unit entsaproling Clever_Cherry true",
+          "condition": null
+        },
+        {
+          "command": "give-unit entsaproling Hazelburn true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Felice ConversationOnDamage,F01_Dryad_damage",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lucie ConversationOnDamage,F01_Dryad_damage",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelForest02",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "give-unit drider Balvar true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Balvar Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Balvar Madness",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Balvar Strong",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Balvar QualityAxeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Balvar QualityShieldItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 121",
+          "condition": null
+        },
+        {
+          "command": "give-unit dryad Nairi true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nairi Hero,2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nairi BeesSwarmSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nairi Loyal",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nairi RingOfScholarItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nairi AmuletOfLifeItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Nairi LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 273",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1500 true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelPlains01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Wait. After the next fight...",
+      "description": "Continue arena fights.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelArena04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Escape now!",
+      "description": "Break out while you can!",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelEscape01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena06.on-select-1": {
+      "type": "on-select-1",
+      "text": "We are ready for the next fight.",
+      "description": "Continue arena fights.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelArena07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelArena06.on-select-2": {
+      "type": "on-select-2",
+      "text": "Fine! We are escaping!",
+      "description": "Escape!",
+      "icon-menu": "exit.png",
+      "commands": [
+        {
+          "command": "goto LevelEscape01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelEscape04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's kill it!",
+      "description": "Wait for the monster.",
+      "icon-menu": "wait.png",
+      "commands": [
+        {
+          "command": "goto LevelEscape05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelEscape04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Best to keep our distance.",
+      "description": "Steer clear of the sounds.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "goto LevelEscape07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains05.on-select-1": {
+      "type": "on-select-1",
+      "text": "Dryad would have helped the Ents.",
+      "description": "Fight among Ents.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        },
+        {
+          "command": "goto LevelPlains06b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains05.on-select-2": {
+      "type": "on-select-2",
+      "text": "Drider would have helped the Greenskins.",
+      "description": "Fight among Orcs.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1000",
+          "condition": null
+        },
+        {
+          "command": "goto LevelPlains06a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDemonTemple04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Overcome and reject demon!",
+      "description": "Balvar evolves into Warrior.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "upgrade-unit [+Hero]Balvar driderwarrior",
+          "condition": null
+        },
+        {
+          "command": "give-item DemonHeartItem",
+          "condition": "${item-DemonHeartItem-count}=='0'"
+        },
+        {
+          "command": "give-gold 500",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDemonTemple04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Absorb demon and his magic!",
+      "description": "Balvar evolves into Blood Mage.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "upgrade-unit [+Hero]Balvar driderbloodmage",
+          "condition": null
+        },
+        {
+          "command": "unlock-achievement BloodMagicAchievement",
+          "condition": null
+        },
+        {
+          "command": "give-item DemonHeartItem",
+          "condition": "${item-DemonHeartItem-count}=='0'"
+        },
+        {
+          "command": "give-gold 500",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels04.on-select-1": {
+      "type": "on-select-1",
+      "text": "Help to defend the hive!",
+      "description": "Join defenders.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelInsectoidTunnels05b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Destroy the insectoids hive!",
+      "description": "Join attackers.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelInsectoidTunnels05a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels04.on-select-3": {
+      "type": "on-select-3",
+      "text": "Kill them all!",
+      "description": "Kill anything that moves.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelInsectoidTunnels05c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCity01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Those guards look weak. Charge!",
+      "description": "Attack the city gates during the day.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelCity02a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCity01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will sneak in at night.",
+      "description": "Attack the city gates during the night.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelCity02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesGuild01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's explore more.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesGuild01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Zellan needs to pay!",
+      "description": "Begin the final chapter.",
+      "icon-attribute": "powerstrikeattack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelMagesGuild02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesGuild04.on-select-1": {
+      "type": "on-select-1",
+      "text": "It's time to pay Zellan a visit!",
+      "description": "CONTINUE: Fight Zellan!=BR=(Nairi will leave team)",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelZellanLab01",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesGuild04.on-select-2": {
+      "type": "on-select-2",
+      "text": "Go to the cathedral.",
+      "description": "END GAME: Regain your humanity.",
+      "icon-menu": "endgame.png",
+      "commands": [
+        {
+          "command": "goto LevelTheGoodEnd01",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelEscape07.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Healing Brew: Eliminate all Spiders and Rats before turn four",
+      "condition": "(${battle-enemy-race-Beasts-count}=='0')AND(${battle-enemy-race-Spiders-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-item LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelEscape07.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Healing Brew: Kill all Soldiers before turn four",
+      "condition": "(${battle-enemy-race-Soldiers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Silver Bar: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct SilverBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains07a.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Quality Helmet: Kill all Wolves before turn four",
+      "condition": "(${battle-enemy-race-Wolves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct QualityHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains07a.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Healing Brew: Win battle before turn six",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains07b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Quality Helmet: Kill all Goblins before turn four",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct QualityHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelPlains07b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Healing Brew: Win battle before turn six",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamp03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Sapphire: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct SapphireItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamp03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Protection: Don't lose more than one unit",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}LESS_EQUAL_1)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfProtectionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadAltar03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Holy Pendant: Kill Noea before turn three",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+      "commands": [
+        {
+          "command": "give-items-direct HolyPendantItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadAltar03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Sapphire: Win battle before turn seven",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct SapphireItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamp08.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ring of Magic: Smack Lexa down before turn eight",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSwamp08.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Mana Restorative : Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicPotionItem MagicPotionItem MagicPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDwarvesMines03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Fire Rune Stone: Kill all Flame Throwers before turn four",
+      "condition": "(${battle-enemy-type-dwarfflamethrower-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDwarvesMines03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ruby: Win battle before turn nine",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUnderground04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Warhorn: Kill Ted before turn three",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+      "commands": [
+        {
+          "command": "give-items-direct WarhornItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUnderground04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Silver Bar: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct SilverBarItem SilverBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDemonTemple03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Gold Bar: Kill all Fiends before turn five",
+      "condition": "(${battle-enemy-type-fiend-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDemonTemple03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Healing Brew: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Gold Bar: Win battle before turn nine",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Thorn Bracelet: Eliminate all Insectoid Hunters before turn seven",
+      "condition": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct ThornBraceletItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels06a.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Gold Bar: Win battle before turn seven",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels06a.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Magic: Eliminate all Insectoid Hunters before turn five",
+      "condition": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels06b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Gold Bar: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels06b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Magic: Eliminate all Insectoid Hunters before turn eight",
+      "condition": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels06c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Gold Bar: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct GoldBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelInsectoidTunnels06c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Magic: Eliminate all Insectoid Hunters before turn eight",
+      "condition": "(${battle-enemy-type-insectoidhunter-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfMagicItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndergroundLake03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Battle Mask: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct BattleMaskItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndergroundLake03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Sapphire: Kill all Hydras before turn four",
+      "condition": "(${battle-enemy-race-Hydras-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct SapphireItem SapphireItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCorruptedForest04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Mana Restorative: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicPotionItem MagicPotionItem MagicPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCorruptedForest04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Sacrificial Mask: Eliminate the Skeleton Mage before turn four",
+      "condition": "(${battle-enemy-type-skeletonmage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct SacrificialMaskItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBloodMoon03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill Sobor before turn eight",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBloodMoon03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Antivenom: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfPoisonResistanceItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCity03a.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Amulet of Destruction: Kill Virohedo and Earl Antone before turn eleven",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+      "commands": [
+        {
+          "command": "give-items-direct AmuletOfDestructionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCity03a.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Ruby: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCity03b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Amulet of Destruction: Kill Akoid and Baron David before turn eleven",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+      "commands": [
+        {
+          "command": "give-items-direct AmuletOfDestructionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCity03b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Ruby: Win battle before turn sixteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_16)",
+      "commands": [
+        {
+          "command": "give-items-direct RubyItem RubyItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesGuild03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Archmage Hood: Kill all Mages before turn eleven",
+      "condition": "(${battle-enemy-type-mage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+      "commands": [
+        {
+          "command": "give-items-direct ArchmageHoodItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMagesGuild03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Shimmer: Win battle before turn fifteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_15)",
+      "commands": [
+        {
+          "command": "give-items-direct ShimmerItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelZellanLab03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill Zellan before turn ten",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVolcano03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill Bouser and Bel'Xella before turn seven",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelVolcano03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Ring of Lighting: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfLightingItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSecretBlackMonolith01.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Invulnerability Potion: Eliminate all Skeleton Mages before turn seven",
+      "condition": "(${battle-enemy-type-skeletonmage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct InvulnerabilityPotionItem InvulnerabilityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSecretBlackMonolith01.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Sapphire: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct SapphireItem SapphireItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "inclusive_deadlines_checked": 41,
+  "excluded_internal_fields": {
+    "LevelWorldMapEventsForestCampaign.location.name": "LevelWorldMapEventsForestCampaign",
+    "LevelForest02.text": "Knight and soldiers vs. dryads and bears",
+    "LevelArena02.text": "Few Goblins",
+    "LevelArena04.text": "Barbarians",
+    "LevelArena08.text": "Vampire hydra",
+    "LevelEscape03.text": "Rats",
+    "LevelEscape05.text": "Dwarf Warrior drunk",
+    "LevelEscape07.text": "Rats and guards (fighting each other)",
+    "LevelPlains03.text": "Carnivorous Ivy and Mandragoras",
+    "LevelPlains07a.text": "Ents fighting orcs, player helps orcs",
+    "LevelPlains07b.text": "Ents fighting orcs, player helps ents",
+    "LevelSwamp03.text": "Mushroom men",
+    "LevelUndeadAltar03.text": "Undead Altar mini-boss",
+    "LevelSwamp08.text": "Harpies and Witch Lexa",
+    "LevelDwarvesMines03.text": "Dwarfs in mines",
+    "LevelUnderground04.text": "Underground Road fight with Bears",
+    "LevelDemonTemple03.text": "Demons in demonic temple",
+    "LevelInsectoidTunnels03.text": "Insectoids",
+    "LevelInsectoidTunnels06a.text": "Help stronger insectoids",
+    "LevelInsectoidTunnels06b.text": "Help weaker insectoids",
+    "LevelInsectoidTunnels06c.text": "Kill all insectoids",
+    "LevelUndergroundLake03.text": "Insectoids fight trolls and hydras",
+    "LevelUndeadCrypt03.text": "MiniBoss: Dracolich",
+    "LevelCorruptedForest04.text": "Corrupted ents",
+    "LevelBloodMoon03.text": "Necromancer fight",
+    "LevelCity03a.text": "City Gates during day",
+    "LevelCity03b.text": "City Gates during night",
+    "LevelMagesGuild03.text": "Mages Guild",
+    "LevelZellanLab03.text": "Zellan and a few golems",
+    "LevelSecretSwamp02.text": "Nairi vs Balvar",
+    "LevelArenaExtra02.text": "Two Trolls",
+    "LevelArenaExtra03.text": "Warogre",
+    "LevelArenaExtra04.text": "Announcer and a few dwarves",
+    "LevelArenaExtra05.text": "Vampire Hydra",
+    "LevelArenaExtra06.text": "Lord Azil",
+    "LevelVolcano03.text": "Mancubus (Bauser) and succubus (Xella) fight",
+    "LevelSecretBlackMonolith01.text": "Humans vs Undead"
+  },
+  "source_only_keys_in_scope": [],
+  "images": [
+    "LevelArena03.conversations.7",
+    "LevelCity01.conversations.3",
+    "LevelTheGoodEnd01.conversations.2",
+    "LevelTheGoodEnd03.conversations.0",
+    "LevelZellanLab01.conversations.0",
+    "LevelTheBadEnd03.conversations.0",
+    "FXX_Base_unlocked.conversations.5",
+    "FXX_NatureSpring_heal.conversations.0"
+  ],
+  "flags": [
+    "LevelArena02.conversations.0.ignore-focus",
+    "LevelArena02.conversations.1.ignore-focus",
+    "LevelArena02.conversations.2.ignore-focus",
+    "LevelArena04.conversations.0.ignore-focus",
+    "LevelArena04.conversations.1.ignore-focus",
+    "LevelArena04.conversations.3.ignore-focus",
+    "LevelArena04.conversations.5.ignore-focus",
+    "LevelArenaExtra02.conversations.0.ignore-focus",
+    "LevelArenaExtra02.conversations.1.ignore-focus",
+    "LevelArenaExtra02.conversations.2.ignore-focus",
+    "LevelArenaExtra03.conversations.0.ignore-focus",
+    "LevelArenaExtra03.conversations.1.ignore-focus",
+    "F02_Barbarian_death.conversations.1.ignore-focus",
+    "F02_Ogre_control.conversations.2.ignore-focus",
+    "F02_Ogre_death.conversations.2.ignore-focus",
+    "F04_Mandragora_detonate.conversations.1.ignore-dead",
+    "F04_Mandragora_detonate.conversations.2.ignore-dead",
+    "F07_Zombie_death.conversations.0.ignore-dead",
+    "F17_Ranger_damage.conversations.0.ignore-focus",
+    "F17_Ranger_damage.conversations.2.ignore-focus",
+    "F19_Azil_turn.conversations.0.ignore-dead",
+    "F19_Azil_turn.conversations.1.ignore-dead",
+    "F19_Azil_turn.conversations.2.ignore-dead",
+    "F19_Azil_turn.conversations.3.ignore-dead",
+    "F20_Bouser_death.conversations.0.ignore-dead",
+    "F20_Xella_death.conversations.0.ignore-dead"
+  ],
+  "dialogue_trigger_references": {},
+  "board_dialogue_name_occurrences": {
+    "F01_Dryads_Forest.brd": {
+      "F01_Knight_damage": 1,
+      "F01_WaspNest_damage": 3,
+      "F01_Footman_panic": 3
+    },
+    "F02_Arena_I.brd": {},
+    "F02_Arena_II.brd": {
+      "F02_Barbarian_death": 2
+    },
+    "F02_Arena_III.brd": {
+      "F02_BalvarOrNairiOrHydra_death": 1
+    },
+    "F03_Sewers_I.brd": {},
+    "F03_Sewers_II.brd": {},
+    "F03_Sewers_III.brd": {
+      "F03_Footman_damage": 2
+    },
+    "F04_Mandragoras_Field.brd": {
+      "F04_Mandragora_damage": 3,
+      "F04_CarnivorousIvy_death": 4,
+      "F04_Mandragora_detonate": 3
+    },
+    "F05_Ents_Forest_I.brd": {
+      "F05_OrcOrEnt_death": 2,
+      "F05_Anvil_damage": 1,
+      "F05_OrcOrEnt_damage": 3
+    },
+    "F05_Ents_Forest_II.brd": {
+      "F05_OrcOrEnt_death": 2,
+      "F05_Anvil_damage": 1,
+      "F05_OrcOrEnt_damage": 6
+    },
+    "F06_Forlorn_Swamp.brd": {
+      "F06_Fungusoid_death": 3,
+      "FXX_SwampWillow_activation": 2
+    },
+    "F07_Desecrated_Altar.brd": {
+      "F07_Skeleton_death": 1,
+      "F07_Zombie_damage": 4,
+      "F07_UndeadAltar_death": 1,
+      "F07_Noea_death": 1,
+      "F07_Zombie_death": 3,
+      "FXX_SwampWillow_activation": 2
+    },
+    "F08_Swamp_Witch.brd": {
+      "F08_Harpy_death": 2,
+      "F08_Lexa_damage": 1
+    },
+    "F09_Dwarven_Mines.brd": {
+      "F09_Golem_activation": 1,
+      "F09_Dwarf_damage": 3,
+      "F09_Dwarf_death": 2,
+      "F09_DwarfLord_damage": 1
+    },
+    "F10_Underground_Road.brd": {
+      "F10_Slime_damage": 5,
+      "F10_WyvernEggs_damage": 2,
+      "F10_EvilEyes_damage": 3,
+      "F10_EvilEyes_death": 2,
+      "F10_Bear_death": 1
+    },
+    "F11_Blood_Temple.brd": {
+      "F11_Fiend_death": 3
+    },
+    "F12_Insectoids_Tunnels.brd": {
+      "F12_Insectoid_death": 7,
+      "F12_Insectoid_damage": 3
+    },
+    "F13_Insectoids_Hive_I.brd": {
+      "F13_Insectoid_death": 2,
+      "F13_Insectoid_damage": 5,
+      "F13_InsectoidLarva_death": 5
+    },
+    "F13_Insectoids_Hive_II.brd": {
+      "F13_Insectoid_death": 2,
+      "F13_Insectoid_damage": 5
+    },
+    "F13_Insectoids_Hive_III.brd": {
+      "F13_Insectoid_death": 3,
+      "F13_Insectoid_damage": 6,
+      "F13_InsectoidLarva_death": 5
+    },
+    "F14_Underground_Lake.brd": {
+      "F14_DragonStatue_damage": 1,
+      "F14_EarthElemental_activation": 2,
+      "F14_EarthElemental_death": 1,
+      "F14_Warlock_activation": 1,
+      "F14_Hydra_death": 1,
+      "F14_WaterElemental_activation": 1
+    },
+    "F15_Undead_Crypt.brd": {
+      "F15_GhostDragon_death": 1,
+      "F15_GhostDragon_damage": 1
+    },
+    "F16_Corrupted_Forest_I.brd": {
+      "F16_Golem_death": 2,
+      "F16_Spider_damage": 3
+    },
+    "F16_Corrupted_Forest_II.brd": {
+      "F16_Sobor_death": 1,
+      "F16_Sobor_damage": 1,
+      "F16_Abomination_death": 3
+    },
+    "F17_City_Gates_Day.brd": {
+      "F17_Ranger_damage": 2,
+      "F17_Blademaster_damage": 1,
+      "F17_Ballista_death": 2
+    },
+    "F17_City_Gates_Night.brd": {
+      "F17_Knight_activation": 1,
+      "F17_Ranger_damage": 2,
+      "F17_Knight_death": 2,
+      "F17_Blademaster_damage": 1,
+      "F17_Ballista_death": 2
+    },
+    "F18_Mages_Guild.brd": {
+      "F18_Blademaster_damage": 1,
+      "F18_Mage_control": 4,
+      "F18_Mage_death": 4
+    },
+    "F19_Zellans_Dungeon.brd": {
+      "F19_Zellan_control": 1,
+      "F19_Zellan_turn": 1,
+      "F19_Zellan_damage": 3,
+      "F19_Zellan_death": 1,
+      "F19_Zellan_panic": 1
+    },
+    "F21S_Lovers_Spat.brd": {
+      "F21_FungusoidVampiric_activation": 4,
+      "F21_Balvar_death": 1,
+      "F21_Fungusoid_activation": 6,
+      "F21_Lexa_activation": 1,
+      "F21_Balvar_damage": 1
+    },
+    "F02_Arena_IV.brd": {
+      "F02_Troll_damage": 2
+    },
+    "F02_Arena_V.brd": {
+      "F02_Ogre_control": 1,
+      "F02_Ogre_death": 1
+    },
+    "F02_Arena_VI.brd": {
+      "F02_Announcer_damage": 1,
+      "F02_Announcer_death": 1
+    },
+    "F02_Arena_VII.brd": {
+      "F02_Hydra_damage": 1
+    },
+    "F02_Arena_VIII.brd": {
+      "F02_Azil_panic": 1,
+      "F02_Azil_death": 1,
+      "F02_Azil_damage": 1
+    },
+    "F20_Volcano.brd": {
+      "F20_Xella_death": 1,
+      "F20_Bouser_death": 1
+    },
+    "F22S_Black_Monolith.brd": {
+      "F22_Blademaster_death": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "FXX_Unicorn_exist": [
+      "LevelWorldMapEventsForestCampaign.on-day"
+    ],
+    "F01_Dryad_damage": [
+      "LevelForest01.on-select-1",
+      "LevelForest01.on-select-1"
+    ],
+    "F02_Balvar_damage": [
+      "LevelArena01.on-exit",
+      "LevelArena07.on-exit"
+    ],
+    "FXX_Ted_death": [
+      "LevelArena02.on-init",
+      "LevelArena04.on-init",
+      "LevelArena08.on-init",
+      "LevelEscape03.on-init",
+      "LevelEscape05.on-init",
+      "LevelEscape07.on-init",
+      "LevelPlains03.on-init",
+      "LevelPlains07a.on-init",
+      "LevelPlains07b.on-init",
+      "LevelSwamp03.on-init",
+      "LevelUndeadAltar03.on-init",
+      "LevelSwamp08.on-init",
+      "LevelDwarvesMines03.on-init",
+      "LevelUnderground04.on-init",
+      "LevelDemonTemple03.on-init",
+      "LevelInsectoidTunnels03.on-init",
+      "LevelInsectoidTunnels06a.on-init",
+      "LevelInsectoidTunnels06b.on-init",
+      "LevelInsectoidTunnels06c.on-init",
+      "LevelUndergroundLake03.on-init",
+      "LevelUndeadCrypt03.on-init",
+      "LevelCorruptedForest04.on-init",
+      "LevelBloodMoon03.on-init",
+      "LevelCity03a.on-init",
+      "LevelCity03b.on-init",
+      "LevelMagesGuild03.on-init",
+      "LevelSecretSwamp02.on-init",
+      "LevelVolcano03.on-init",
+      "LevelSecretBlackMonolith01.on-init"
+    ],
+    "FXX_Slurpy_death": [
+      "LevelArena02.on-init",
+      "LevelArena04.on-init",
+      "LevelArena08.on-init",
+      "LevelEscape03.on-init",
+      "LevelEscape05.on-init",
+      "LevelEscape07.on-init",
+      "LevelPlains03.on-init",
+      "LevelPlains07a.on-init",
+      "LevelPlains07b.on-init",
+      "LevelSwamp03.on-init",
+      "LevelUndeadAltar03.on-init",
+      "LevelSwamp08.on-init",
+      "LevelDwarvesMines03.on-init",
+      "LevelUnderground04.on-init",
+      "LevelDemonTemple03.on-init",
+      "LevelInsectoidTunnels03.on-init",
+      "LevelInsectoidTunnels06a.on-init",
+      "LevelInsectoidTunnels06b.on-init",
+      "LevelInsectoidTunnels06c.on-init",
+      "LevelUndergroundLake03.on-init",
+      "LevelUndeadCrypt03.on-init",
+      "LevelCorruptedForest04.on-init",
+      "LevelBloodMoon03.on-init",
+      "LevelCity03a.on-init",
+      "LevelCity03b.on-init",
+      "LevelMagesGuild03.on-init",
+      "LevelSecretSwamp02.on-init",
+      "LevelVolcano03.on-init",
+      "LevelSecretBlackMonolith01.on-init"
+    ],
+    "FXX_Balvar_panic": [
+      "LevelArena02.on-init",
+      "LevelArena04.on-init",
+      "LevelArena08.on-init",
+      "LevelEscape03.on-init",
+      "LevelEscape05.on-init",
+      "LevelEscape07.on-init",
+      "LevelPlains03.on-init",
+      "LevelPlains07a.on-init",
+      "LevelPlains07b.on-init",
+      "LevelSwamp03.on-init",
+      "LevelUndeadAltar03.on-init",
+      "LevelSwamp08.on-init",
+      "LevelDwarvesMines03.on-init",
+      "LevelUnderground04.on-init",
+      "LevelDemonTemple03.on-init",
+      "LevelInsectoidTunnels03.on-init",
+      "LevelInsectoidTunnels06a.on-init",
+      "LevelInsectoidTunnels06b.on-init",
+      "LevelInsectoidTunnels06c.on-init",
+      "LevelUndergroundLake03.on-init",
+      "LevelUndeadCrypt03.on-init",
+      "LevelCorruptedForest04.on-init",
+      "LevelBloodMoon03.on-init",
+      "LevelCity03a.on-init",
+      "LevelCity03b.on-init",
+      "LevelMagesGuild03.on-init",
+      "LevelSecretSwamp02.on-init"
+    ],
+    "F02_Balvar_panic": [
+      "LevelArena07.on-exit"
+    ],
+    "F02_BalvarOrNairiOrHydra_death": [
+      "LevelArena07.on-exit",
+      "LevelArena07.on-exit"
+    ],
+    "F06_FireWand_gain": [
+      "LevelSwamp02.on-init"
+    ],
+    "F06_Balvar_damage": [
+      "LevelSwamp02.on-exit"
+    ],
+    "F11_Shop_enter": [
+      "LevelDemonTemple02.on-init"
+    ],
+    "FXX_Base_unlocked": [
+      "LevelStonehenge02.on-exit"
+    ],
+    "FXX_Ted_Zellan_lab": [
+      "LevelZellanLab02.on-init"
+    ],
+    "F19_Azil_turn": [
+      "LevelZellanLab03.on-init"
+    ],
+    "F21_Nairi_death": [
+      "LevelSecretSwamp01.on-exit"
+    ],
+    "F21_Items_unequipped": [
+      "LevelSecretSwamp02.on-win",
+      "LevelSecretSwamp02.on-lose"
+    ],
+    "F02_Arena_hint1": [
+      "LevelArenaExtra02.on-win"
+    ],
+    "F02_Arena_hint2": [
+      "LevelArenaExtra03.on-win"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ]
+  },
+  "shared_follow_up_destinations": {
+    "LevelForestPlayerBase01": [
+      "LevelStonehenge02.on-exit"
+    ]
+  },
+  "external_references": {
+    "FXX_Lexa_rose": [
+      "aof.jar:com/aof/component/swing/dialog/SwingItemsCacheDialog$ItemsCachePanel$7.class",
+      "aof.jar:com/aof/domain/campaign/factory/ConversationsObjectFactory.class"
+    ],
+    "FXX_MagesBazaar_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-magesbazaar.xml"
+    ],
+    "FXX_Nairi_rose": [
+      "aof.jar:com/aof/component/swing/dialog/SwingItemsCacheDialog$ItemsCachePanel$7.class",
+      "aof.jar:com/aof/domain/campaign/factory/ConversationsObjectFactory.class"
+    ],
+    "FXX_NatureSpring_heal": [
+      "aof3-forest.zip:com/aof/resource/campaign/level/shared/forest-base.xml"
+    ],
+    "FXX_Please_review_us": [],
+    "FXX_ShadowRealm_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-shadowrealm.xml"
+    ],
+    "FXX_SoulsWell_sacrifice": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-soulswell.xml"
+    ],
+    "FXX_TransmuterLab_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-transmuterlab.xml"
+    ]
+  },
+  "unverified_reference_groups": [
+    "FXX_Please_review_us"
+  ],
+  "shared_base_choices": {
+    "LevelForestPlayerBase01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        "goto-world-map"
+      ]
+    },
+    "LevelForestPlayerBase01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Recruit or upgrade troops.",
+      "description": "Recruit new troops or upgrade existing ones.=BR=(Base upgrades will improve recruits' experience level.)",
+      "icon-attribute": "regular.png",
+      "commands": [
+        "goto-random-shop forestcampaign-base-tier-1.png shared-ayluna.ogg forest 1 true false 0 * LevelForestPlayerBase01"
+      ]
+    },
+    "LevelForestPlayerBase01.on-select-3": {
+      "type": "on-select-3",
+      "text": "Upgrade Stonehenge (2x Gold Bar, 2000 gp).",
+      "description": "Upgrade Forest base (2x Gold Bar, 2000 gp).=BR=* Nature Spring will heal serious wounds.=BR=* Recruited units are Veteran.",
+      "condition": "(${gold}GREATER_EQUAL_2000)AND(${item-GoldBarItem-count}GREATER_EQUAL_2)",
+      "icon-attribute": "goldbaritem.png",
+      "commands": [
+        "give-gold -2000",
+        "remove-items GoldBarItem 2",
+        "lock-level *",
+        "unlock-level LevelForestPlayerBase02",
+        "goto LevelForestPlayerBase02"
+      ]
+    },
+    "LevelForestPlayerBase01.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Give items.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        "give-gold 2000",
+        "give-items-direct GoldBarItem GoldBarItem DiamondItem DiamondItem",
+        "goto *"
+      ]
+    },
+    "LevelForestPlayerBase02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        "goto-world-map"
+      ]
+    },
+    "LevelForestPlayerBase02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Recruit or upgrade troops.",
+      "description": "Recruit new troops or upgrade existing ones.=BR=(Base upgrades will improve recruits' experience level.)",
+      "icon-attribute": "veteran.png",
+      "commands": [
+        "goto-random-shop forestcampaign-base-tier-2.png shared-ayluna.ogg forest 2 true false 0 * LevelForestPlayerBase02"
+      ]
+    },
+    "LevelForestPlayerBase02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Visit Nature Spring (daily).",
+      "description": "Heal one serious wound (once per day).",
+      "condition": "${nature-spring-available}!='no'",
+      "icon-attribute": "healspell.png",
+      "commands": [
+        "set-val nature-spring-available no",
+        "remove-unit-permanent-wounds * 1",
+        "play-conversation FXX_NatureSpring_heal true",
+        "goto *"
+      ]
+    },
+    "LevelForestPlayerBase02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Upgrade Stonehenge (Diamond, 5000 gp).",
+      "description": "Upgrade Forest base (Diamond, 5000 gp).=BR=* Recruited units are Elite.",
+      "condition": "(${gold}GREATER_EQUAL_5000)AND(${item-DiamondItem-count}GREATER_EQUAL_1)",
+      "icon-attribute": "diamonditem.png",
+      "commands": [
+        "give-gold -5000",
+        "remove-items DiamondItem 1",
+        "lock-level *",
+        "unlock-level LevelForestPlayerBase03",
+        "give-item NatureCrownItem",
+        "goto LevelForestPlayerBase03"
+      ]
+    },
+    "LevelForestPlayerBase02.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Give items.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        "give-gold 5000",
+        "give-items-direct GoldBarItem GoldBarItem DiamondItem DiamondItem",
+        "goto *"
+      ]
+    },
+    "LevelForestPlayerBase03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        "goto-world-map"
+      ]
+    },
+    "LevelForestPlayerBase03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Recruit or upgrade troops.",
+      "description": "Recruit new troops or upgrade existing ones.=BR=(Base upgrades will improve recruits' experience level.)",
+      "icon-attribute": "elite.png",
+      "commands": [
+        "goto-random-shop forestcampaign-base-tier-3.png shared-ayluna.ogg forest 3 true false 0 * LevelForestPlayerBase03"
+      ]
+    },
+    "LevelForestPlayerBase03.on-select-3": {
+      "type": "on-select-3",
+      "text": "Visit Nature Spring (daily).",
+      "description": "Heal one serious wound (once per day).",
+      "condition": "${nature-spring-available}!='no'",
+      "icon-attribute": "healspell.png",
+      "commands": [
+        "set-val nature-spring-available no",
+        "remove-unit-permanent-wounds * 1",
+        "play-conversation FXX_NatureSpring_heal true",
+        "goto *"
+      ]
+    }
+  },
+  "shared_base_fields_checked": 31,
+  "limits": [
+    "Source-entry coverage is not word count or whole-game completion.",
+    "Serialized name and script audits do not verify runtime triggers or layout.",
+    "Source coverage excludes script-generated English and does not establish dynamic trigger behavior."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

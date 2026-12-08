@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-26",
+  "new_content_entries": 83,
+  "translated_campaign_content_entries": 83,
+  "source_campaign_content_entries": 889,
+  "progress_percent": 9.3,
+  "level_entries": 63,
+  "source_level_entries": 487,
+  "dialogue_entries": 20,
+  "source_dialogue_entries": 402,
+  "complete_level_groups": 14,
+  "complete_dialogue_groups": 5,
+  "preserved_editable_properties": 88,
+  "preserved_runtime_properties": 20,
+  "previous_properties_byte_identical": true,
+  "runtime_files": 22,
+  "runtime_entries_including_metadata": 11478,
+  "remaining_campaign_english_fallback_entries": 806,
+  "original_incantations_retained": true,
+  "four_font_styles_and_engine_symbols_passed": true,
+  "inventory_fixtures_passed": 3,
+  "inventory_required_height": 497,
+  "inventory_available_height": 500,
+  "inventory_panel_size": [
+    590,
+    467
+  ],
+  "description_utf8_bytes": 3344,
+  "installed": false,
+  "github_pushed": false,
+  "steam_uploaded": false,
+  "in_game_test": false
+}

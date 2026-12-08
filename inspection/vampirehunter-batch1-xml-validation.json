@@ -1,0 +1,1014 @@
+{
+  "source_sha256": {
+    "vampirehuntercampaign-en.properties": "816e7eb83d3f687842363ce5210ab3a3ee400383e9f43b31127eb9b947ab6fe4",
+    "vampirehuntercampaign-conversations-en.properties": "f2345f49a827b66bb47bc90929233a50f01e6e14e29c58cce6b648b01fa387a0"
+  },
+  "translated_content_entries": 406,
+  "main_campaign_source_content_entries": 3972,
+  "raw_level_source_entries": 2847,
+  "separately_counted_expansion_level_entries": 650,
+  "main_level_source_entries": 2197,
+  "dialogue_source_entries": 1775,
+  "new_content_entries": 388,
+  "level_counts": {
+    "LevelCoastVillage01": 1,
+    "LevelCoastVillage02": 11,
+    "LevelCoastVillage03": 11,
+    "LevelCoastVillage04": 7,
+    "LevelHighPriest01": 56,
+    "LevelHighPriest02": 33,
+    "LevelVampireCrypt01": 8,
+    "LevelVampireCrypt02": 26,
+    "LevelVampireCrypt03": 1,
+    "LevelVampireCrypt03b": 1,
+    "LevelVampireCrypt04": 24,
+    "LevelVampireCrypt05": 35,
+    "LevelWolfAmbush01": 2,
+    "LevelWolfAmbush02": 2,
+    "LevelWolfAmbush03": 1,
+    "LevelHolyChurch01": 2,
+    "LevelHolyChurch01b": 72,
+    "LevelHolyChurch02": 18,
+    "LevelDefeat": 1
+  },
+  "dialogue_counts": {
+    "V01_Bowman_activation": 4,
+    "V01_Footman_damage": 4,
+    "V01_Footman_death": 4,
+    "V01_Peasant_death": 4,
+    "V02_RoyalGuard_damage": 6,
+    "V02_Skeleton_death": 6,
+    "V02_Zombie_death": 6,
+    "V03_Vampire_damage": 4,
+    "V03_Zombie_damage": 2,
+    "V03_Zombie_death": 12,
+    "V04_Wolf_damage": 4,
+    "V04_Wolf_death": 6,
+    "VXX_Angela_damage": 4,
+    "VXX_Angela_impatient": 6,
+    "VXX_Franky_damage": 4,
+    "VXX_Nazell_damage": 4,
+    "VXX_Nazell_info": 4,
+    "VXX_SeaPeopleBase_unlocked": 8
+  },
+  "commands": {
+    "LevelCoastVillage01.on-exit": [
+      {
+        "command": "goto LevelCoastVillage02",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage02.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-regular naga Naga true",
+        "condition": null
+      },
+      {
+        "command": "give-regular naga Naga true",
+        "condition": null
+      },
+      {
+        "command": "give-regular seadiverfisher Sea_Diver_Fisher true",
+        "condition": null
+      },
+      {
+        "command": "give-regular seadiverfisher Sea_Diver_Fisher true",
+        "condition": null
+      },
+      {
+        "command": "give-unit seadiverwarrior Sea_Diver true",
+        "condition": null
+      },
+      {
+        "command": "give-unit seadiver Sea_Diver true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelCoastVillage03",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage02.on-select-2": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1220 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit vampirehunter Angela true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela MultiFireGunRangedAttack true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela InvisibilitySelfSpell true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela StealthAttack true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Intelligent true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Gambler true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela SilverPistolItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela QualityPistolItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela SpeedPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-item LifePotionItem 2 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Regular true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 49",
+        "condition": null
+      },
+      {
+        "command": "give-veteran royalguard Royal_Guard true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute royalguard Slayer,Zombies",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 136",
+        "condition": null
+      },
+      {
+        "command": "give-veteran royalguard Royal_Guard true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 17",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVampireCrypt05",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage02.on-select-20": [
+      {
+        "command": "give-gold 10000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameDice_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage02.on-select-21": [
+      {
+        "command": "give-gold 10000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameCups_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage02.on-select-22": [
+      {
+        "command": "give-gold 10000 true",
+        "condition": null
+      },
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameFishing_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage03.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCoastVillage04",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage03.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCoastVillage04",
+        "condition": null
+      }
+    ],
+    "LevelCoastVillage04.on-exit": [
+      {
+        "command": "unlock-level LevelHighPriest01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHighPriest01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 731",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "give-unit vampirehunter Angela true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Hero,1",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela MultiFireGunRangedAttack true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela InvisibilitySelfSpell true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela StealthAttack true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Intelligent true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Gambler true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela QualityPistolItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela SpeedPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 64",
+        "condition": null
+      },
+      {
+        "command": "give-item LifePotionItem 2 true",
+        "condition": null
+      },
+      {
+        "command": "give-veteran royalguard Royal_Guard true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 39",
+        "condition": null
+      },
+      {
+        "command": "give-veteran royalguard Royal_Guard true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 47",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHighPriest02",
+        "condition": null
+      }
+    ],
+    "LevelHighPriest02.on-exit": [
+      {
+        "command": "unlock-level LevelVampireCrypt01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVampireCrypt02",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt02.on-init": [
+      {
+        "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Royal_Guard PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Royal_Guard ConversationOnDamage,V02_RoyalGuard_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt02.on-win": [
+      {
+        "command": "goto LevelVampireCrypt03",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt03.on-exit": [
+      {
+        "command": "goto LevelVampireCrypt03b",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt03b.on-exit": [
+      {
+        "command": "remove-items QualityPistolItem 999",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela SilverPistolItem true",
+        "condition": null
+      },
+      {
+        "command": "give-item QualityPistolItem 1 true",
+        "condition": null
+      },
+      {
+        "command": "goto LevelVampireCrypt04",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt04.on-init": [
+      {
+        "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Royal_Guard PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Royal_Guard ConversationOnDamage,V02_RoyalGuard_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,16",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt04.on-win": [
+      {
+        "command": "goto LevelVampireCrypt05",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelVampireCrypt05.on-exit": [
+      {
+        "command": "remove-unit-attribute Angela Slayer",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela Slayer,Vampires",
+        "condition": null
+      },
+      {
+        "command": "give-unit mageelementalist Nazell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell Regular true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell Coward true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell Greedy true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell FireWandItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell RingOfMagicItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell MagicPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-item LifePotionItem 2 true",
+        "condition": null
+      },
+      {
+        "command": "give-item MagicPotionItem 1 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Nazell 13",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelWolfAmbush01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelHolyChurch01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation VXX_Nazell_info",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWolfAmbush02",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush02.on-init": [
+      {
+        "command": "give-unit-attribute Angela ConversationOnDamage,VXX_Angela_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Nazell ConversationOnDamage,VXX_Nazell_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Franky ConversationOnDamage,VXX_Franky_damage,4",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Angela ConversationOnTurn,VXX_Angela_impatient,20",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush02.on-win": [
+      {
+        "command": "give-unit-experience * 40",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWolfAmbush03",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush02.on-battle-task-1": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush02.on-battle-task-2": [
+      {
+        "command": "give-item SwampMaceItem",
+        "condition": null
+      }
+    ],
+    "LevelWolfAmbush03.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHolyChurch01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHolyChurch01b",
+        "condition": null
+      }
+    ],
+    "LevelHolyChurch01b.on-exit": [
+      {
+        "command": "goto LevelHolyChurch02",
+        "condition": null
+      }
+    ],
+    "LevelHolyChurch02.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "remove-units-but-heroes * false",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelGroganRoadBandits01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelBrassShieldInn01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelGraveRobbers01",
+        "condition": null
+      },
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSeaPeoplePlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation VXX_SeaPeopleBase_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "choices": {
+    "LevelCoastVillage02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-regular naga Naga true",
+          "condition": null
+        },
+        {
+          "command": "give-regular naga Naga true",
+          "condition": null
+        },
+        {
+          "command": "give-regular seadiverfisher Sea_Diver_Fisher true",
+          "condition": null
+        },
+        {
+          "command": "give-regular seadiverfisher Sea_Diver_Fisher true",
+          "condition": null
+        },
+        {
+          "command": "give-unit seadiverwarrior Sea_Diver true",
+          "condition": null
+        },
+        {
+          "command": "give-unit seadiver Sea_Diver true",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelCoastVillage03",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCoastVillage02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1220 true",
+          "condition": null
+        },
+        {
+          "command": "give-unit vampirehunter Angela true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela Hero,1",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela MultiFireGunRangedAttack true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela InvisibilitySelfSpell true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela StealthAttack true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela Intelligent true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela Gambler true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela SilverPistolItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela QualityPistolItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela LifePotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela SpeedPotionItem true",
+          "condition": null
+        },
+        {
+          "command": "give-item LifePotionItem 2 true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Angela Regular true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 49",
+          "condition": null
+        },
+        {
+          "command": "give-veteran royalguard Royal_Guard true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute royalguard Slayer,Zombies",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 136",
+          "condition": null
+        },
+        {
+          "command": "give-veteran royalguard Royal_Guard true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 17",
+          "condition": null
+        },
+        {
+          "command": "goto LevelVampireCrypt05",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCoastVillage02.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Play Dice Game.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 10000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameDice_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCoastVillage02.on-select-21": {
+      "type": "on-select-21",
+      "text": "Debug: Play Cups Game.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 10000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameCups_init_select true",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCoastVillage02.on-select-22": {
+      "type": "on-select-22",
+      "text": "Debug: Play Fishing Game.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        {
+          "command": "give-gold 10000 true",
+          "condition": null
+        },
+        {
+          "command": "set-val return-level-name ${level-name}",
+          "condition": null
+        },
+        {
+          "command": "play-conversation SXX_GameFishing_init_select true",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelWolfAmbush02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Healing Brew: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWolfAmbush02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Swamp Mace: Win battle before turn six",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-item SwampMaceItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "board_dialogue_name_occurrences": {
+    "V01_Coast_Assault.brd": {
+      "V01_Footman_damage": 3,
+      "V01_Footman_death": 4,
+      "V01_Peasant_death": 1,
+      "V01_Bowman_activation": 1
+    },
+    "V02_Cemetery.brd": {
+      "V02_Zombie_death": 3,
+      "V02_Skeleton_death": 2
+    },
+    "V03_Vampire_Crypt.brd": {
+      "V03_Zombie_death": 4,
+      "V03_Vampire_damage": 1,
+      "V03_Zombie_damage": 2
+    },
+    "V04_Wolf_Ambush.brd": {
+      "V04_Wolf_death": 1,
+      "V04_Wolf_damage": 1
+    }
+  },
+  "explicit_dialogue_references": {
+    "SXX_GameDice_init_select": [
+      "LevelCoastVillage02.on-select-20"
+    ],
+    "SXX_GameCups_init_select": [
+      "LevelCoastVillage02.on-select-21"
+    ],
+    "SXX_GameFishing_init_select": [
+      "LevelCoastVillage02.on-select-22"
+    ],
+    "VXX_Angela_damage": [
+      "LevelVampireCrypt02.on-init",
+      "LevelVampireCrypt04.on-init",
+      "LevelWolfAmbush02.on-init"
+    ],
+    "VXX_Nazell_damage": [
+      "LevelVampireCrypt02.on-init",
+      "LevelVampireCrypt04.on-init",
+      "LevelWolfAmbush02.on-init"
+    ],
+    "VXX_Franky_damage": [
+      "LevelVampireCrypt02.on-init",
+      "LevelVampireCrypt04.on-init",
+      "LevelWolfAmbush02.on-init"
+    ],
+    "V02_RoyalGuard_damage": [
+      "LevelVampireCrypt02.on-init",
+      "LevelVampireCrypt04.on-init"
+    ],
+    "VXX_Angela_impatient": [
+      "LevelVampireCrypt02.on-init",
+      "LevelVampireCrypt04.on-init",
+      "LevelWolfAmbush02.on-init"
+    ],
+    "VXX_Nazell_info": [
+      "LevelVampireCrypt05.on-exit"
+    ],
+    "VXX_SeaPeopleBase_unlocked": [
+      "LevelHolyChurch02.on-exit"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ]
+  },
+  "follow_up_destinations_outside_batch": {
+    "LevelGroganRoadBandits01": [
+      "LevelHolyChurch02.on-exit"
+    ],
+    "LevelBrassShieldInn01": [
+      "LevelHolyChurch02.on-exit"
+    ],
+    "LevelGraveRobbers01": [
+      "LevelHolyChurch02.on-exit"
+    ],
+    "LevelSeaPeoplePlayerBase01": [
+      "LevelHolyChurch02.on-exit"
+    ]
+  },
+  "dynamic_exits": {
+    "LevelVampireCrypt02.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelVampireCrypt04.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelWolfAmbush02.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "shared_base_fields_checked": 16,
+  "images": [
+    "LevelHighPriest02.conversations.0"
+  ],
+  "flags": [
+    "V01_Footman_damage.conversations.1.ignore-dead",
+    "V01_Footman_death.conversations.1.ignore-dead",
+    "V01_Peasant_death.conversations.1.ignore-dead",
+    "V02_Skeleton_death.conversations.2.ignore-dead",
+    "V03_Zombie_death.conversations.3.ignore-dead",
+    "V03_Zombie_death.conversations.5.ignore-dead"
+  ],
+  "excluded_internal_fields": [],
+  "source_only_keys_in_scope": [],
+  "limits": [
+    "Main campaign totals exclude 650 entries already counted under two expansions.",
+    "Static commands do not establish runtime effects, dynamic defeat values or layout.",
+    "The coast assault has the same story exit on victory and defeat; prose is preserved."
+  ],
+  "installed": false,
+  "in_game_test": false
+}

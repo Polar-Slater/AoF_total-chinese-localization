@@ -1,0 +1,111 @@
+{
+  "level_content_entries": {
+    "Level49": 2,
+    "Level50": 9,
+    "Level51": 1,
+    "Level49b": 0
+  },
+  "dialogue_content_entries": {
+    "U13_Necromancer_death": 6
+  },
+  "total_added_content_entries": 18,
+  "image_only_indices_preserved": [],
+  "excluded_xml_fields": [
+    "Level50.text: internal battle summary absent from English properties"
+  ],
+  "serialized_board_reference_counts": {
+    "U13_Bloody_Catacombs": {
+      "U13_Necromancer_death": 1
+    }
+  },
+  "explicit_dialogue_dependencies": [
+    "UXX_Krill_damage",
+    "UXX_Noea_damage",
+    "UXX_PlagueZombie_detonate",
+    "UXX_PlayerUnit_death"
+  ],
+  "reviewed_commands": {
+    "Level49.on-exit": [
+      [
+        "lock-level *",
+        null
+      ],
+      [
+        "give-gold 1000",
+        null
+      ],
+      [
+        "goto Level49b",
+        null
+      ]
+    ],
+    "Level50.on-init": [
+      [
+        "give-unit-attribute * ConversationOnDeath,UXX_PlayerUnit_death",
+        null
+      ],
+      [
+        "give-unit-attribute Plague_Zombie ConversationOnDetonate,UXX_PlagueZombie_detonate",
+        null
+      ],
+      [
+        "give-unit-attribute Krill ConversationOnDamage,UXX_Krill_damage",
+        null
+      ],
+      [
+        "give-unit-attribute Noea ConversationOnDamage,UXX_Noea_damage",
+        null
+      ]
+    ],
+    "Level50.on-win": [
+      [
+        "give-item DemonHeartItem",
+        "${item-DemonHeartItem-count}=='0'"
+      ],
+      [
+        "give-unit-experience * 250",
+        null
+      ],
+      [
+        "goto Level51",
+        null
+      ]
+    ],
+    "Level50.on-lose": [
+      [
+        "goto ${defeat-level-name}",
+        null
+      ]
+    ],
+    "Level50.on-battle-task-1": [
+      [
+        "give-item SeerHatItem",
+        null
+      ]
+    ],
+    "Level51.on-exit": [
+      [
+        "remove-unit-permanent-wounds *",
+        null
+      ],
+      [
+        "unlock-level Level52b",
+        null
+      ],
+      [
+        "goto-world-map",
+        null
+      ]
+    ],
+    "Level49b.on-exit": [
+      [
+        "goto Level50",
+        null
+      ]
+    ]
+  },
+  "reviewed_task_conditions": {
+    "on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_20)"
+  },
+  "runtime_trigger_behavior": "Not tested; conditional Demon Heart, task reward, permanent-wound removal, dynamic defeat target and world-map return preserved."
+}

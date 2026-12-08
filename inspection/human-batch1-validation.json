@@ -1,0 +1,52 @@
+{
+  "batch": "Human campaign 1",
+  "date": "2026-11-26",
+  "new_content_entries": 104,
+  "campaign_progress": {
+    "level_entries": 44,
+    "level_source_entries": 456,
+    "dialogue_entries": 60,
+    "dialogue_source_entries": 386,
+    "total": 104,
+    "source_total": 842,
+    "percentage": 12.4
+  },
+  "runtime_files": 20,
+  "runtime_entries_including_metadata": 10653,
+  "previous_editable_files_byte_preserved": 86,
+  "previous_runtime_files_byte_preserved": 18,
+  "english_fallback_checks": {
+    "human_levels": 412,
+    "human_dialogue": 326,
+    "undead_levels": 0,
+    "undead_dialogue": 0,
+    "vampirehunter_dialogue": 1757,
+    "total": 2495
+  },
+  "checks": [
+    "build_translation.py",
+    "check_human_batch1.py",
+    "CheckPilot.java: four font styles and engine symbols",
+    "CheckInventoryLayout.java: three fixtures 497/500 pixels, 590x467 panel",
+    "existing properties SHA-256 preserved",
+    "percentage-only description cells",
+    "git diff --check"
+  ],
+  "description_utf8_bytes": 3343,
+  "description_progress_cells": 16,
+  "source_limitations": [
+    "Source-only treasure chest task label; runtime use unverified.",
+    "Internal battle summaries excluded.",
+    "Tutorial skip destinations and next battles remain untranslated."
+  ],
+  "installed": false,
+  "committed": false,
+  "pushed": false,
+  "steam_uploaded": false,
+  "in_game_tested": false,
+  "installed_baseline": {
+    "runtime_files": 18,
+    "runtime_entries_including_metadata": 10545,
+    "description_utf8_bytes": 3340
+  }
+}

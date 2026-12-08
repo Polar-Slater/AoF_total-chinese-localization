@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-01",
+  "game_version": "11.0.5",
+  "game_jar_sha256": "31dfcd9ebb4f2fbd5b64f8418192d09eae24dc06a8eaaabdc41b49e891a8c3b8",
+  "investigated_names": 70,
+  "normal_name_only_matches_verified": 70,
+  "matches_broken_by_direct_chinese_rename": 70,
+  "matches_broken_by_bilingual_stored_name": 70,
+  "display_only_prototype_identity_preservation_cases": 70,
+  "unchanged_in_memory_serialized_object_cases": 70,
+  "object_serialization_round_trips": 70,
+  "actual_rename_commands_checked": [
+    "Edward -> Sir Edward",
+    "Nazell -> Zellan"
+  ],
+  "prototype_locales": [
+    "zh",
+    "en",
+    "de (raw-name fallback)"
+  ],
+  "player_renamable_and_unknown_names_preserved_in_probe": true,
+  "normal_type_i18n_is_not_custom_name_alias": true,
+  "candidate_status_counts": {
+    "existing_dialogue_candidate": 40,
+    "needs_context_review": 30
+  },
+  "supported_workshop_display_alias_hook_found": false,
+  "prototype_installed_or_connected_to_game_ui": false,
+  "production_name_translation_implemented": false,
+  "recommendation": "Add an engine-supported presentation-only name lookup; retain raw getName identity and save values. Do not replace stored names or globally change getName.",
+  "integration_surfaces": [
+    "unit HUD and information panels",
+    "recruitment and inventory lists",
+    "combat messages and other player-visible logs",
+    "text-only hero/selected-unit substitutions"
+  ],
+  "limits": [
+    "Synthetic labels test separation, not the quality of 70 Chinese name translations",
+    "Neutral probe type/race isolates name matching; actual selectors may also match type, race or id",
+    "Object serialization is not a complete campaign save/load test",
+    "Prototype requires production campaign/type scoping and explicit player-rename provenance",
+    "No supported hook found in inspected engine paths and modding guide; not a proof that no extension is possible",
+    "No full in-game rendering, resource discovery or multi-mod test"
+  ],
+  "runtime_or_translation_changed": false,
+  "installed_mod_changed": false,
+  "steam_uploaded": false,
+  "github_pushed": false
+}

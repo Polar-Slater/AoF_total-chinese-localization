@@ -1,0 +1,460 @@
+{
+  "source_sha256": {
+    "ratmencampaign-en.properties": "fd2ed45a25ad8d9eef8b60f1d5c9ae3aff46cbef71df7a71525e4870f7fdd401",
+    "ratmencampaign-conversations-en.properties": "022a48f84352fbbc27dedb67441a9b61993a79e0dfe03518521a0da17548260a"
+  },
+  "level_counts": {
+    "LevelDarkCastleKingsRansom01a": 22,
+    "LevelDarkCastleKingsRansom01b": 2,
+    "LevelDarkCastleKingsRansom01c": 2,
+    "LevelDarkCastleKingsRansom01d": 1,
+    "LevelDarkCastleKingsRansom01e": 24,
+    "LevelDarkCastleKingsRansom01f": 4,
+    "LevelDarkCastleKingsRansom01g": 17
+  },
+  "dialogue_counts": {
+    "R17_EarthElemental_damage": 4,
+    "R17_EarthElemental_death": 6,
+    "R17_Indulf_turn": 2,
+    "R17_Paladin_damage": 6,
+    "R17_Paladin_death": 8,
+    "RXX_Indulf_damage2": 10,
+    "RXX_Indulf_impatient": 10,
+    "RXX_Indulf_story2": 12,
+    "RXX_Lexa_damage2": 10
+  },
+  "existing_dialogue_groups_rechecked": [
+    "RXX_Indulf_damage2",
+    "RXX_Indulf_impatient",
+    "RXX_Lexa_damage2"
+  ],
+  "commands": {
+    "LevelDarkCastleKingsRansom01a.on-exit": [
+      {
+        "command": "unlock-level LevelDarkCastleKingsRansom01b",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle02",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01b.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastleKingsRansom01c",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01c.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage2,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,R17_Indulf_turn,4",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01c.on-win": [
+      {
+        "command": "goto LevelDarkCastleKingsRansom01d",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01c.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01c.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicResistancePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01c.on-battle-task-2": [
+      {
+        "command": "give-items-direct MagicCrystalItem",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01d.on-exit": [
+      {
+        "command": "goto LevelDarkCastleKingsRansom01e",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01e.on-exit": [
+      {
+        "command": "goto LevelDarkCastleKingsRansom01f",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01f.on-init": [
+      {
+        "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage2,3",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,20",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01f.on-win": [
+      {
+        "command": "goto LevelDarkCastleKingsRansom01g",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01f.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01f.on-battle-task-1": [
+      {
+        "command": "give-items-direct FlameSwordItem",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01f.on-battle-task-2": [
+      {
+        "command": "give-items-direct TemplarKnightShieldItem",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastleKingsRansom01g.on-exit": [
+      {
+        "command": "give-gold 2000",
+        "condition": null
+      },
+      {
+        "command": "set-val ratmen-campaign-darkcastle-missions-counter (parseInt(${ratmen-campaign-darkcastle-missions-counter})||0)+1",
+        "condition": null
+      },
+      {
+        "command": "play-conversation RXX_Indulf_story2",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BlackheartCrestAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ]
+  },
+  "triggers": {
+    "LevelDarkCastleKingsRansom01a.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "unlock-level LevelDarkCastleKingsRansom01b",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastle02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01b.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelDarkCastleKingsRansom01c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01c.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage2,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,R17_Indulf_turn,4",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01c.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleKingsRansom01d",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01c.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Anti-Magic Drops: Kill all Priests before turn eight",
+      "condition": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicResistancePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Magic Crystal: Eliminate the Mage before turn six",
+      "condition": "(${battle-enemy-type-mage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicCrystalItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01d.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleKingsRansom01e",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01e.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleKingsRansom01f",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-init": {
+      "type": "on-init",
+      "commands": [
+        {
+          "command": "give-unit-attribute Indulf ConversationOnDamage,RXX_Indulf_damage2,3",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Lexa ConversationOnDamage,RXX_Lexa_damage2",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Indulf ConversationOnTurn,RXX_Indulf_impatient,20",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-win": {
+      "type": "on-win",
+      "commands": [
+        {
+          "command": "goto LevelDarkCastleKingsRansom01g",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-lose": {
+      "type": "on-lose",
+      "commands": [
+        {
+          "command": "goto ${defeat-level-name}",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Flame Sword: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct FlameSwordItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Templar Knight's Shield: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct TemplarKnightShieldItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01g.on-exit": {
+      "type": "on-exit",
+      "commands": [
+        {
+          "command": "give-gold 2000",
+          "condition": null
+        },
+        {
+          "command": "set-val ratmen-campaign-darkcastle-missions-counter (parseInt(${ratmen-campaign-darkcastle-missions-counter})||0)+1",
+          "condition": null
+        },
+        {
+          "command": "play-conversation RXX_Indulf_story2",
+          "condition": null
+        },
+        {
+          "command": "unlock-achievement BlackheartCrestAchievement",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelDarkCastleKingsRansom01c.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Anti-Magic Drops: Kill all Priests before turn eight",
+      "condition": "(${battle-enemy-race-Priests-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicResistancePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01c.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Magic Crystal: Eliminate the Mage before turn six",
+      "condition": "(${battle-enemy-type-mage-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicCrystalItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Flame Sword: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct FlameSwordItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDarkCastleKingsRansom01f.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Templar Knight's Shield: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct TemplarKnightShieldItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "excluded_internal_fields": {
+    "LevelDarkCastleKingsRansom01c.text": "Indulf + Lexa VS Royal Guard + assorted Human troops in mountain pass",
+    "LevelDarkCastleKingsRansom01f.text": "Indulf + Lexa VS Earth Elementals and Paladins in mountain pass"
+  },
+  "images": [
+    "LevelDarkCastleKingsRansom01e.conversations.6",
+    "RXX_Indulf_story2.conversations.2"
+  ],
+  "flags": [],
+  "board_dialogue_name_occurrences": {
+    "R17_Mountain_Road_I.brd": {
+      "R17_Paladin_damage": 1,
+      "R17_Paladin_death": 1
+    },
+    "R17_Mountain_Road_II.brd": {
+      "R17_EarthElemental_damage": 3,
+      "R17_EarthElemental_death": 2
+    }
+  },
+  "explicit_dialogue_references": {
+    "RXX_Indulf_damage2": [
+      "LevelDarkCastleKingsRansom01c.on-init",
+      "LevelDarkCastleKingsRansom01f.on-init"
+    ],
+    "RXX_Lexa_damage2": [
+      "LevelDarkCastleKingsRansom01c.on-init",
+      "LevelDarkCastleKingsRansom01f.on-init"
+    ],
+    "R17_Indulf_turn": [
+      "LevelDarkCastleKingsRansom01c.on-init"
+    ],
+    "RXX_Indulf_impatient": [
+      "LevelDarkCastleKingsRansom01f.on-init"
+    ],
+    "RXX_Indulf_story2": [
+      "LevelDarkCastleKingsRansom01g.on-exit"
+    ]
+  },
+  "earthquake_class_present": "com.aof.domain.attribute.EarthQuakeGlobal",
+  "follow_up_destinations": {
+    "LevelDarkCastle02": [
+      "LevelDarkCastleKingsRansom01a.on-exit"
+    ]
+  },
+  "dynamic_failure_exits": {
+    "LevelDarkCastleKingsRansom01c.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelDarkCastleKingsRansom01f.on-lose": [
+      "goto ${defeat-level-name}"
+    ]
+  },
+  "predecessor_unlock": "LevelDarkCastle02",
+  "new_content_entries": 110,
+  "translated_main_campaign_entries": 2115,
+  "source_main_campaign_entries": 3710,
+  "separate_expansion_level_entries": 616,
+  "installed": false,
+  "in_game_test": false,
+  "limits": [
+    "Timed tasks include turns eight, six and eight; Priests is a race selector and mage is a type selector.",
+    "The Flame Sword label says win, while the trigger tests battle-over and turn number without an explicit winner test; defeat handling is untested.",
+    "The successful battle route leads to a failed-kidnapping narrative and fixed 2000-gold payment, not a ransom choice.",
+    "EarthQuakeGlobal is present on the second board; the stated termination timing is retained from source text, not established by this scan.",
+    "Static commands and serialized names do not establish runtime rewards, dialogue order or layout."
+  ]
+}

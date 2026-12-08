@@ -1,0 +1,127 @@
+{
+  "content_entries": {
+    "Level06": 12,
+    "Level07": 1,
+    "Level08a": 4,
+    "Level08b": 1,
+    "LevelSecret02": 2,
+    "LevelSecret03": 1,
+    "LevelSecret04": 1,
+    "LevelDefeat": 1,
+    "H02_Ogre_damage": 6,
+    "H02_Ogre_death": 8
+  },
+  "total_added_content_entries": 37,
+  "excluded_internal_xml_fields": [
+    "Level06.text",
+    "LevelSecret02.text",
+    "LevelSecret03.text"
+  ],
+  "image_only_indices_preserved": [
+    "Level08a.conversations.0"
+  ],
+  "dialogue_flags_preserved": [
+    "H02_Ogre_damage.conversations.1.ignore-dead",
+    "H02_Ogre_death.conversations.2.ignore-focus"
+  ],
+  "reviewed_commands": {
+    "Level06.on-init": [
+      "give-unit-attribute Jacob ConversationOnDamage,HXX_Jacob_damage",
+      "give-unit-attribute Jacob ConversationOnDeath,HXX_Jacob_death",
+      "give-unit-attribute Edward ConversationOnDamage,HXX_Edward_damage",
+      "give-unit-attribute Sir_Edward ConversationOnDamage,HXX_SirEdward_damage",
+      "give-unit-attribute Edward ConversationOnTurn,HXX_Edward_impatient,10",
+      "give-unit-attribute Sir_Edward ConversationOnTurn,HXX_SirEdward_impatient,10",
+      "give-unit-attribute Marcos ConversationOnDamage,HXX_Marcos_damage"
+    ],
+    "Level06.on-win": [
+      "give-unit-experience * 25",
+      "goto Level07"
+    ],
+    "Level06.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "Level06.on-battle-task-1": [
+      "give-gold 200"
+    ],
+    "Level06.on-battle-task-2": [
+      "give-item RingOfProtectionItem"
+    ],
+    "Level07.on-exit": [
+      "remove-unit-attribute Edward Slayer",
+      "give-unit-attribute Edward Slayer,Ogres",
+      "give-unit-attribute Edward OgreHeadItem",
+      "unlock-achievement OgreHeadAchievement",
+      "unlock-level Level08a",
+      "goto-world-map"
+    ],
+    "Level08a.on-exit": [
+      "lock-level *",
+      "give-unit-attribute Edward RingOfStrengthItem",
+      "goto Level08b"
+    ],
+    "Level08b.on-exit": [
+      "set-val tutorial",
+      "remove-unit-attribute * DisableCapture",
+      "give-gold 500",
+      "unlock-level Level09a",
+      "unlock-level Level13",
+      "goto-world-map"
+    ],
+    "LevelSecret02.on-win": [
+      "give-unit-experience * 25",
+      "unlock-level Level05",
+      "goto-world-map"
+    ],
+    "LevelSecret02.on-lose": [
+      "give-unit marine Dan",
+      "give-unit marine Tom",
+      "give-unit marine Les",
+      "goto LevelSecret03"
+    ],
+    "LevelSecret03.on-win": [
+      "give-unit-experience * 125",
+      "goto LevelSecret04"
+    ],
+    "LevelSecret03.on-lose": [
+      "goto ${defeat-level-name}"
+    ],
+    "LevelSecret03.on-battle-task-1": [
+      "noop"
+    ],
+    "LevelSecret04.on-exit": [
+      "unlock-level Level05",
+      "goto-world-map"
+    ],
+    "LevelDefeat.on-init": [
+      "play-conversation SXX_Defeat_difficulty"
+    ],
+    "LevelDefeat.on-exit": [
+      "unlock-achievement BattleLostAchievement",
+      "end-game"
+    ]
+  },
+  "reviewed_conditions": {
+    "Level06.on-battle-task-1": "(${battle-enemy-type-ogre-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "Level06.on-battle-task-2": "(${battle-enemy-type-treasurechest-count}=='0')",
+    "LevelSecret03.on-battle-task-1": "(${battle-over}=='true')"
+  },
+  "serialized_board_references": {
+    "H02_Ogre_Lair": {
+      "H02_Ogre_damage": 1,
+      "H02_Ogre_death": 1
+    },
+    "H01_Goblin_Hunter": {
+      "H01_Goblin_panic": 3,
+      "H01_TreasureChest_damage": 1
+    },
+    "H16S_Hellish_Arena": {}
+  },
+  "existing_dependencies": "Seven HXX groups, both H01 groups and SXX_Defeat_difficulty already translated.",
+  "limits": [
+    "Dynamic defeat-level-name target not established by these XML fields.",
+    "LevelSecret04 says fighting Goblins again, but only unlocks Level05 and returns to map.",
+    "Treasure objective says find; condition checks no remaining enemy treasurechest objects.",
+    "Runtime triggers, narrative route compatibility and layout not tested."
+  ]
+}

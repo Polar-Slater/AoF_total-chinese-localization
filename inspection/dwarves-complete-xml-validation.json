@@ -1,0 +1,5047 @@
+{
+  "source_sha256": {
+    "dwarvescampaign-en.properties": "0c65b629bc2d2478997b959734bfcdd6dfd1535a3ca1eda9254c8aab97da6708",
+    "dwarvescampaign-conversations-en.properties": "0a72ab47e56ff95859b1d9bf949e1594fcda25a45f87a8e6c909e7b3e577afeb"
+  },
+  "content_entries": 1652,
+  "source_content_entries": 1652,
+  "level_counts": {
+    "LevelElementalist01": 11,
+    "LevelWerewolf01": 11,
+    "LevelWorldMapEventsDwarvesCampaign": 0,
+    "LevelSewers01": 8,
+    "LevelSewers02": 17,
+    "LevelSewers03": 16,
+    "LevelSewers04a": 1,
+    "LevelSewers04b": 1,
+    "LevelSewers04c": 1,
+    "LevelSewers05a": 4,
+    "LevelSewers05b": 8,
+    "LevelSewers06": 13,
+    "LevelSewers07": 4,
+    "LevelSewers08": 13,
+    "LevelSewers09": 8,
+    "LevelSewers10": 1,
+    "LevelSewers11": 17,
+    "LevelMerchant01": 2,
+    "LevelMerchant02": 10,
+    "LevelMerchant03": 14,
+    "LevelMerchant04": 13,
+    "LevelMerchant05": 4,
+    "LevelMerchant06": 1,
+    "LevelMageFin01": 34,
+    "LevelWarehouse01": 10,
+    "LevelWarehouse02": 0,
+    "LevelWarehouse03": 12,
+    "LevelWarehouse04": 9,
+    "LevelTavern01": 18,
+    "LevelTavern02": 1,
+    "LevelTavern03": 0,
+    "LevelTavern04": 2,
+    "LevelTavern05": 12,
+    "LevelTavern06": 4,
+    "LevelTavern07": 13,
+    "LevelCampfire01": 18,
+    "LevelHarpiesLair01": 8,
+    "LevelHarpiesLair02": 0,
+    "LevelHarpiesLair03": 3,
+    "LevelHarpiesLair04": 11,
+    "LevelHarpiesLair05": 8,
+    "LevelForest01": 7,
+    "LevelForest02a": 0,
+    "LevelForest02b": 0,
+    "LevelForest03a": 2,
+    "LevelForest03b": 2,
+    "LevelForest04a": 13,
+    "LevelForest04b": 15,
+    "LevelForest05a": 1,
+    "LevelForest05b": 7,
+    "LevelForest06a": 0,
+    "LevelForest06b": 0,
+    "LevelForest07a": 2,
+    "LevelForest07b": 2,
+    "LevelForest08a": 25,
+    "LevelForest08b": 11,
+    "LevelElementalsLake01": 2,
+    "LevelElementalsLake02": 0,
+    "LevelElementalsLake03": 6,
+    "LevelElementalsLake04": 1,
+    "LevelSpiderCave01": 10,
+    "LevelSpiderCave02": 0,
+    "LevelSpiderCave03": 8,
+    "LevelSpiderCave04": 1,
+    "LevelDragonCave01": 2,
+    "LevelDragonCave02": 0,
+    "LevelDragonCave03": 12,
+    "LevelDragonCave04": 9,
+    "LevelForest09": 12,
+    "LevelBridge01": 23,
+    "LevelBridge02": 0,
+    "LevelBridge03": 2,
+    "LevelBridge04": 11,
+    "LevelUnderground01": 2,
+    "LevelUnderground02": 9,
+    "LevelUnderground03": 0,
+    "LevelUnderground04": 10,
+    "LevelUnderground05": 15,
+    "LevelEntranceHall01": 12,
+    "LevelEntranceHall02": 0,
+    "LevelEntranceHall03": 12,
+    "LevelEntranceHall04": 9,
+    "LevelTreasureVault01": 2,
+    "LevelTreasureVault02": 0,
+    "LevelTreasureVault03": 2,
+    "LevelTreasureVault04": 13,
+    "LevelThroneRoom01": 2,
+    "LevelThroneRoom02": 0,
+    "LevelThroneRoom03": 10,
+    "LevelThroneRoom04": 1,
+    "LevelUndeadTunnel01": 2,
+    "LevelUndeadTunnel02": 0,
+    "LevelUndeadTunnel03": 8,
+    "LevelUndeadTunnel04": 11,
+    "LevelBlackCastle01": 2,
+    "LevelDarkCastle01": 12,
+    "LevelHolyChurch01": 20,
+    "LevelHolyChurch02": 14,
+    "LevelSiege01": 8,
+    "LevelSiege02": 0,
+    "LevelSiege03": 14,
+    "LevelSiege04": 7,
+    "LevelSiege05": 0,
+    "LevelSiege06": 14,
+    "LevelCemetery01": 7,
+    "LevelCemetery02a": 0,
+    "LevelCemetery02b": 0,
+    "LevelCemetery03a": 2,
+    "LevelCemetery03b": 2,
+    "LevelCemetery04": 15,
+    "LevelTower01": 2,
+    "LevelTower02": 0,
+    "LevelTower03": 2,
+    "LevelTower04": 20,
+    "LevelTower05": 9,
+    "LevelCrypt01": 11,
+    "LevelCrypt02": 0,
+    "LevelCrypt03": 8,
+    "LevelCrypt04": 3,
+    "LevelCrypt05": 0,
+    "LevelCrypt06": 31,
+    "LevelCrypt06b": 13,
+    "LevelTheEnd01": 1,
+    "LevelTheGoodEnd01": 3,
+    "LevelTheBadEnd01": 17,
+    "LevelTheBadEnd02": 2,
+    "LevelSecretMoria01": 18,
+    "LevelSecretGrandpa01": 11,
+    "LevelSoulsCollector01": 10,
+    "LevelSoulsCollector02": 0,
+    "LevelSoulsCollector03": 10,
+    "LevelSewersExtra01": 17,
+    "LevelSewersExtra02": 0,
+    "LevelSewersExtra03": 8,
+    "LevelSewersExtra04": 12,
+    "LevelDefeatSewers": 1,
+    "LevelDefeat": 1,
+    "LevelDefeatNecromancerSewer": 1,
+    "LevelDefeatDragonCave": 1,
+    "LevelDefeatBridgeBrawl": 1,
+    "LevelDefeatThroneRoom": 1,
+    "LevelDefeatVampireCrypt": 1
+  },
+  "title_and_description_entries": 2,
+  "dialogue_counts": {
+    "D01_Rat_panic": 6,
+    "D02_RatOrZombie_damage": 12,
+    "D02_Slime_damage": 4,
+    "D03_Golem_damage": 4,
+    "D03_Golem_death": 4,
+    "D03_Zombie_damage": 8,
+    "D04_ExplosiveBarrel_detonate": 6,
+    "D04_Necromancer_death": 12,
+    "D05_Sarcophagus_death": 12,
+    "D05_Succubus_damage": 6,
+    "D05_Succubus_death": 8,
+    "D06_Alchemist_death": 2,
+    "D06_ExplosiveBarrel_detonate": 2,
+    "D06_Footman_damage": 4,
+    "D06_Warehouse_exit": 16,
+    "D07_Chieftain_death": 6,
+    "D07_Couch_damage": 4,
+    "D07_Tavernkeeper_activation": 8,
+    "D08_Drider_activation": 8,
+    "D08_Drider_death": 10,
+    "D08_Gilrock_activation": 16,
+    "D08_Harpy_damage": 6,
+    "D08_Harpy_death": 4,
+    "D08_Lexa_damage": 8,
+    "D08_Lexa_death": 8,
+    "D10_Knight_death": 8,
+    "D10_Ogre_damage": 12,
+    "D10_Priest_death": 8,
+    "D11_Bear_activation": 6,
+    "D11_Dragon_damage": 8,
+    "D11_Dragon_death": 14,
+    "D11_GiantSpider_death": 8,
+    "D11_Naga_activation": 8,
+    "D12_Azil_death": 10,
+    "D12_Dwarf_death": 2,
+    "D13_Fungusoid_damage": 4,
+    "D13_Fungusoid_death": 4,
+    "D13_Shop_enter": 2,
+    "D13_Slime_death": 6,
+    "D14_Cannon_death": 6,
+    "D14_DwarfMutant_damage": 8,
+    "D14_DwarfMutant_death": 8,
+    "D15_AnimatedArmor_death": 12,
+    "D15_TreasureChest_death": 12,
+    "D16_Balin_death": 8,
+    "D16_Golem_activation": 10,
+    "D17_Abomination_damage": 8,
+    "D17_Sarcophagus_death": 6,
+    "D17_SkeletonArcher_death": 6,
+    "D17_Zombie_death": 4,
+    "D18_Ghoul_death": 6,
+    "D18_Necromancer_death": 10,
+    "D18_PlagueZombie_detonate": 6,
+    "D18_Wight_activation": 8,
+    "D19_Lich_death": 14,
+    "D20_Taz_control": 8,
+    "D21_Abomination_death": 6,
+    "D22_Couch_damage": 4,
+    "D22_VampireLady_II_death": 4,
+    "D22_VampireLady_I_death": 4,
+    "D22_Vladamir_damage": 8,
+    "D24_SoulsCollector_death": 8,
+    "DXX_Base_unlocked": 10,
+    "DXX_Fin_upgrade": 10,
+    "DXX_FountainOfHappiness_rebuild": 6,
+    "DXX_GemsMine_gain": 2,
+    "DXX_Gilrock_bath": 10,
+    "DXX_Gilrock_damage": 4,
+    "DXX_Gilrock_mutated": 12,
+    "DXX_HydraMechanical_gain": 16,
+    "DXX_LightningBall_activation": 16,
+    "DXX_MagesBazaar_enter": 12,
+    "DXX_Please_review_us": 14,
+    "DXX_RuneSmith_enter": 12,
+    "DXX_ShadowRealm_enter": 18,
+    "DXX_SmugglersDen_enter": 12,
+    "DXX_SoulsWell_sacrifice": 16,
+    "DXX_Taxes_select": 17,
+    "DXX_TransmuterLab_enter": 26
+  },
+  "commands": {
+    "LevelElementalist01.on-select-1": [
+      {
+        "command": "open-page https://store.steampowered.com/app/688460/Age_of_Fear_3_The_Elementalist_Expansion/",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelElementalist01.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWerewolf01.on-select-1": [
+      {
+        "command": "open-page https://store.steampowered.com/app/791580/Age_of_Fear_3_The_Blood_and_Moon_Expansion/",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWerewolf01.on-select-2": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWorldMapEventsDwarvesCampaign.on-day": [
+      {
+        "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock-dwarfmutant.png",
+        "condition": null
+      },
+      {
+        "command": "play-conversation DXX_Gilrock_mutated",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement MutatedAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-unit-known-type dwarfmutant",
+        "condition": null
+      }
+    ],
+    "LevelSewers01.on-select-1": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Erin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Erin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Gimli true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Intoxicated",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Drunkard",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfgunner Dorin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin Regular",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSewers02",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSewers01.on-select-2": [
+      {
+        "command": "set-val tutorial yes",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1200 true",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarflord Gilrock true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Hero,1",
+        "condition": null
+      },
+      {
+        "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Nobility",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Arachnophobia",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock DwarvenSwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock PowerStrikeAttack",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock SummonExplosiveBarrelsSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 127",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Erin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Erin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 65",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfgunner Dorin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 47",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfwarrior Gimli true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Intoxicated",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Drunkard",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli Gambler",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct * 148",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelMageFin01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSewers02.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers02.on-win": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement RatSlayerAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewers03",
+        "condition": null
+      }
+    ],
+    "LevelSewers02.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewers03.on-select-1": [
+      {
+        "command": "goto LevelSewers04a",
+        "condition": null
+      }
+    ],
+    "LevelSewers03.on-select-2": [
+      {
+        "command": "goto LevelSewers04b",
+        "condition": null
+      }
+    ],
+    "LevelSewers03.on-select-3": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewers04c",
+        "condition": null
+      }
+    ],
+    "LevelSewers04a.on-exit": [
+      {
+        "command": "goto LevelSewers05a",
+        "condition": null
+      }
+    ],
+    "LevelSewers04b.on-exit": [
+      {
+        "command": "goto LevelSewers05b",
+        "condition": null
+      }
+    ],
+    "LevelSewers04c.on-exit": [
+      {
+        "command": "goto LevelSewers06",
+        "condition": null
+      }
+    ],
+    "LevelSewers05a.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers05a.on-win": [
+      {
+        "command": "goto LevelSewers06",
+        "condition": null
+      }
+    ],
+    "LevelSewers05a.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewers05b.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers05b.on-win": [
+      {
+        "command": "goto LevelSewers06",
+        "condition": null
+      }
+    ],
+    "LevelSewers05b.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewers06.on-exit": [
+      {
+        "command": "give-unit dwarflord Gilrock true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Hero,1",
+        "condition": null
+      },
+      {
+        "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock.png",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Nobility",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Greedy true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Arachnophobia",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock QualityArmorItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock DwarvenSwordItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock PowerStrikeAttack",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock SummonExplosiveBarrelsSpell",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewers07",
+        "condition": null
+      }
+    ],
+    "LevelSewers07.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers07.on-win": [
+      {
+        "command": "goto LevelSewers08",
+        "condition": null
+      }
+    ],
+    "LevelSewers07.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSewers08.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers08.on-exit": [
+      {
+        "command": "goto LevelSewers09",
+        "condition": null
+      }
+    ],
+    "LevelSewers09.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelSewers09.on-win": [
+      {
+        "command": "goto LevelSewers10",
+        "condition": null
+      }
+    ],
+    "LevelSewers09.on-lose": [
+      {
+        "command": "goto LevelDefeatNecromancerSewer",
+        "condition": null
+      }
+    ],
+    "LevelSewers10.on-exit": [
+      {
+        "command": "goto LevelSewers11",
+        "condition": null
+      }
+    ],
+    "LevelSewers11.on-exit": [
+      {
+        "command": "unlock-level LevelMerchant01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelMageFin01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelMerchant01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMerchant02",
+        "condition": null
+      }
+    ],
+    "LevelMerchant02.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelMerchant02.on-win": [
+      {
+        "command": "unlock-achievement DwarvenRaidAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMerchant03",
+        "condition": null
+      }
+    ],
+    "LevelMerchant02.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelMerchant02.on-battle-task-1": [
+      {
+        "command": "give-gold 200",
+        "condition": null
+      }
+    ],
+    "LevelMerchant02.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelMerchant03.on-select-1": [
+      {
+        "command": "goto LevelMerchant04",
+        "condition": null
+      }
+    ],
+    "LevelMerchant03.on-select-2": [
+      {
+        "command": "give-unit-experience * 25",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelMerchant04.on-exit": [
+      {
+        "command": "goto LevelMerchant05",
+        "condition": null
+      }
+    ],
+    "LevelMerchant05.on-init": [
+      {
+        "command": "give-unit-attribute Erin PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gimli PlotArmor",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Dorin PlotArmor",
+        "condition": null
+      }
+    ],
+    "LevelMerchant05.on-win": [
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto LevelMerchant06",
+        "condition": null
+      }
+    ],
+    "LevelMerchant05.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretGrandpa01",
+        "condition": null
+      }
+    ],
+    "LevelMerchant05.on-battle-task-1": [
+      {
+        "command": "give-items-direct RingOfStrengthItem",
+        "condition": null
+      }
+    ],
+    "LevelMerchant05.on-battle-task-2": [
+      {
+        "command": "give-gold 200",
+        "condition": null
+      }
+    ],
+    "LevelMerchant06.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelMageFin01.on-exit": [
+      {
+        "command": "set-val tutorial",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * DisableCapture",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "lock-level LevelMerchant01",
+        "condition": null
+      },
+      {
+        "command": "enable-unit-rename * true",
+        "condition": null
+      },
+      {
+        "command": "remove-unit-attribute * Intoxicated",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 120",
+        "condition": null
+      },
+      {
+        "command": "give-unit mage Fin true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Hero,2",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience Fin 175",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Regular",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin Coward",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin MagicianStaffItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin MagicCrystalItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin RingOfProtectionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin RingOfScholarItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin MagicPotionItem true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin LifePotionItem true",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelWarehouse01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelTavern01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWarehouse02",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse02.on-exit": [
+      {
+        "command": "goto LevelWarehouse03",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse03.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "give-gold 250",
+        "condition": null
+      },
+      {
+        "command": "goto LevelWarehouse04",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse03.on-battle-task-1": [
+      {
+        "command": "give-items-direct AmuletOfCourageItem",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse03.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelWarehouse04.on-exit": [
+      {
+        "command": "play-conversation D06_Warehouse_exit",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTavern01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTavern02",
+        "condition": null
+      }
+    ],
+    "LevelTavern02.on-exit": [
+      {
+        "command": "give-gold 800",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTavern03",
+        "condition": null
+      }
+    ],
+    "LevelTavern03.on-exit": [
+      {
+        "command": "goto LevelTavern04",
+        "condition": null
+      }
+    ],
+    "LevelTavern04.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelTavern04.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTavern05",
+        "condition": null
+      }
+    ],
+    "LevelTavern04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTavern04.on-battle-task-1": [
+      {
+        "command": "give-items-direct StrengthPotionItem StrengthPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelTavern04.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelTavern05.on-select-1": [
+      {
+        "command": "goto LevelTavern06",
+        "condition": null
+      }
+    ],
+    "LevelTavern05.on-select-2": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTavern07",
+        "condition": null
+      }
+    ],
+    "LevelTavern06.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Gilrock Berserker,Katzok",
+        "condition": null
+      }
+    ],
+    "LevelTavern06.on-win": [
+      {
+        "command": "remove-units [+New]Katzok false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement ChieftainChallengeAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-item BloodyAxeItem",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTavern07",
+        "condition": null
+      }
+    ],
+    "LevelTavern06.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTavern06.on-battle-task-1": [
+      {
+        "command": "give-items-direct QualityAxeItem",
+        "condition": null
+      }
+    ],
+    "LevelTavern06.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelTavern07.on-exit": [
+      {
+        "command": "unlock-level LevelCampfire01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSewersExtra01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation DXX_Gilrock_bath",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCampfire01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelHarpiesLair01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForest01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHarpiesLair02",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair02.on-exit": [
+      {
+        "command": "goto LevelHarpiesLair03",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair03.on-win": [
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHarpiesLair04",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair03.on-battle-task-1": [
+      {
+        "command": "give-items-direct AllSeeingEyeItem",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair03.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair03.on-battle-task-3": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair04.on-exit": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnActivation,D08_Gilrock_activation",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHarpiesLair05",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair05.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair05.on-win": [
+      {
+        "command": "remove-units [+New]Lexa false",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 50",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair05.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair05.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicCrystalItem",
+        "condition": null
+      }
+    ],
+    "LevelHarpiesLair05.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelForest01.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest02a",
+        "condition": null
+      }
+    ],
+    "LevelForest01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest02b",
+        "condition": null
+      }
+    ],
+    "LevelForest02a.on-exit": [
+      {
+        "command": "goto LevelForest03a",
+        "condition": null
+      }
+    ],
+    "LevelForest02b.on-exit": [
+      {
+        "command": "goto LevelForest03b",
+        "condition": null
+      }
+    ],
+    "LevelForest03a.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelForest03a.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest04a",
+        "condition": null
+      }
+    ],
+    "LevelForest03a.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelForest03a.on-battle-task-1": [
+      {
+        "command": "give-items-direct LuckyHorseshoeItem",
+        "condition": null
+      }
+    ],
+    "LevelForest03a.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelForest03b.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelForest03b.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest04b",
+        "condition": null
+      }
+    ],
+    "LevelForest03b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelForest03b.on-battle-task-1": [
+      {
+        "command": "give-items-direct LuckyHorseshoeItem",
+        "condition": null
+      }
+    ],
+    "LevelForest03b.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelForest04a.on-exit": [
+      {
+        "command": "give-gold 800",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest05a",
+        "condition": null
+      }
+    ],
+    "LevelForest04b.on-exit": [
+      {
+        "command": "give-unit-attribute Gilrock HeartStoneItem",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest05b",
+        "condition": null
+      }
+    ],
+    "LevelForest05a.on-exit": [
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest06a",
+        "condition": null
+      }
+    ],
+    "LevelForest05b.on-exit": [
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest06b",
+        "condition": null
+      }
+    ],
+    "LevelForest06a.on-exit": [
+      {
+        "command": "goto LevelForest07a",
+        "condition": null
+      }
+    ],
+    "LevelForest06b.on-exit": [
+      {
+        "command": "goto LevelForest07b",
+        "condition": null
+      }
+    ],
+    "LevelForest07a.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelForest07a.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 300",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest08a",
+        "condition": null
+      }
+    ],
+    "LevelForest07a.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelForest07a.on-battle-task-1": [
+      {
+        "command": "give-items-direct WarhornItem",
+        "condition": null
+      }
+    ],
+    "LevelForest07a.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelForest07b.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelForest07b.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 300",
+        "condition": null
+      },
+      {
+        "command": "goto LevelForest08b",
+        "condition": null
+      }
+    ],
+    "LevelForest07b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelForest07b.on-battle-task-1": [
+      {
+        "command": "give-items-direct WarhornItem",
+        "condition": null
+      }
+    ],
+    "LevelForest07b.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelForest08a.on-select-1": [
+      {
+        "command": "give-gold -500",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDragonCave01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelElementalsLake01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForest09",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest08a.on-select-2": [
+      {
+        "command": "unlock-level LevelElementalsLake01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForest09",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest08b.on-exit": [
+      {
+        "command": "unlock-level LevelDragonCave01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSpiderCave01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelForest09",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelElementalsLake02",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake02.on-exit": [
+      {
+        "command": "goto LevelElementalsLake03",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelElementalsLake04",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake03.on-battle-task-1": [
+      {
+        "command": "give-items-direct FireStoneItem",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake03.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelElementalsLake04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSpiderCave02",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave02.on-exit": [
+      {
+        "command": "goto LevelSpiderCave03",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSpiderCave04",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave03.on-battle-task-1": [
+      {
+        "command": "give-items-direct FireStoneItem",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave03.on-battle-task-2": [
+      {
+        "command": "give-gold 300",
+        "condition": null
+      }
+    ],
+    "LevelSpiderCave04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDragonCave02",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave02.on-exit": [
+      {
+        "command": "goto LevelDragonCave03",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-win": [
+      {
+        "command": "give-unit-experience * 200",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Fin DragonBootsItem",
+        "condition": null
+      },
+      {
+        "command": "give-item DragonScalesItem 3",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement DragonSlayerAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDragonCave04",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-lose": [
+      {
+        "command": "goto LevelDefeatDragonCave",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-battle-task-1": [
+      {
+        "command": "give-items-direct WizardCloakItem",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave03.on-battle-task-2": [
+      {
+        "command": "give-gold 400",
+        "condition": null
+      }
+    ],
+    "LevelDragonCave04.on-exit": [
+      {
+        "command": "give-unit-attribute Gilrock ExecutionerBladeItem",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelForest09.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelBridge01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelBridge01.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelBridge02",
+        "condition": null
+      }
+    ],
+    "LevelBridge01.on-select-2": [
+      {
+        "command": "give-unit-experience * 75",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 75",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelUnderground01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelBridge02.on-exit": [
+      {
+        "command": "goto LevelBridge03",
+        "condition": null
+      }
+    ],
+    "LevelBridge03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelBridge03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "goto LevelBridge04",
+        "condition": null
+      }
+    ],
+    "LevelBridge03.on-lose": [
+      {
+        "command": "goto LevelDefeatBridgeBrawl",
+        "condition": null
+      }
+    ],
+    "LevelBridge03.on-battle-task-1": [
+      {
+        "command": "give-items-direct ThornBraceletItem",
+        "condition": null
+      }
+    ],
+    "LevelBridge03.on-battle-task-2": [
+      {
+        "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem LifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelBridge04.on-exit": [
+      {
+        "command": "unlock-level LevelUnderground01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUnderground01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUnderground02",
+        "condition": null
+      }
+    ],
+    "LevelUnderground02.on-exit": [
+      {
+        "command": "goto LevelUnderground03",
+        "condition": null
+      }
+    ],
+    "LevelUnderground03.on-init": [
+      {
+        "command": "play-conversation D13_Shop_enter",
+        "condition": null
+      }
+    ],
+    "LevelUnderground03.on-exit": [
+      {
+        "command": "goto LevelUnderground04",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-win": [
+      {
+        "command": "give-unit-experience * 75",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUnderground05",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSecretMoria01",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-battle-task-1": [
+      {
+        "command": "give-items-direct LizardMaskItem",
+        "condition": null
+      }
+    ],
+    "LevelUnderground04.on-battle-task-2": [
+      {
+        "command": "give-gold 400",
+        "condition": null
+      }
+    ],
+    "LevelUnderground05.on-exit": [
+      {
+        "command": "unlock-level LevelEntranceHall01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelEntranceHall02",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall02.on-exit": [
+      {
+        "command": "goto LevelEntranceHall03",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "goto LevelEntranceHall04",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall03.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicalHourglassItem",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall03.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelEntranceHall04.on-exit": [
+      {
+        "command": "unlock-level LevelTreasureVault01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelThroneRoom01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTreasureVault02",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault02.on-exit": [
+      {
+        "command": "goto LevelTreasureVault03",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTreasureVault04",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault03.on-battle-task-1": [
+      {
+        "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem ImprovedLifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault03.on-battle-task-2": [
+      {
+        "command": "give-gold 400",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault04.on-init": [
+      {
+        "command": "give-gold 1000",
+        "condition": null
+      }
+    ],
+    "LevelTreasureVault04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelThroneRoom02",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom02.on-exit": [
+      {
+        "command": "goto LevelThroneRoom03",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom03.on-win": [
+      {
+        "command": "give-unit-experience * 80",
+        "condition": null
+      },
+      {
+        "command": "give-gold 400",
+        "condition": null
+      },
+      {
+        "command": "goto LevelThroneRoom04",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom03.on-lose": [
+      {
+        "command": "goto LevelDefeatThroneRoom",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom03.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom03.on-battle-task-2": [
+      {
+        "command": "give-gold 400",
+        "condition": null
+      }
+    ],
+    "LevelThroneRoom04.on-exit": [
+      {
+        "command": "unlock-level LevelUndeadTunnel01",
+        "condition": null
+      },
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDwarvesPlayerBase01",
+        "condition": null
+      },
+      {
+        "command": "play-conversation DXX_Base_unlocked",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadTunnel02",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel02.on-exit": [
+      {
+        "command": "goto LevelUndeadTunnel03",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelUndeadTunnel04",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel03.on-battle-task-1": [
+      {
+        "command": "give-items-direct BoneCandleItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel03.on-battle-task-2": [
+      {
+        "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem ImprovedLifePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelUndeadTunnel04.on-exit": [
+      {
+        "command": "unlock-level LevelDarkCastle01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelBlackCastle01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDarkCastle01",
+        "condition": null
+      }
+    ],
+    "LevelDarkCastle01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelSiege01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelHolyChurch01",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement BlackCastleAchievement",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelHolyChurch01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelHolyChurch02",
+        "condition": null
+      }
+    ],
+    "LevelHolyChurch02.on-exit": [
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSiege01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSiege02",
+        "condition": null
+      }
+    ],
+    "LevelSiege02.on-exit": [
+      {
+        "command": "goto LevelSiege03",
+        "condition": null
+      }
+    ],
+    "LevelSiege03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSiege03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSiege04",
+        "condition": null
+      }
+    ],
+    "LevelSiege03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSiege03.on-battle-task-1": [
+      {
+        "command": "give-gold 600",
+        "condition": null
+      }
+    ],
+    "LevelSiege03.on-battle-task-2": [
+      {
+        "command": "give-items-direct SaintWarhammerItem",
+        "condition": null
+      }
+    ],
+    "LevelSiege04.on-exit": [
+      {
+        "command": "give-veteran cannon",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSiege05",
+        "condition": null
+      }
+    ],
+    "LevelSiege05.on-exit": [
+      {
+        "command": "goto LevelSiege06",
+        "condition": null
+      }
+    ],
+    "LevelSiege06.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSiege06.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelCemetery01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSiege06.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSiege06.on-battle-task-1": [
+      {
+        "command": "give-items-direct ShadowHandItem",
+        "condition": null
+      }
+    ],
+    "LevelSiege06.on-battle-task-2": [
+      {
+        "command": "give-items-direct AdvancedAntidotePotionItem AdvancedAntidotePotionItem AdvancedAntidotePotionItem",
+        "condition": null
+      }
+    ],
+    "LevelCemetery01.on-select-1": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCemetery02a",
+        "condition": null
+      }
+    ],
+    "LevelCemetery01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCemetery02b",
+        "condition": null
+      }
+    ],
+    "LevelCemetery02a.on-exit": [
+      {
+        "command": "goto LevelCemetery03a",
+        "condition": null
+      }
+    ],
+    "LevelCemetery02b.on-exit": [
+      {
+        "command": "goto LevelCemetery03b",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03a.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03a.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCemetery04",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03a.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03a.on-battle-task-1": [
+      {
+        "command": "give-items-direct DeathWarriorHelmetItem",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03a.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03b.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03b.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCemetery04",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03b.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03b.on-battle-task-1": [
+      {
+        "command": "give-items-direct DeathWarriorHelmetItem",
+        "condition": null
+      }
+    ],
+    "LevelCemetery03b.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelCemetery04.on-exit": [
+      {
+        "command": "unlock-level LevelTower01",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelCrypt01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTower01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTower02",
+        "condition": null
+      }
+    ],
+    "LevelTower02.on-exit": [
+      {
+        "command": "goto LevelTower03",
+        "condition": null
+      }
+    ],
+    "LevelTower03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelTower03.on-win": [
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTower04",
+        "condition": null
+      }
+    ],
+    "LevelTower03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTower03.on-battle-task-1": [
+      {
+        "command": "give-items-direct RingOfLightingItem",
+        "condition": null
+      }
+    ],
+    "LevelTower03.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelTower04.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelTower04.on-win": [
+      {
+        "command": "give-unit-attribute Taz Hero,3,true",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience-direct Taz 225",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Greedy",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Strong",
+        "condition": null
+      },
+      {
+        "command": "give-unit-attribute Taz Veteran",
+        "condition": null
+      },
+      {
+        "command": "give-unit-experience * 100",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTower05",
+        "condition": null
+      }
+    ],
+    "LevelTower04.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelTower04.on-battle-task-1": [
+      {
+        "command": "give-items-direct BeltOfStrengthItem",
+        "condition": null
+      }
+    ],
+    "LevelTower04.on-battle-task-2": [
+      {
+        "command": "give-items-direct SilverBarItem",
+        "condition": null
+      }
+    ],
+    "LevelTower05.on-exit": [
+      {
+        "command": "give-gold 600",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct MagicianStaffItem RubyItem DiamondItem",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCrypt01.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelCrypt01.on-select-2": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCrypt02",
+        "condition": null
+      }
+    ],
+    "LevelCrypt02.on-exit": [
+      {
+        "command": "goto LevelCrypt03",
+        "condition": null
+      }
+    ],
+    "LevelCrypt03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelCrypt03.on-win": [
+      {
+        "command": "give-unit-experience * 150",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCrypt04",
+        "condition": null
+      }
+    ],
+    "LevelCrypt03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelCrypt03.on-battle-task-1": [
+      {
+        "command": "give-items-direct MagicImmunityPotionItem",
+        "condition": null
+      }
+    ],
+    "LevelCrypt03.on-battle-task-2": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelCrypt04.on-exit": [
+      {
+        "command": "remove-unit-attribute * RadiatingStoneItem",
+        "condition": null
+      },
+      {
+        "command": "clear-items-cache RadiatingStoneItem",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache C Gilrock false",
+        "condition": null
+      },
+      {
+        "command": "remove-units Gilrock false",
+        "condition": null
+      },
+      {
+        "command": "add-units-cache A * false",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCrypt05",
+        "condition": null
+      }
+    ],
+    "LevelCrypt05.on-exit": [
+      {
+        "command": "goto LevelCrypt06",
+        "condition": null
+      }
+    ],
+    "LevelCrypt06.on-win": [
+      {
+        "command": "unlock-achievement VampireDeathAchievement",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd01",
+        "condition": null
+      }
+    ],
+    "LevelCrypt06.on-lose": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "remove-units * false",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache A",
+        "condition": null
+      },
+      {
+        "command": "goto LevelCrypt06b",
+        "condition": null
+      }
+    ],
+    "LevelCrypt06.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelCrypt06b.on-win": [
+      {
+        "command": "unlock-achievement VampireDeathAchievement",
+        "condition": null
+      },
+      {
+        "command": "retrieve-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "clear-units-cache C",
+        "condition": null
+      },
+      {
+        "command": "goto LevelTheEnd01",
+        "condition": null
+      }
+    ],
+    "LevelCrypt06b.on-lose": [
+      {
+        "command": "goto LevelDefeatVampireCrypt",
+        "condition": null
+      }
+    ],
+    "LevelCrypt06b.on-battle-task-1": [
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": null
+      }
+    ],
+    "LevelTheEnd01.on-exit": [
+      {
+        "command": "goto LevelTheBadEnd01",
+        "condition": "${hero-Gilrock-type}=='dwarfmutant'"
+      },
+      {
+        "command": "goto LevelTheGoodEnd01",
+        "condition": null
+      }
+    ],
+    "LevelTheGoodEnd01.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelTheBadEnd01.on-exit": [
+      {
+        "command": "goto LevelTheBadEnd02",
+        "condition": null
+      }
+    ],
+    "LevelTheBadEnd02.on-exit": [
+      {
+        "command": "ask-for-review",
+        "condition": null
+      },
+      {
+        "command": "win-game false",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretMoria01.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSecretMoria01.on-win": [
+      {
+        "command": "give-unit-attribute Gilrock OneOfManyRingItem",
+        "condition": null
+      },
+      {
+        "command": "give-gold 500",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement OneOfManyRingAchievement",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelEntranceHall01",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSecretMoria01.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSecretGrandpa01.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "unlock-achievement GrandpaWillShowAchievement",
+        "condition": null
+      },
+      {
+        "command": "give-unit dwarfghost Grandpa",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSoulsCollector01.on-exit": [
+      {
+        "command": "set-val dwarvescampaign-souls-collector-available no",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSoulsCollector02",
+        "condition": null
+      }
+    ],
+    "LevelSoulsCollector02.on-exit": [
+      {
+        "command": "goto LevelSoulsCollector03",
+        "condition": null
+      }
+    ],
+    "LevelSoulsCollector03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSoulsCollector03.on-win": [
+      {
+        "command": "unlock-achievement SoulsCollectorAchievement",
+        "condition": null
+      },
+      {
+        "command": "exchange-items SoulCollector4Item SoulCollector5Item 99",
+        "condition": null
+      },
+      {
+        "command": "give-item DemonHeartItem",
+        "condition": "${item-DemonHeartItem-count}=='0'"
+      },
+      {
+        "command": "give-unit-experience * 120",
+        "condition": null
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelSoulsCollector03.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra01.on-exit": [
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewersExtra02",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra02.on-exit": [
+      {
+        "command": "goto LevelSewersExtra03",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-init": [
+      {
+        "command": "give-unit-attribute Gilrock ConversationOnDamage,DXX_Gilrock_damage",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-win": [
+      {
+        "command": "give-unit-experience * 60",
+        "condition": null
+      },
+      {
+        "command": "goto LevelSewersExtra04",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-lose": [
+      {
+        "command": "goto LevelDefeatSewers",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-battle-task-1": [
+      {
+        "command": "give-gold 500",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra03.on-battle-task-2": [
+      {
+        "command": "give-items-direct PrayerBeadsItem",
+        "condition": null
+      }
+    ],
+    "LevelSewersExtra04.on-exit": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDefeatSewers.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-init": [
+      {
+        "command": "play-conversation SXX_Defeat_difficulty",
+        "condition": null
+      }
+    ],
+    "LevelDefeat.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatNecromancerSewer.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatDragonCave.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatBridgeBrawl.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatThroneRoom.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ],
+    "LevelDefeatVampireCrypt.on-exit": [
+      {
+        "command": "unlock-achievement BattleLostAchievement",
+        "condition": null
+      },
+      {
+        "command": "end-game",
+        "condition": null
+      }
+    ]
+  },
+  "conditions": {
+    "LevelWorldMapEventsDwarvesCampaign.on-day": "(${hero-Gilrock-type}=='dwarfmutant')",
+    "LevelMerchant02.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelMerchant02.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelMerchant05.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelMerchant05.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelWarehouse03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelWarehouse03.on-battle-task-2": "(${battle-enemy-race-Soldiers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelTavern04.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelTavern04.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelTavern06.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+    "LevelTavern06.on-battle-task-2": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelHarpiesLair03.on-battle-task-1": "(${battle-enemy-race-Demons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelHarpiesLair03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelHarpiesLair03.on-battle-task-3": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelHarpiesLair05.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelHarpiesLair05.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelForest03a.on-battle-task-1": "(${battle-enemy-race-Dryads-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelForest03a.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelForest03b.on-battle-task-1": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelForest03b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelForest07a.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelForest07a.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelForest07b.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelForest07b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelForest08a.on-select-1": "${gold}GREATER_EQUAL_500",
+    "LevelElementalsLake03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_5)",
+    "LevelElementalsLake03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelSpiderCave03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelSpiderCave03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelDragonCave03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelDragonCave03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelBridge03.on-battle-task-1": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelBridge03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelUnderground04.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelUnderground04.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelEntranceHall03.on-battle-task-1": "(${battle-enemy-race-Dwarves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelEntranceHall03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelTreasureVault03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelTreasureVault03.on-battle-task-2": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelThroneRoom03.on-battle-task-1": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelThroneRoom03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+    "LevelUndeadTunnel03.on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+    "LevelUndeadTunnel03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_14)",
+    "LevelSiege03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelSiege03.on-battle-task-2": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+    "LevelSiege06.on-battle-task-1": "(${battle-enemy-type-wight-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+    "LevelSiege06.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+    "LevelCemetery03a.on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelCemetery03a.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelCemetery03b.on-battle-task-1": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelCemetery03b.on-battle-task-2": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelTower03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+    "LevelTower03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelTower04.on-battle-task-1": "(${battle-enemy-race-Minotaurs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_2)",
+    "LevelTower04.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelCrypt03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+    "LevelCrypt03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+    "LevelCrypt06.on-battle-task-1": "(${battle-over}=='true')",
+    "LevelCrypt06b.on-battle-task-1": "(${battle-over}=='true')",
+    "LevelSewersExtra03.on-battle-task-1": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+    "LevelSewersExtra03.on-battle-task-2": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')"
+  },
+  "choices": {
+    "LevelElementalist01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open Age of Fear 3: The Elementalist Expansion",
+      "description": "Open website.",
+      "icon-menu": "www.png",
+      "commands": [
+        {
+          "command": "open-page https://store.steampowered.com/app/688460/Age_of_Fear_3_The_Elementalist_Expansion/",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelElementalist01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWerewolf01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Open Age of Fear 3: The Blood and Moon Expansion",
+      "description": "Open website.",
+      "icon-menu": "www.png",
+      "commands": [
+        {
+          "command": "open-page https://store.steampowered.com/app/791580/Age_of_Fear_3_The_Blood_and_Moon_Expansion/",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWerewolf01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We will come back later.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Play the introduction (30-60 min)",
+      "description": "Begin the story and learn the basics.",
+      "icon-menu": "play-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Erin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Erin Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Gimli true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Intoxicated",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Drunkard",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfgunner Dorin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Dorin Regular",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelSewers02",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Skip the introduction",
+      "description": "Get right into the action.",
+      "icon-menu": "skip-tutorial.png",
+      "commands": [
+        {
+          "command": "set-val tutorial yes",
+          "condition": null
+        },
+        {
+          "command": "give-gold 1200 true",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarflord Gilrock true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Hero,1",
+          "condition": null
+        },
+        {
+          "command": "set-val gilrock-conversation-portrait dwarvescampaign-gilrock.png",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Nobility",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Greedy",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock Arachnophobia",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock DwarvenSwordItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock QualityArmorItem true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock PowerStrikeAttack",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gilrock SummonExplosiveBarrelsSpell",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 127",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Erin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Erin Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 65",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfgunner Dorin true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Dorin Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 47",
+          "condition": null
+        },
+        {
+          "command": "give-unit dwarfwarrior Gimli true",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Regular",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Intoxicated",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Drunkard",
+          "condition": null
+        },
+        {
+          "command": "give-unit-attribute Gimli Gambler",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience-direct * 148",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelMageFin01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Follow the smell o' rotten meat",
+      "description": "Fight zombies.",
+      "icon-attribute": "undead.png",
+      "commands": [
+        {
+          "command": "goto LevelSewers04a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Follow the trail o' goo",
+      "description": "Fight slimes.",
+      "icon-attribute": "summonslimesspell.png",
+      "commands": [
+        {
+          "command": "goto LevelSewers04b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewers03.on-select-3": {
+      "type": "on-select-3",
+      "text": "Follow the buzzin' sound",
+      "description": "Skip battle.",
+      "icon-attribute": "songoffear.png",
+      "commands": [
+        {
+          "command": "give-unit-experience * 25",
+          "condition": null
+        },
+        {
+          "command": "goto LevelSewers04c",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMerchant03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Investigate the basement.",
+      "description": "Go downstairs.",
+      "icon-menu": "examine.png",
+      "commands": [
+        {
+          "command": "goto LevelMerchant04",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMerchant03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Leave the house.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "give-unit-experience * 25",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTavern05.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's take this outside, ye bastard!",
+      "description": "Fight the orc outside.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "goto LevelTavern06",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTavern05.on-select-2": {
+      "type": "on-select-2",
+      "text": "Screw that, ye bugger!",
+      "description": "Refuse to fight.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "give-unit-experience * 50",
+          "condition": null
+        },
+        {
+          "command": "give-gold 400",
+          "condition": null
+        },
+        {
+          "command": "goto LevelTavern07",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Our human-brothers are in trouble!",
+      "description": "Help the humans.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "ask-for-review",
+          "condition": null
+        },
+        {
+          "command": "goto LevelForest02a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Those nature destroyers should pay!",
+      "description": "Help the ents.",
+      "icon-menu": "experience.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "ask-for-review",
+          "condition": null
+        },
+        {
+          "command": "goto LevelForest02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest08a.on-select-1": {
+      "type": "on-select-1",
+      "text": "Pay drunkard (500 gp).",
+      "description": "Pay for information about Dragon's Cave (500 gp).",
+      "condition": "${gold}GREATER_EQUAL_500",
+      "icon-menu": "coins.png",
+      "commands": [
+        {
+          "command": "give-gold -500",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelDragonCave01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelElementalsLake01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelForest09",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest08a.on-select-2": {
+      "type": "on-select-2",
+      "text": "No, thank you.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "unlock-level LevelElementalsLake01",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelForest09",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBridge01.on-select-1": {
+      "type": "on-select-1",
+      "text": "We dun' move. Not a chance!",
+      "description": "Fight dwarves.",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelBridge02",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBridge01.on-select-2": {
+      "type": "on-select-2",
+      "text": "We should let 'em pass.",
+      "description": "Let them pass.",
+      "icon-menu": "decline.png",
+      "commands": [
+        {
+          "command": "give-unit-experience * 75",
+          "condition": null
+        },
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "give-unit-experience * 75",
+          "condition": null
+        },
+        {
+          "command": "unlock-level LevelUnderground01",
+          "condition": null
+        },
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCemetery01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Screw waiting for dawn. Charge!",
+      "description": "Attack now!",
+      "icon-menu": "attack.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelCemetery02a",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCemetery01.on-select-2": {
+      "type": "on-select-2",
+      "text": "It might be safer to attack in the daylight.",
+      "description": "Wait for the undead to disperse.",
+      "icon-menu": "wait.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelCemetery02b",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCrypt01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Let's explore more.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        {
+          "command": "goto-world-map",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCrypt01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Vladamir is dead!",
+      "description": "Begin the final chapter.",
+      "icon-attribute": "blacktombstoneitem.png",
+      "commands": [
+        {
+          "command": "lock-level *",
+          "condition": null
+        },
+        {
+          "command": "goto LevelCrypt02",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "battle_tasks": {
+    "LevelMerchant02.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "200 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 200",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMerchant02.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Healing Brew: Win battle before turn six",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMerchant05.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ring of Strength: Kill Sel'Zata before turn five",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelMerchant05.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "200 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 200",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWarehouse03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Amulet of Courage: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct AmuletOfCourageItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelWarehouse03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Kill all soldiers before turn six",
+      "condition": "(${battle-enemy-race-Soldiers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTavern04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "2x Brute's Brew: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct StrengthPotionItem StrengthPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTavern04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "2x Healing Brew: Win battle before turn five",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTavern06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Quality Axe: Kill Katzok before turn three",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_3)",
+      "commands": [
+        {
+          "command": "give-items-direct QualityAxeItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTavern06.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Eliminate all Goblins before turn five",
+      "condition": "(${battle-enemy-race-Goblins-count}=='0')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelHarpiesLair03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "All Seeing Eye: Kill all Demons before turn six",
+      "condition": "(${battle-enemy-race-Demons-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct AllSeeingEyeItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelHarpiesLair03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Healing Brew: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelHarpiesLair03.on-battle-task-3": {
+      "type": "on-battle-task-3",
+      "text": "300 gp: Kill the Drider before turn ten",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelHarpiesLair05.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magic Crystal: Kill Lexa before turn eight",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicCrystalItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelHarpiesLair05.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest03a.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Lucky Horse Shoe: Kill all Dryads before turn six",
+      "condition": "(${battle-enemy-race-Dryads-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct LuckyHorseshoeItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest03a.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest03b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Lucky Horse Shoe: Kill all Mages before turn six",
+      "condition": "(${battle-enemy-race-Mages-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct LuckyHorseshoeItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest03b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest07a.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "War Horn: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct WarhornItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest07a.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest07b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "War Horn: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct WarhornItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelForest07b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelElementalsLake03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Fire Rune Stone: Win battle before turn five",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_5)",
+      "commands": [
+        {
+          "command": "give-items-direct FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelElementalsLake03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSpiderCave03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Fire Rune Stone: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct FireStoneItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSpiderCave03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "300 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 300",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Wizard's Cloak: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct WizardCloakItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelDragonCave03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "400 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 400",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBridge03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Thorn Bracelet: Kill Azil before turn nine",
+      "condition": "(${battle-enemy-hero-count}=='0')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-items-direct ThornBraceletItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelBridge03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "4x Healing Brew: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct LifePotionItem LifePotionItem LifePotionItem LifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUnderground04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Lizard Mask: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct LizardMaskItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUnderground04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "400 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 400",
+          "condition": null
+        }
+      ]
+    },
+    "LevelEntranceHall03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Magical Hourglass: Kill all Mutated Dwarves before turn seven",
+      "condition": "(${battle-enemy-race-Dwarves-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicalHourglassItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelEntranceHall03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTreasureVault03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "3x Essence of Life: Win battle before turn nine",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTreasureVault03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "400 gp: Kill all Constructs before turn seven",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-gold 400",
+          "condition": null
+        }
+      ]
+    },
+    "LevelThroneRoom03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill all Constructs before turn seven",
+      "condition": "(${battle-enemy-race-Constructs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelThroneRoom03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "400 gp: Win battle before turn nine",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_9)",
+      "commands": [
+        {
+          "command": "give-gold 400",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadTunnel03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Bone Candle: Kill all Necromancers before turn eleven",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_11)",
+      "commands": [
+        {
+          "command": "give-items-direct BoneCandleItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelUndeadTunnel03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Essence of Life: Win battle before turn fourteen",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_14)",
+      "commands": [
+        {
+          "command": "give-items-direct ImprovedLifePotionItem ImprovedLifePotionItem ImprovedLifePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSiege03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "600 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 600",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSiege03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Saint Warhammer: Eliminate all Necromancers before turn four",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_4)",
+      "commands": [
+        {
+          "command": "give-items-direct SaintWarhammerItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSiege06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Shadow Hand: Eliminate the Wight before turn six",
+      "condition": "(${battle-enemy-type-wight-count}=='0')AND(${battle-turn-number}LESS_EQUAL_6)",
+      "commands": [
+        {
+          "command": "give-items-direct ShadowHandItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSiege06.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "3x Advanced Antidote: Win battle before turn ten",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_10)",
+      "commands": [
+        {
+          "command": "give-items-direct AdvancedAntidotePotionItem AdvancedAntidotePotionItem AdvancedAntidotePotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCemetery03a.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Death's Warrior Helmet: Kill all Necromancers before turn eight",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct DeathWarriorHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCemetery03a.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCemetery03b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Death's Warrior Helmet: Kill all Necromancers before turn eight",
+      "condition": "(${battle-enemy-race-Necromancers-count}=='0')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct DeathWarriorHelmetItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCemetery03b.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTower03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Ring of Lighting: Win battle before turn twelve",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_12)",
+      "commands": [
+        {
+          "command": "give-items-direct RingOfLightingItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTower03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTower04.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Belt of Giant's Strength: Kill all Minotaurs before turn two",
+      "condition": "(${battle-enemy-race-Minotaurs-count}=='0')AND(${battle-turn-number}LESS_EQUAL_2)",
+      "commands": [
+        {
+          "command": "give-items-direct BeltOfStrengthItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelTower04.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Silver Bar: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct SilverBarItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCrypt03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Radagast's Isolator: Win battle before turn eight",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_8)",
+      "commands": [
+        {
+          "command": "give-items-direct MagicImmunityPotionItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCrypt03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "500 gp: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCrypt06.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill Vladamir and his minions",
+      "condition": "(${battle-over}=='true')",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelCrypt06b.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "Diamond: Kill Vladamir and his minions",
+      "condition": "(${battle-over}=='true')",
+      "commands": [
+        {
+          "command": "give-items-direct DiamondItem",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewersExtra03.on-battle-task-1": {
+      "type": "on-battle-task-1",
+      "text": "500 gp: Win battle before turn seven",
+      "condition": "(${battle-over}=='true')AND(${battle-turn-number}LESS_EQUAL_7)",
+      "commands": [
+        {
+          "command": "give-gold 500",
+          "condition": null
+        }
+      ]
+    },
+    "LevelSewersExtra03.on-battle-task-2": {
+      "type": "on-battle-task-2",
+      "text": "Prayer Beads: Don't lose any units",
+      "condition": "(${battle-over}=='true')AND(${battle-ally-dead-count}=='0')",
+      "commands": [
+        {
+          "command": "give-items-direct PrayerBeadsItem",
+          "condition": null
+        }
+      ]
+    }
+  },
+  "inclusive_deadlines_checked": 42,
+  "excluded_internal_fields": {
+    "LevelWorldMapEventsDwarvesCampaign.location.name": "LevelWorldMapEventsDwarvesCampaign",
+    "LevelSewers02.text": "Giant Rats in sewers",
+    "LevelSewers05a.text": "Undead in sewers",
+    "LevelSewers05b.text": "Slime in sewers",
+    "LevelSewers07.text": "Undeads in Sewers (hero Gilrock joins)",
+    "LevelSewers09.text": "Necromancer in Sewers, explosive barrels present in level",
+    "LevelMerchant02.text": "Merchant house, guards",
+    "LevelMerchant05.text": "Blood cult basement. Cultists and succubus",
+    "LevelWarehouse03.text": "Powder store, guards and alchemists",
+    "LevelTavern04.text": "Orcs in tavern",
+    "LevelTavern06.text": "Fight with Katzok outside the tavern. Katzok and Gilrock start with Berserker",
+    "LevelHarpiesLair03.text": "Harpies cave",
+    "LevelHarpiesLair05.text": "Lexa attacks dwarves at night",
+    "LevelForest03a.text": "Humans+dwarves vs forest",
+    "LevelForest03b.text": "Forest+dwarves vs humans",
+    "LevelForest07a.text": "Human village attacked by orcs",
+    "LevelForest07b.text": "Mines with human guards",
+    "LevelElementalsLake03.text": "Elementals in forest near lake",
+    "LevelSpiderCave03.text": "Spiders in cave",
+    "LevelDragonCave03.text": "Black Dragon in cave",
+    "LevelBridge03.text": "Dwarves on bridge",
+    "LevelUnderground04.text": "Mushroom men - most of them start hidden and appear after they attack\n\t\t\tThis level is full of toxic spores.",
+    "LevelEntranceHall03.text": "Dwarven mutants in entrance hall",
+    "LevelTreasureVault03.text": "Dwarven mutants in treasure room",
+    "LevelThroneRoom03.text": "Dwarven mutants in throne room. Balin is dwarf mutant",
+    "LevelUndeadTunnel03.text": "Undead passage with zombies, skeletons, etc. Undead hold radiating stones",
+    "LevelSiege03.text": "Undead protecting castle wall. Use barricades",
+    "LevelSiege06.text": "Undead protecting castle wall x2. Use barricades",
+    "LevelCemetery03a.text": "Graveyard during the night. Lots of Undead",
+    "LevelCemetery03b.text": "Graveyard during the day. Less Undead and easier",
+    "LevelTower03.text": "Tower level 1",
+    "LevelTower04.text": "Tower level 2 with some necromancers and two minotaurs",
+    "LevelCrypt03.text": "Crypt",
+    "LevelCrypt06.text": "Vampire Crypt. Vladamir (vampire lord, hidden) + two vampire ladies vs Gilrock (no other units)",
+    "LevelCrypt06b.text": "Vampire Crypt. Vladamir (vampire lord) vs all army without Gilrock",
+    "LevelSecretMoria01.text": "Lord Of The Rings parody level",
+    "LevelSoulsCollector03.text": "Souls Collector demon fight",
+    "LevelSewersExtra03.text": "Shit golems is sewers"
+  },
+  "source_only_keys_in_scope": [],
+  "images": [
+    "LevelMerchant02.conversations.1",
+    "LevelCampfire01.conversations.0",
+    "LevelBridge01.conversations.0",
+    "LevelThroneRoom03.conversations.0",
+    "LevelCrypt06.conversations.0",
+    "LevelTheGoodEnd01.conversations.0",
+    "LevelTheBadEnd02.conversations.0",
+    "D04_ExplosiveBarrel_detonate.conversations.0",
+    "DXX_Base_unlocked.conversations.4",
+    "DXX_GemsMine_gain.conversations.0"
+  ],
+  "flags": [
+    "D01_Rat_panic.conversations.1.ignore-dead",
+    "D01_Rat_panic.conversations.2.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.0.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.1.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.2.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.3.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.4.ignore-dead",
+    "D02_RatOrZombie_damage.conversations.5.ignore-dead",
+    "D02_Slime_damage.conversations.1.ignore-dead",
+    "D03_Zombie_damage.conversations.1.ignore-dead",
+    "D03_Zombie_damage.conversations.2.ignore-dead",
+    "D03_Zombie_damage.conversations.3.ignore-dead",
+    "D04_ExplosiveBarrel_detonate.conversations.1.ignore-dead",
+    "D04_ExplosiveBarrel_detonate.conversations.2.ignore-dead",
+    "D04_ExplosiveBarrel_detonate.conversations.3.ignore-dead",
+    "D05_Sarcophagus_death.conversations.2.ignore-dead",
+    "D05_Sarcophagus_death.conversations.3.ignore-dead",
+    "D05_Sarcophagus_death.conversations.5.ignore-dead",
+    "D05_Succubus_damage.conversations.2.ignore-dead",
+    "D06_ExplosiveBarrel_detonate.conversations.0.ignore-dead",
+    "D14_DwarfMutant_death.conversations.0.ignore-dead",
+    "D14_DwarfMutant_death.conversations.2.ignore-dead",
+    "D15_AnimatedArmor_death.conversations.0.ignore-dead",
+    "D15_AnimatedArmor_death.conversations.2.ignore-dead",
+    "D15_AnimatedArmor_death.conversations.4.ignore-dead",
+    "D18_PlagueZombie_detonate.conversations.1.ignore-dead",
+    "D18_PlagueZombie_detonate.conversations.2.ignore-dead"
+  ],
+  "dialogue_trigger_references": {
+    "DXX_Taxes_select": [
+      {
+        "type": "on-select-1",
+        "level": "LevelDwarvesPlayerBasePaladinTaxesSelect"
+      },
+      {
+        "type": "on-select-2",
+        "level": "LevelDwarvesPlayerBasePaladinTaxesSelect"
+      }
+    ]
+  },
+  "board_dialogue_name_occurrences": {
+    "D01_Sewer_Rats.brd": {
+      "D01_Rat_panic": 5
+    },
+    "D02_Sewers_I.brd": {
+      "D02_RatOrZombie_damage": 5
+    },
+    "D02_Sewers_II.brd": {
+      "D02_Slime_damage": 2
+    },
+    "D03_Sewers_III.brd": {
+      "D03_Zombie_damage": 1
+    },
+    "D04_Explosive_Necromancer.brd": {
+      "D04_ExplosiveBarrel_detonate": 17,
+      "D04_Necromancer_death": 1
+    },
+    "D05_Merchant_House_I.brd": {},
+    "D05_Merchant_House_II.brd": {
+      "D05_Succubus_death": 1,
+      "D05_Sarcophagus_death": 1,
+      "D05_Succubus_damage": 1
+    },
+    "D06_Warehouse.brd": {
+      "D06_Footman_damage": 3,
+      "D06_Alchemist_death": 1,
+      "D06_ExplosiveBarrel_detonate": 7
+    },
+    "D07_Tavern_I.brd": {},
+    "D07_Tavern_II.brd": {
+      "D07_Tavernkeeper_activation": 1,
+      "D07_Chieftain_death": 1
+    },
+    "D08_Harpies_Lair.brd": {
+      "D08_Harpy_death": 4,
+      "D08_Harpy_damage": 3,
+      "D08_Drider_death": 1,
+      "D08_Drider_activation": 1
+    },
+    "D08_Harpies_Night.brd": {
+      "D08_Lexa_death": 1,
+      "D08_Gilrock_activation": 1,
+      "D08_Lexa_damage": 1
+    },
+    "D09_Forest_Fight_I.brd": {},
+    "D09_Forest_Fight_II.brd": {},
+    "D10_Village_Raid.brd": {
+      "D10_Ogre_damage": 1
+    },
+    "D10_Mines.brd": {
+      "D10_Priest_death": 2,
+      "D10_Knight_death": 1
+    },
+    "D11_Elementals_Lake.brd": {
+      "D11_Naga_activation": 1
+    },
+    "D11_Spider_Cave.brd": {
+      "D11_GiantSpider_death": 1,
+      "D11_Bear_activation": 1
+    },
+    "D11_Dragons_Nest.brd": {
+      "D11_Dragon_death": 1,
+      "D11_Dragon_damage": 1
+    },
+    "D12_Bridge_Brawl.brd": {
+      "D12_Dwarf_death": 3,
+      "D12_Azil_death": 1
+    },
+    "D13_Deep_Stairs.brd": {
+      "D13_Fungusoid_damage": 3,
+      "D13_Slime_death": 2,
+      "D13_Fungusoid_death": 2
+    },
+    "D14_Entrance_Hall.brd": {
+      "D14_DwarfMutant_damage": 4,
+      "DXX_LightningBall_activation": 18,
+      "D14_Cannon_death": 1,
+      "D14_DwarfMutant_death": 2
+    },
+    "D15_Treasure_Room.brd": {
+      "DXX_LightningBall_activation": 18,
+      "D15_AnimatedArmor_death": 2,
+      "D15_TreasureChest_death": 1
+    },
+    "D16_Throne_Room.brd": {
+      "D16_Golem_activation": 1,
+      "D16_Balin_death": 1
+    },
+    "D17_Undead_Passage.brd": {
+      "D17_SkeletonArcher_death": 5,
+      "D17_Abomination_damage": 1,
+      "D17_Zombie_death": 2,
+      "D17_Sarcophagus_death": 3
+    },
+    "D18_Castle_Gates_I.brd": {
+      "D18_PlagueZombie_detonate": 3,
+      "D18_Necromancer_death": 1
+    },
+    "D18_Castle_Gates_II.brd": {
+      "D18_Ghoul_death": 2,
+      "D18_Wight_activation": 1
+    },
+    "D19_Graveyard_Night.brd": {
+      "D19_Lich_death": 1
+    },
+    "D19_Graveyard_Day.brd": {
+      "D19_Lich_death": 1
+    },
+    "D20_Dark_Tower_I.brd": {},
+    "D20_Dark_Tower_II.brd": {
+      "D20_Taz_control": 1
+    },
+    "D21_Crypt_Entrance.brd": {
+      "D21_Abomination_death": 2
+    },
+    "D22_Vampire_Dungeon_I.brd": {
+      "D22_VampireLady_I_death": 1,
+      "D22_Vladamir_damage": 1,
+      "D22_VampireLady_II_death": 1,
+      "D22_Couch_damage": 1
+    },
+    "D22_Vampire_Dungeon_II.brd": {},
+    "D23S_Moria.brd": {},
+    "D24S_Souls_Collector.brd": {
+      "D24_SoulsCollector_death": 1
+    },
+    "D03_Sewers_IV.brd": {
+      "D03_Golem_death": 3,
+      "D03_Golem_damage": 4
+    }
+  },
+  "explicit_dialogue_references": {
+    "DXX_Gilrock_mutated": [
+      "LevelWorldMapEventsDwarvesCampaign.on-day"
+    ],
+    "D06_Warehouse_exit": [
+      "LevelWarehouse04.on-exit"
+    ],
+    "DXX_Gilrock_damage": [
+      "LevelTavern04.on-init",
+      "LevelTavern06.on-init",
+      "LevelHarpiesLair03.on-init",
+      "LevelHarpiesLair05.on-init",
+      "LevelForest03a.on-init",
+      "LevelForest03b.on-init",
+      "LevelForest07a.on-init",
+      "LevelForest07b.on-init",
+      "LevelElementalsLake03.on-init",
+      "LevelSpiderCave03.on-init",
+      "LevelDragonCave03.on-init",
+      "LevelBridge03.on-init",
+      "LevelUnderground04.on-init",
+      "LevelEntranceHall03.on-init",
+      "LevelTreasureVault03.on-init",
+      "LevelThroneRoom03.on-init",
+      "LevelUndeadTunnel03.on-init",
+      "LevelSiege03.on-init",
+      "LevelSiege06.on-init",
+      "LevelCemetery03a.on-init",
+      "LevelCemetery03b.on-init",
+      "LevelTower03.on-init",
+      "LevelTower04.on-init",
+      "LevelCrypt03.on-init",
+      "LevelSecretMoria01.on-init",
+      "LevelSoulsCollector03.on-init",
+      "LevelSewersExtra03.on-init"
+    ],
+    "DXX_Gilrock_bath": [
+      "LevelTavern07.on-exit"
+    ],
+    "D08_Gilrock_activation": [
+      "LevelHarpiesLair04.on-exit"
+    ],
+    "D13_Shop_enter": [
+      "LevelUnderground03.on-init"
+    ],
+    "DXX_Base_unlocked": [
+      "LevelThroneRoom04.on-exit"
+    ],
+    "SXX_Defeat_difficulty": [
+      "LevelDefeat.on-init"
+    ]
+  },
+  "shared_follow_up_destinations": {
+    "LevelDwarvesPlayerBase01": [
+      "LevelThroneRoom04.on-exit"
+    ]
+  },
+  "external_references": {
+    "D07_Couch_damage": [],
+    "DXX_Fin_upgrade": [
+      "aof3-dwarves.zip:com/aof/resource/campaign/level/shared/dwarves-base.xml"
+    ],
+    "DXX_FountainOfHappiness_rebuild": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-fountainofhappiness.xml"
+    ],
+    "DXX_GemsMine_gain": [
+      "aof3-dwarves.zip:com/aof/resource/campaign/level/shared/dwarves-base.xml"
+    ],
+    "DXX_HydraMechanical_gain": [
+      "aof3-dwarves.zip:com/aof/resource/campaign/level/shared/dwarves-base.xml"
+    ],
+    "DXX_MagesBazaar_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-magesbazaar.xml"
+    ],
+    "DXX_Please_review_us": [],
+    "DXX_RuneSmith_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-runesmith.xml"
+    ],
+    "DXX_ShadowRealm_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-shadowrealm.xml"
+    ],
+    "DXX_SmugglersDen_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-smugglersden.xml"
+    ],
+    "DXX_SoulsWell_sacrifice": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-soulswell.xml"
+    ],
+    "DXX_Taxes_select": [
+      "aof3-dwarves.zip:com/aof/resource/campaign/level/shared/dwarves-base.xml"
+    ],
+    "DXX_TransmuterLab_enter": [
+      "aof-data.zip:com/aof/resource/campaign/level/shared/shared-transmuterlab.xml"
+    ]
+  },
+  "unverified_reference_groups": [
+    "D07_Couch_damage",
+    "DXX_Please_review_us"
+  ],
+  "shared_base_choices": {
+    "LevelDwarvesPlayerBase01.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        "goto-world-map"
+      ]
+    },
+    "LevelDwarvesPlayerBase01.on-select-2": {
+      "type": "on-select-2",
+      "text": "Recruit or upgrade troops.",
+      "description": "Recruit new troops or upgrade existing ones.=BR=(Base upgrades will improve recruits' experience level.)",
+      "icon-attribute": "regular.png",
+      "commands": [
+        "goto-random-shop dwarvescampaign-base-tier-1.png shared-faure-requiem.ogg dwarves 1 true false 0 * LevelDwarvesPlayerBase01"
+      ]
+    },
+    "LevelDwarvesPlayerBase01.on-select-3": {
+      "type": "on-select-3",
+      "text": "Upgrade Dwarven Fortress (2x Gold Bar, 2000 gp).",
+      "description": "Upgrade Dwarven base (2x Gold Bar, 2000 gp).=BR=* Clockwork Hydra joins.=BR=* Gems Mine generates Sapphires, Rubies and Diamonds (daily).=BR=* Gambling Room is unlocked.=BR=* Recruited units are Veteran.",
+      "condition": "(${gold}GREATER_EQUAL_2000)AND(${item-GoldBarItem-count}GREATER_EQUAL_2)",
+      "icon-attribute": "goldbaritem.png",
+      "commands": [
+        "give-gold -2000",
+        "remove-items GoldBarItem 2",
+        "lock-level *",
+        "unlock-level LevelDwarvesPlayerBase02",
+        "give-regular hydramechanical",
+        "play-conversation DXX_HydraMechanical_gain",
+        "goto LevelDwarvesPlayerBase02"
+      ]
+    },
+    "LevelDwarvesPlayerBase01.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Give items.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        "give-gold 2000",
+        "give-items-direct GoldBarItem GoldBarItem DiamondItem DiamondItem",
+        "goto *"
+      ]
+    },
+    "LevelDwarvesPlayerBase02.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        "goto-world-map"
+      ]
+    },
+    "LevelDwarvesPlayerBase02.on-select-2": {
+      "type": "on-select-2",
+      "text": "Recruit or upgrade troops.",
+      "description": "Recruit new troops or upgrade existing ones.=BR=(Base upgrades will improve recruits' experience level.)",
+      "icon-attribute": "veteran.png",
+      "commands": [
+        "goto-random-shop dwarvescampaign-base-tier-2.png shared-faure-requiem.ogg dwarves 2 true false 0 * LevelDwarvesPlayerBase02"
+      ]
+    },
+    "LevelDwarvesPlayerBase02.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go to Gambling Room.",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        "set-val return-level-name ${level-name}",
+        "play-conversation SXX_GameDice_init_select true"
+      ]
+    },
+    "LevelDwarvesPlayerBase02.on-select-4": {
+      "type": "on-select-4",
+      "text": "Upgrade Dwarven Fortress (Diamond, 5000 gp).",
+      "description": "Upgrade Dwarven base (Diamond, 5000 gp).=BR=* Hero receives Ancessors Helmet.=BR=* Recruited units are Elite.",
+      "condition": "(${gold}GREATER_EQUAL_5000)AND(${item-DiamondItem-count}GREATER_EQUAL_1)",
+      "icon-attribute": "diamonditem.png",
+      "commands": [
+        "give-gold -5000",
+        "remove-items DiamondItem 1",
+        "lock-level *",
+        "unlock-level LevelDwarvesPlayerBase03",
+        "give-item GoldDwarfHelmetItem",
+        "upgrade-unit [+Hero]Fin archmage",
+        "play-conversation DXX_Fin_upgrade",
+        "goto LevelDwarvesPlayerBase03"
+      ]
+    },
+    "LevelDwarvesPlayerBase02.on-select-20": {
+      "type": "on-select-20",
+      "text": "Debug: Give items.",
+      "condition": "${debug}=='true'",
+      "hidden-when-disabled": "true",
+      "icon-menu": "info.png",
+      "commands": [
+        "give-gold 5000",
+        "give-items-direct GoldBarItem GoldBarItem DiamondItem DiamondItem",
+        "goto *"
+      ]
+    },
+    "LevelDwarvesPlayerBase03.on-select-1": {
+      "type": "on-select-1",
+      "text": "Nothing more to do here.",
+      "description": "Go back to World Map.",
+      "icon-menu": "worldmap.png",
+      "commands": [
+        "play-conversation DXX_Taxes_select true",
+        "goto-world-map"
+      ]
+    },
+    "LevelDwarvesPlayerBase03.on-select-2": {
+      "type": "on-select-2",
+      "text": "Recruit or upgrade troops.",
+      "description": "Recruit new troops or upgrade existing ones.=BR=(Base upgrades will improve recruits' experience level.)",
+      "icon-attribute": "elite.png",
+      "commands": [
+        "goto-random-shop dwarvescampaign-base-tier-3.png shared-faure-requiem.ogg dwarves 3 true false 0 * LevelDwarvesPlayerBase03"
+      ]
+    },
+    "LevelDwarvesPlayerBase03.on-select-3": {
+      "type": "on-select-3",
+      "text": "Go to Gambling Room.",
+      "description": "Do you fancy a little game of dice?",
+      "icon-menu": "gambledice.png",
+      "commands": [
+        "set-val return-level-name ${level-name}",
+        "play-conversation SXX_GameDice_init_select true"
+      ]
+    },
+    "LevelDwarvesPlayerBasePaladinTaxesSelect.on-select-1": {
+      "type": "on-select-1",
+      "text": "Get out of me land!",
+      "description": "Refuse to pay tax.=BR=(A battle will start!)",
+      "icon-menu": "attack.png",
+      "commands": [
+        "set-val dwarves-campaign-taxes-battle-available no",
+        "goto LevelDwarvesPlayerBasePaladinTaxesBattle"
+      ]
+    },
+    "LevelDwarvesPlayerBasePaladinTaxesSelect.on-select-2": {
+      "type": "on-select-2",
+      "text": "King is king, let's pay (2000 gp).",
+      "description": "Pay 2000 gp.",
+      "icon-menu": "coins.png",
+      "commands": [
+        "give-gold -2000",
+        "set-val dwarves-campaign-taxes-battle-available no",
+        "goto LevelDwarvesPlayerBase03"
+      ]
+    }
+  },
+  "shared_base_fields_checked": 43,
+  "shared_base_commands": {
+    "LevelDwarvesPlayerBase01.on-init": [
+      {
+        "command": "set-val player-base-level 1",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_AnyBase_enter",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase01.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase01.on-select-2": [
+      {
+        "command": "goto-random-shop dwarvescampaign-base-tier-1.png shared-faure-requiem.ogg dwarves 1 true false 0 * LevelDwarvesPlayerBase01",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase01.on-select-3": [
+      {
+        "command": "give-gold -2000",
+        "condition": null
+      },
+      {
+        "command": "remove-items GoldBarItem 2",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDwarvesPlayerBase02",
+        "condition": null
+      },
+      {
+        "command": "give-regular hydramechanical",
+        "condition": "(${hero-Fin-type}!='')AND(${hero-Gilrock-type}!='')"
+      },
+      {
+        "command": "play-conversation DXX_HydraMechanical_gain",
+        "condition": "(${hero-Fin-type}!='')AND(${hero-Gilrock-type}!='')"
+      },
+      {
+        "command": "goto LevelDwarvesPlayerBase02",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase01.on-select-20": [
+      {
+        "command": "give-gold 2000",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct GoldBarItem GoldBarItem DiamondItem DiamondItem",
+        "condition": null
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-init": [
+      {
+        "command": "set-val player-base-level 2",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_AnyBase_enter",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-select-1": [
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-select-2": [
+      {
+        "command": "goto-random-shop dwarvescampaign-base-tier-2.png shared-faure-requiem.ogg dwarves 2 true false 0 * LevelDwarvesPlayerBase02",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-select-3": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameDice_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-select-4": [
+      {
+        "command": "give-gold -5000",
+        "condition": null
+      },
+      {
+        "command": "remove-items DiamondItem 1",
+        "condition": null
+      },
+      {
+        "command": "lock-level *",
+        "condition": null
+      },
+      {
+        "command": "unlock-level LevelDwarvesPlayerBase03",
+        "condition": null
+      },
+      {
+        "command": "give-item GoldDwarfHelmetItem",
+        "condition": "(${hero-Fin-type}!='')AND(${hero-Gilrock-type}!='')"
+      },
+      {
+        "command": "upgrade-unit [+Hero]Fin archmage",
+        "condition": "(${hero-Fin-type}!='')AND(${hero-Gilrock-type}!='')"
+      },
+      {
+        "command": "play-conversation DXX_Fin_upgrade",
+        "condition": "(${hero-Fin-type}!='')AND(${hero-Gilrock-type}!='')"
+      },
+      {
+        "command": "goto LevelDwarvesPlayerBase03",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-select-20": [
+      {
+        "command": "give-gold 5000",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct GoldBarItem GoldBarItem DiamondItem DiamondItem",
+        "condition": null
+      },
+      {
+        "command": "goto *",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase02.on-day": [
+      {
+        "command": "play-conversation DXX_GemsMine_gain true",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct SapphireItem SapphireItem",
+        "condition": "(${random-per-hour}%5==0)"
+      },
+      {
+        "command": "give-items-direct SapphireItem RubyItem",
+        "condition": "(${random-per-hour}%5==1)"
+      },
+      {
+        "command": "give-items-direct RubyItem RubyItem",
+        "condition": "(${random-per-hour}%5==2)"
+      },
+      {
+        "command": "give-items-direct SapphireItem SapphireItem RubyItem",
+        "condition": "(${random-per-hour}%5==3)"
+      },
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": "(${random-per-hour}%5==4)"
+      }
+    ],
+    "LevelDwarvesPlayerBase03.on-init": [
+      {
+        "command": "set-val player-base-level 3",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_AnyBase_enter",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase03.on-select-1": [
+      {
+        "command": "play-conversation DXX_Taxes_select true",
+        "condition": "(${dwarves-campaign-taxes-battle-available}!='no')AND(${gold}GREATER_EQUAL_3000)AND(${random}%10==0)"
+      },
+      {
+        "command": "goto-world-map",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase03.on-select-2": [
+      {
+        "command": "goto-random-shop dwarvescampaign-base-tier-3.png shared-faure-requiem.ogg dwarves 3 true false 0 * LevelDwarvesPlayerBase03",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase03.on-select-3": [
+      {
+        "command": "set-val return-level-name ${level-name}",
+        "condition": null
+      },
+      {
+        "command": "play-conversation SXX_GameDice_init_select true",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBase03.on-day": [
+      {
+        "command": "play-conversation DXX_GemsMine_gain true",
+        "condition": null
+      },
+      {
+        "command": "give-items-direct SapphireItem SapphireItem",
+        "condition": "(${random-per-hour}%5==0)"
+      },
+      {
+        "command": "give-items-direct SapphireItem RubyItem",
+        "condition": "(${random-per-hour}%5==1)"
+      },
+      {
+        "command": "give-items-direct RubyItem RubyItem",
+        "condition": "(${random-per-hour}%5==2)"
+      },
+      {
+        "command": "give-items-direct SapphireItem SapphireItem RubyItem",
+        "condition": "(${random-per-hour}%5==3)"
+      },
+      {
+        "command": "give-items-direct DiamondItem",
+        "condition": "(${random-per-hour}%5==4)"
+      }
+    ],
+    "LevelDwarvesPlayerBasePaladinTaxesSelect.on-select-1": [
+      {
+        "command": "set-val dwarves-campaign-taxes-battle-available no",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvesPlayerBasePaladinTaxesBattle",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBasePaladinTaxesSelect.on-select-2": [
+      {
+        "command": "give-gold -2000",
+        "condition": null
+      },
+      {
+        "command": "set-val dwarves-campaign-taxes-battle-available no",
+        "condition": null
+      },
+      {
+        "command": "goto LevelDwarvesPlayerBase03",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBasePaladinTaxesBattle.on-win": [
+      {
+        "command": "goto LevelDwarvesPlayerBase03",
+        "condition": null
+      }
+    ],
+    "LevelDwarvesPlayerBasePaladinTaxesBattle.on-lose": [
+      {
+        "command": "goto ${defeat-level-name}",
+        "condition": null
+      }
+    ]
+  },
+  "shared_base_boards": {
+    "DXX_Taxes.brd": {}
+  },
+  "archive_boards_checked_for_unverified_groups": 38,
+  "limits": [
+    "Source-entry coverage is not word count or whole-game completion.",
+    "Serialized name and script audits do not verify runtime triggers or layout.",
+    "Source coverage excludes script-generated English and does not establish dynamic trigger behavior."
+  ],
+  "installed": false,
+  "in_game_test": false
+}
